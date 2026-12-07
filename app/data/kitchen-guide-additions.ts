@@ -14,7 +14,6 @@ export const kitchenGuideAdditions: Guide[] = [
     imageAlt: "Ninja Artisan indoor pizza oven",
     updated,
     readTime: "16 min read",
-    isNew: true,
     verdict: "The Ninja Artisan MO201 is the best pizza oven for most homes; choose the Chefman 800°F oven for the hottest indoor bake or the Presto Pizzazz for frozen pizza on a budget.",
     verdictReason:
       "The Artisan reaches 700°F on a stone, bakes a 12-inch pizza in about three minutes and folds in four other cooking modes, which is the balance most kitchens want. The Chefman adds 100°F for a more blistered Neapolitan crust. The Presto costs a fraction of either and is the honest answer if most of your pizzas come out of the freezer.",
@@ -113,7 +112,6 @@ export const kitchenGuideAdditions: Guide[] = [
     imageAlt: "24-inch built-in dual-zone wine and beverage refrigerator",
     updated,
     readTime: "15 min read",
-    isNew: true,
     verdict: "Choose the 24-inch dual-zone wine and beverage refrigerator for a true built-in combo; choose the Summit CL18WC when an 18-inch under-counter cut-out is the constraint.",
     verdictReason:
       "The 24-inch unit is the only model here that combines a front-venting built-in design, two independent temperature zones and room for 40 bottles or a mix of bottles and cans. The Summit is narrower, stainless-and-glass and built for a standard 18-inch opening. The 33-bottle dual-zone cooler is the freestanding alternative when you are not cutting into cabinetry.",
@@ -212,7 +210,6 @@ export const kitchenGuideAdditions: Guide[] = [
     imageAlt: "Ivation 12-bottle compressor wine cooler",
     updated,
     readTime: "14 min read",
-    isNew: true,
     verdict: "The Ivation 12-Bottle Compressor Wine Cooler is the best wine cooler for most kitchens; pick the Cuisinart 8-bottle for a quiet countertop unit or the SPT 33-bottle for an under-counter install.",
     verdictReason:
       "A kitchen is the warmest, busiest room a wine cooler can live in, which is why compressor cooling and a modest 12-bottle footprint win for most people. The Cuisinart Private Reserve is the quiet, compact countertop choice for a few bottles at a time. The SPT WC-3302USA is the right answer when a remodel gives you an under-counter slot.",

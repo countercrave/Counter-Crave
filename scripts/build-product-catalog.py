@@ -277,9 +277,9 @@ def extract_specs(title: str, category: str) -> dict:
     if inch and category in {"pizza-ovens", "wine-coolers"}:
         f["inches"] = num(inch.group(1))
         specs.append(f"{fmt_num(f['inches'])}-inch")
-    temp = re.search(r"(\d{3})\s?°?\s?f\b", low)
-    if temp:
-        f["tempF"] = int(temp.group(1))
+    temps = re.findall(r"(\d{3})\s?°?\s?f\b", low)
+    if temps:
+        f["tempF"] = max(int(t) for t in temps)
         specs.append(f"{f['tempF']}°F max")
     power = re.search(r"(\d{3,4})\s?-?(?:w\b|watt|watts|pw\b|wp\b|peak watts)", low)
     if power:

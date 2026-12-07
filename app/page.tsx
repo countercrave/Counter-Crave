@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { GuideCard } from "./components/GuideCard";
 import { KitchenFinder, type FinderProduct } from "./components/KitchenFinder";
@@ -5,6 +6,12 @@ import { BuyButton, ProductPlate, SpecStrip } from "./components/ProductPlate";
 import { getCatalogProduct, totalCatalogProducts } from "./data/catalog";
 import { guides } from "./data/guide-data";
 import { categories, getProduct } from "./data/site-data";
+
+export const metadata: Metadata = {
+  title: { absolute: "Best Kitchen Appliances 2026 | CounterCrave" },
+  description:
+    "Air fryers, blenders, coffee makers and more — compared by portions, space and cleanup, not feature lists.",
+};
 
 const featuredSlugs = [
   "best-air-fryers-2026",
@@ -55,9 +62,9 @@ export default function Home() {
         <div className="shell hero-layout">
           <div className="hero-copy">
             <span className="eyebrow eyebrow-accent">Kitchen buying guides · {guides.length} guides, {totalCatalogProducts} Amazon listings compared</span>
-            <h1>Buy the appliance that fits your cooking, not the longest feature list.</h1>
+            <h1>Best kitchen appliances 2026, matched to your cooking</h1>
             <p className="hero-lede">
-              Every guide opens with a straight answer, shows the three models that fit different kitchens,
+              Buy the appliance that fits your cooking, not the longest feature list. Every guide opens with a straight answer, shows the three models that fit different kitchens,
               then compares the whole field so you can see why the pick is the pick.
             </p>
             <div className="button-row">

@@ -322,6 +322,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {guide.picksIntro ?? "Each card names the kitchen it suits and the one it does not. Prices are left off on purpose; they change weekly, fit does not."}
             </p>
           </div>
+          <p className="affiliate-note">As an Amazon Associate, CounterCrave earns from qualifying purchases. Prices change — check Amazon. <Link href="/disclosure">Read our disclosure</Link></p>
           <div className="pick-grid">
             {picks.map((pick, index) => <PickCard index={index} pick={pick} key={pick.key} />)}
           </div>
