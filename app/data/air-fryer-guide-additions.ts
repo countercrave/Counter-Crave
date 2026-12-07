@@ -1,4 +1,4 @@
-import type { Guide, GuideCriterion, GuideFaq, GuidePick } from "./guide-data";
+import type { Guide, GuideContentSection, GuideCriterion, GuideFaq, GuidePick } from "./guide-data";
 
 const updated = "August 22, 2026";
 const fallbackImage = "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL1500_.jpg";
@@ -19,6 +19,8 @@ type BuyingGuideConfig = {
   verdictReason: string;
   audience: string;
   decisionLens: string;
+  introExtra?: string[];
+  contentSections?: GuideContentSection[];
   picks: SourcePick[];
   criteria: GuideCriterion[];
   decisionRules: string[];
@@ -39,7 +41,8 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
     readTime: "22 min read",
     verdict: config.verdict,
     verdictReason: config.verdictReason,
-    intro: [config.audience, config.decisionLens],
+    intro: [config.audience, config.decisionLens, ...(config.introExtra ?? [])],
+    contentSections: config.contentSections,
     picks: config.picks.map<GuidePick>((pick) => ({
       sourceAsin: pick.asin,
       award: pick.award,
@@ -149,10 +152,47 @@ const sourceBackedBuyingGuides: Guide[] = [
     title: "Best Small Air Fryer: 24 Compact Models for Tight Counters",
     eyebrow: "Compact air fryer guide",
     description: "Find a genuinely small air fryer by exterior footprint, basket floor and portion fit—not by a miniature-looking product photo.",
-    verdict: "The Chefman 2-Qt Mini is the space-first pick; the Ninja AF101 is the stronger everyday compromise.",
-    verdictReason: "Two quarts minimizes footprint for snacks and one portion. A four-quart Ninja gives couples a more useful cooking floor without moving into the bulk of six- to eight-quart family machines.",
+    verdict: "The Chefman 2-Qt Mini is the space-first pick; the Ninja AF101 is the stronger everyday compromise for one or two people.",
+    verdictReason: "Two quarts keeps the footprint as small as a practical air fryer gets, which is the whole point of this guide — snacks and one portion, with room to store the machine between uses. The four-quart Ninja is the better default when the machine will cook real dinners: it gives a couple a usable cooking floor without moving into the bulk of six- to eight-quart family machines. The Instant Vortex Plus sits in the same four-quart band with more cooking modes, but modes do not add cooking area, so treat them as a bonus rather than the deciding factor.",
     audience: "This guide is for dorm-style counters, apartments, RV-style spaces and one- or two-person kitchens where every inch matters.",
     decisionLens: "A small advertised capacity is not enough: measure width, depth, height, handle projection and the drawer path while checking whether a normal portion fits in one loose layer.",
+    introExtra: [
+      "A small air fryer is bought for its size, so start with the tape measure rather than the capacity label. Two models can both be called four quarts and still differ by several inches in width or depth, because capacity describes the volume of the basket, not the box on the counter. Measure the width, depth and height of the space, then add the handle projection and the distance the drawer travels when it opens. A machine that fits the shelf but cannot open its drawer fully is not actually a small air fryer in daily use — it is a large frustration in a small box.",
+      "Then work outwards from the food, not inwards from the machine. A single loose layer of fries, vegetables or protein is what actually cooks in one round, and that layer is smaller than the basket volume suggests. If the usual meal is one chicken breast with a side of vegetables, a two-quart basket will usually need two rounds; a four-quart basket often does it in one. That is the practical difference between the two sizes in this guide, and it matters more than any preset count.",
+      "Finally, think about the days after the purchase. A small machine earns its counter space when it is easy to pull out, load, wash and put back, several times a week. Tight corners, a crisper plate that sticks and a handle that forces an awkward grip all become daily annoyances on a small basket. If the machine will live in a cupboard, check its weight and whether the drawer separates cleanly for carrying. The best small air fryer is the one that is still being used in six months, not the one with the smallest number on the box.",
+    ],
+    contentSections: [
+      {
+        id: "measure-first",
+        eyebrow: "Measure first",
+        title: "How to measure a small air fryer before you buy",
+        paragraphs: [
+          "Capacity in quarts describes the basket, not the appliance. Two four-quart models can differ noticeably in width, depth and height, and the listing photo rarely shows the handle sticking out or the cord routing behind the machine. Measure the counter space at its widest and deepest points, then measure the height to the underside of the cabinet, because a tall narrow model can still block a cabinet door or sit too close to the heat it vents upwards.",
+          "Then measure the drawer path. Pull the basket out as far as it goes in the store display or from the dimensions in the manual, and make sure there is a safe landing zone for a hot basket beside the machine. A small body still needs room to pull out a hot basket and set it down without reaching across a hot surface or a sink full of dishes. Ventilation clearance matters here too: the manual's required rear and side gaps are part of the real footprint, not optional extras.",
+          "If the machine will be stored between uses, weigh the trade-off honestly. A two-quart mini is light enough to lift into a cupboard with one hand; a four-quart drawer is heavier and usually stays on the counter. Neither is wrong — but a machine that is awkward to retrieve will be used less often, which quietly erases the value of the smaller capacity.",
+        ],
+      },
+      {
+        id: "one-layer-rule",
+        eyebrow: "Portions",
+        title: "Why the one-layer rule decides your size",
+        paragraphs: [
+          "Air frying works by moving hot air around exposed food surfaces. When pieces stack, the surfaces in the middle stay pale and damp while the outer pieces brown, so the batch has to be shaken or turned and often still cooks unevenly. That is why this guide treats the basket floor — the flat area where food sits in one layer — as the real capacity, and why the criteria below ask you to map your normal meal onto that floor.",
+          "A useful test is to picture the most common meal: a portion of fries, a few chicken pieces or a tray of vegetables. If it fits in one loose layer with space between pieces, the size is right. If it needs stacking, the size is wrong for that meal, whatever the quart number says. Two quarts suits snacks and one modest portion; about four quarts suits a solo cook or a couple who want a protein and a side in the same round; five quarts is worth considering only when the measured footprint still fits comfortably on the counter.",
+          "Batching is the hidden cost of going too small. Cooking in two rounds means the first round cools while the second cooks, and it doubles the washing and the waiting. A slightly larger basket that finishes dinner in one round is usually the better buy, even when the smaller machine looks tidier on the shelf.",
+        ],
+      },
+      {
+        id: "cleaning-small-baskets",
+        eyebrow: "Care",
+        title: "Cleaning a small basket without the struggle",
+        paragraphs: [
+          "Small baskets have the same grease and stuck-on food as large ones, packed into tighter corners and closer handles. The difference between an easy clean and a dreaded one is usually the crisper plate: it should lift out without forcing, and your hand and sponge should reach the seams around it. If the plate sticks or the corners are too tight to reach, the machine will be cleaned less often, and baked-on residue will build up.",
+          "A practical routine is to soak the basket and plate in warm soapy water while the meal is being served, then wash before the residue hardens. Avoid abrasive tools unless the exact manual explicitly permits them; scratches in a coating or on a finish are hard to undo and can make future cleaning worse. Dry the basket and plate thoroughly before reassembling, because trapped moisture in tight seams is where odours start.",
+          "Check replacement parts before buying, not after a part breaks. A small machine is only a good buy while its basket, crisper plate and any handle remain available for the exact model. If the manufacturer has stopped selling the basket, a single dropped plate can end the life of an otherwise working appliance.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B0DC11YH4J", award: "Smallest practical footprint", reason: "The two-quart mini format targets one portion and very limited storage space.", watchout: "The narrow basket may require batches even for a generous single serving." },
       { asin: "B07FDJMC9Q", award: "Best compact all-rounder", reason: "Four-quart capacity offers a more useful balance between footprint and a couple-sized batch.", watchout: "Its round basket wastes more corners than a similarly sized square drawer." },
@@ -171,6 +211,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Is a 5-quart air fryer still small?", answer: "Some are relatively compact, but exact exterior dimensions and basket geometry matter more than the capacity label." },
       { question: "Can a mini air fryer cook a full dinner?", answer: "It can cook one compact component or portion, but a protein and side may require separate batches." },
       { question: "Do small air fryers cook faster?", answer: "A smaller cavity can preheat quickly, but load density, element power and airflow still control results." },
+      { question: "Can I store a small air fryer in a cupboard?", answer: "Yes, if its weight and shape allow comfortable lifting and the drawer separates cleanly. Measure the cupboard opening as well as the shelf, and keep the cord from being pinched by the door. A machine that is hard to retrieve tends to be used less." },
+      { question: "Is a 2-quart air fryer enough for two people?", answer: "Usually not for a full shared meal in one round. Two quarts suits one portion or snacks; two people sharing a protein and a side will normally need a second batch or a four-quart basket." },
     ],
   }),
   buyingGuide({
@@ -207,10 +249,47 @@ const sourceBackedBuyingGuides: Guide[] = [
     title: "Best Air Fryer Microwave Combo: 20 Space-Saving Multicookers",
     eyebrow: "Microwave combination guide",
     description: "Compare microwave–air-fryer combinations by cavity size, turntable or rack workflow, power, ventilation and whether one appliance can realistically replace two.",
-    verdict: "The Toshiba OptiChef Pro Max is the most complete starting point for a true microwave–air-fryer combination.",
-    verdictReason: "It pairs a 1.3-cubic-foot microwave cavity with air-fryer convection and 1100 W of microwave power. The smaller Toshiba 1.0-cubic-foot model is the tighter-space alternative; BLACK+DECKER targets simpler value.",
+    verdict: "The Toshiba OptiChef Pro Max is the most complete microwave–air-fryer combination; the smaller Toshiba is the tight-space alternative.",
+    verdictReason: "It pairs a 1.3-cubic-foot microwave cavity with air-fryer convection and 1100 W of microwave power, which is the combination that most often lets one appliance cover both fast reheating and browning. The smaller Toshiba 1.0-cubic-foot model keeps both modes in a tighter footprint when counter depth is the constraint. The BLACK+DECKER 0.9-cubic-foot format targets simpler value, but its lower microwave wattage changes reheating time and its crisping capacity stays limited — so it suits lighter use rather than a full replacement.",
     audience: "This guide is for kitchens trying to combine fast microwave reheating with convection-style browning in one countertop footprint.",
     decisionLens: "A combo earns its space only if you will use both modes. Compare interior cookware fit, mode-switching steps and cleanup against keeping two simpler appliances.",
+    introExtra: [
+      "A combination appliance earns its counter space only if both modes get used every week. Many buyers imagine replacing two machines, then discover they reheat in the microwave daily and air fry twice a month — or the reverse. Before comparing models, count how often each job actually happens in your kitchen. If one mode is weekly and the other is monthly, a dedicated machine for the weekly job plus a small second appliance may serve better than one large compromise.",
+      "The core trade-off is the cooking chamber. A microwave cavity is built around a turntable and a tall box; an air-fryer basket is built around a shallow, wide floor with fast airflow. A combo has to serve both geometries in one box, which is why its crisping area is usually smaller than a dedicated basket of the same counter footprint, and why its microwave cavity is often deeper than a dedicated microwave. Compare the interior against the plates, bowls and racks you actually use, not against the headline cubic feet.",
+      "Then count the friction of switching modes. Some combos need a rack inserted, a tray swapped or a cover removed before convection can start, and those steps happen every time the mode changes. If the household will switch modes twice a day, that friction becomes the daily experience of the machine. A combo with the fewest parts to move between modes is usually the one that gets used in both modes.",
+    ],
+    contentSections: [
+      {
+        id: "which-mode-first",
+        eyebrow: "Priorities",
+        title: "Microwave-first or oven-first: decide before you shop",
+        paragraphs: [
+          "Microwave-first combos are built around fast reheating: a turntable, a tall cavity and simple one-touch controls. They air fry as a secondary mode, which usually means a smaller crisping area and slower browning than a dedicated basket. If reheating, defrosting and warming drinks are the daily jobs, this is the right priority — the air-fryer mode is a useful bonus for occasional crisping.",
+          "Oven-first combos reverse the balance: a wider cavity, rack positions and stronger convection, with the microwave as the secondary mode. They brown and toast better and fit sheet-style foods, but reheating a large bowl can be slower or less even than in a dedicated microwave. If browning, roasting and crisping dominate the week, this is the better trade.",
+          "The mistake is to buy for the mode you aspire to rather than the one you use. A household that reheats leftovers every night and air fries on weekends should choose microwave-first and accept the smaller crisping area. A household that roasts vegetables most evenings should choose oven-first and accept a slower reheat. The guide's decision rules follow the same logic: pick the mode that handles the daily work.",
+        ],
+      },
+      {
+        id: "power-and-ventilation",
+        eyebrow: "Installation",
+        title: "Power, ventilation and the space around a combo",
+        paragraphs: [
+          "Combination appliances can draw substantial power, and the exact electrical requirements live in the manual for the model you buy. Check the circuit, the plug and the ventilation clearances before the machine arrives, not after it is unboxed on the counter. A deep body needs rear and side clearance for heat, and an upper cabinet above it needs enough gap that rising heat does not scorch or warp the cabinet base over time.",
+          "Measure the exterior depth separately from the cavity size. The Toshiba OptiChef Pro Max is the roomiest microwave-first format in this comparison at 1.3 cubic feet, but that room comes in a deep, heavy body that needs careful placement. The 1.0-cubic-foot Toshiba and the 0.9-cubic-foot BLACK+DECKER are easier to place, at the cost of interior room. Depth matters more than width here, because the door swings forward into the cook's standing space.",
+          "Weight is part of installation too. A combo is heavier than either appliance alone, and it will rarely be moved once placed. Choose the spot with the power point, the ventilation and the landing zone for hot dishes already in place, and confirm the door can open fully without hitting a wall, a cabinet handle or another appliance.",
+        ],
+      },
+      {
+        id: "combo-care",
+        eyebrow: "Care",
+        title: "Keeping a combo clean across two modes",
+        paragraphs: [
+          "A combo collects two kinds of mess: microwave splatter on the cavity walls and ceiling, and air-fryer grease around the fan, racks and crumb path. Cleaning only one of them leaves the other to bake on. Wipe the cavity after microwave use while it is still warm, and clean racks and trays before grease hardens on them — the same habit that keeps a basket fryer pleasant applies here, with more surface to cover.",
+          "Accessories are the other cleaning question. Racks, trays and covers must be used exactly as the manual permits for the selected mode, and a rack that is safe in convection may not be safe in microwave mode. Keep the permitted set together and check the manual before trying a new combination; an accessory damaged in the wrong mode is a common and avoidable failure.",
+          "Finally, check what is replaceable. Turntable rings, racks and crisper trays wear out or break, and a combo is only a good long-term buy while those parts remain available for the exact model. Confirm the manual, warranty and replacement parts for the exact model before purchase, as the criteria above recommend.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B0F7XYT78Z", award: "Best full-featured microwave combo", reason: "The 1.3-cubic-foot OptiChef Pro Max provides the roomiest microwave-first format among the leading models compared.", watchout: "A larger cavity creates a deep, heavy countertop appliance that needs careful ventilation planning." },
       { asin: "B0DPQTDXWC", award: "Best smaller Toshiba combo", reason: "A 1.0-cubic-foot cavity is easier to place while retaining microwave and air-fryer modes.", watchout: "Smaller interior dimensions limit racks, pans and spread-out crisping area." },
@@ -229,6 +308,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Can metal racks be used in microwave mode?", answer: "Only use accessories exactly as the manual permits for the selected mode. Never assume a convection rack is microwave-safe." },
       { question: "Do combos crisp as well as basket air fryers?", answer: "They can brown effectively, but larger cavities and different airflow often make small basket models faster for one portion." },
       { question: "What size is practical?", answer: "Choose by the plates, bowls and racks you actually use, then verify exterior depth and door clearance." },
+      { question: "Do I need a dedicated circuit for a microwave air fryer combo?", answer: "It depends on the model and your kitchen wiring. Combination appliances can draw substantial power, so follow the electrical requirements in the exact manual and check the circuit before buying." },
+      { question: "Can I use the microwave and air fryer at the same time?", answer: "No — a combo runs one mode at a time, which is the main trade-off against keeping two separate appliances. If two functions often run together during one meal, separate machines may serve better." },
     ],
   }),
   buyingGuide({
@@ -265,10 +346,47 @@ const sourceBackedBuyingGuides: Guide[] = [
     title: "Best Stainless Steel Air Fryer: 21 Models Compared",
     eyebrow: "Stainless air fryer guide",
     description: "Compare stainless-finish drawers and stainless-cavity ovens while separating exterior appearance from the material that actually contacts food.",
-    verdict: "COSORI Iconic is the strongest stainless-drawer starting point; Cuisinart TOA-70 is the oven-style alternative.",
-    verdictReason: "The COSORI title explicitly combines a stainless-steel format with a 6.5-quart PFAS-free ceramic-coated basket system. Cuisinart and Emeril offer larger stainless oven bodies for buyers who prioritize racks and multi-function capacity.",
+    verdict: "COSORI Iconic is the strongest stainless-drawer starting point; Cuisinart TOA-70 is the oven-style alternative for racks and capacity.",
+    verdictReason: "The COSORI title explicitly combines a stainless-steel format with a 6.5-quart PFAS-free ceramic-coated basket system, which is the clearest material statement in this comparison — stainless where you see it and a stated coating where food sits. Cuisinart's TOA-70 and Emeril's 26-quart French-door oven offer larger stainless oven bodies for buyers who prioritize racks and multi-function capacity over drawer speed. The choice between them is really a choice between a fast removable drawer and a wide oven cavity, with the stainless finish being secondary to how each part is used.",
     audience: "This guide is for shoppers who want the durability or appearance of stainless steel and need clarity about where that material is actually used.",
     decisionLens: "A stainless exterior, stainless cavity, stainless rack and bare stainless food-contact basket are different configurations; confirm each part before buying.",
+    introExtra: [
+      "Stainless steel is a finish and a material, and in air fryers it is often both in different places on the same machine. The exterior shell may be stainless while the basket is coated, the cavity may be stainless while the rack is coated, or the whole cooking path may be bare metal. The listing rarely spells out which is which, so the first job is to separate the parts: exterior, cavity, basket, crisper plate, rack and any coating. A machine is only as stainless as the part that touches the food.",
+      "Buyers choose stainless for three different reasons, and each points to a different machine. Some want the look — a steel finish that matches other appliances. Some want durability — a surface that tolerates scrubbing and does not peel. And some want a specific food-contact surface — bare metal or a stated ceramic coating rather than an unspecified nonstick layer. The COSORI Iconic in this guide is the clearest example of the third reason: its listing states a PFAS-free ceramic coating on the basket, so the material claim can be checked. If your reason is appearance alone, almost any stainless-finish model will satisfy it; if it is the food-contact surface, only the exact manual will.",
+      "Stainless brings real trade-offs that have nothing to do with looks. Large steel surfaces show fingerprints and grease, get hot to the touch, and need a wipe-down routine that a black plastic body hides. Bare metal racks can be scrubbed harder than coated ones but still need prompt washing and thorough drying, or they spot and smell. And a stainless oven cavity has far more interior area to clean than a drawer. None of this makes stainless a bad choice — it makes it a choice to make with open eyes, which is what this guide is for.",
+    ],
+    contentSections: [
+      {
+        id: "verify-each-part",
+        eyebrow: "Materials",
+        title: "How to verify what is actually stainless",
+        paragraphs: [
+          "Start with the manual, not the listing. The manual for the exact model and revision lists the materials for the basket, crisper plate, rack and cavity, and it is the only document that matters when a claim is disputed. Retailer summaries compress this into a single word — “stainless steel” — which can describe the exterior alone. Save the manual or the manufacturer's material statement before purchase, as this guide's decision rules recommend.",
+          "Check each part in turn. Is the basket bare stainless, coated stainless or a coated metal that happens to sit inside a stainless shell? Is the crisper plate the same material as the basket, or different? Are the racks bare metal, and does the cavity use stainless or a coated interior? The COSORI Iconic's listing is unusually clear on this point: a stainless-steel format with a PFAS-free ceramic-coated basket, so the coating is stated rather than implied. Apply the same test to every model you compare.",
+          "Watch for the phrases that hide rather than reveal. “Stainless steel finish” usually means the exterior look. “Stainless steel interior” is stronger but still does not name the basket. “PFAS-free” describes the coating chemistry, not the metal underneath. The non-toxic air fryer guide on this site goes deeper into PFAS, PTFE and ceramic claims; use it alongside this page when the coating is the deciding factor.",
+        ],
+      },
+      {
+        id: "drawer-or-oven",
+        eyebrow: "Format",
+        title: "Drawer or oven: the format matters more than the finish",
+        paragraphs: [
+          "A stainless drawer and a stainless oven are different appliances that happen to share a finish. The drawer is fast: a removable basket, a small cavity, quick heat and a short wash at the sink. It suits one or two people and a protein with a side in one round. The oven is broad: racks, sheet pans, toast and multi-function cooking, with a large cavity that takes longer to clean and more counter to hold.",
+          "The Cuisinart TOA-70 is the oven-style comparison in this guide, with a familiar 0.6-cubic-foot toaster-oven form and racks for broader foods. The Emeril 26-quart French-door model goes further still, fitting larger foods and multi-function cooking in a wide stainless body. Both are strong choices when racks and capacity are the priority — and both are the wrong choice when speed and a removable basket matter more.",
+          "Choose the format first and the finish second. If the drawer fits the weekly cooking, the COSORI Iconic is the starting point. If the cooking needs racks, sheet pans and toast, the oven is the starting point. Matching the finish to other appliances comes last: a drawer that is used daily beats an oven that matches the fridge and sits unused.",
+        ],
+      },
+      {
+        id: "stainless-care",
+        eyebrow: "Care",
+        title: "Keeping stainless looking good and working well",
+        paragraphs: [
+          "Stainless shows everything: fingerprints, grease smears and water spots all appear on a large steel surface. A regular wipe with a soft cloth and mild soap keeps it presentable; abrasive pads and steel wool should not be used unless the exact manual explicitly permits them, because scratches in a finish or a coating are permanent and make future cleaning harder.",
+          "Heat is the other daily reality. Large stainless surfaces can become hot during cooking, so check handle isolation and give the machine the ventilation clearance its manual requires. Let racks and baskets cool enough to handle safely, and dry bare metal parts thoroughly after washing — water left in seams and on racks is where spots and odours begin.",
+          "The cleaning burden grows with the cavity. A drawer has one basket and one plate to wash; an oven has walls, a ceiling, door glass, racks and a crumb tray. If the oven is the format you need, budget the extra minutes honestly: a machine that is cleaned properly after each use stays pleasant, while one that is cleaned weekly accumulates grease that is much harder to remove.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B0FJYK886N", award: "Best stainless drawer format", reason: "Its source title explicitly identifies a stainless-steel 6.5-quart air fryer with PFAS-free ceramic coating.", watchout: "The cooking basket remains coated rather than bare stainless; verify the exact food-contact claim." },
       { asin: "B09HSWBTN4", award: "Best classic stainless oven", reason: "The Cuisinart TOA-70 uses a familiar stainless toaster-oven form with racks and an open cavity.", watchout: "Oven walls, racks and pans require more cleaning than a removable drawer." },
@@ -287,6 +405,9 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Is a stainless oven harder to clean?", answer: "It has more interior area than a drawer, although flat racks and crumb trays can be straightforward when cleaned frequently." },
       { question: "Does stainless change cooking performance?", answer: "Airflow, element layout and basket geometry matter more than exterior finish." },
       { question: "Can I use steel wool?", answer: "Do not use abrasive tools unless the exact manual explicitly permits them; they can scratch finishes and coatings." },
+      { question: "Does a stainless steel air fryer last longer?", answer: "The exterior may resist wear well, but lifespan depends on the basket, coating, electronics and part availability. A stainless shell does not guarantee a longer-lived cooking surface." },
+      { question: "Can I put stainless air fryer parts in the dishwasher?", answer: "Only if the exact manual says so for that part. Some baskets and racks are dishwasher-safe; others are not, and the manual for your exact model is the authority." },
+      { question: "Is stainless steel better for high-heat cooking?", answer: "Airflow, element layout and basket geometry affect cooking more than the exterior finish. For high-heat use, check the model's maximum temperature and the manual's guidance rather than the finish." },
     ],
   }),
   buyingGuide({
@@ -294,10 +415,47 @@ const sourceBackedBuyingGuides: Guide[] = [
     title: "Best Air Fryers for French Fries: 24 Models for Better Browning",
     eyebrow: "French-fry performance guide",
     description: "Compare basket width, high-heat control and shake access for frozen fries, hand-cut potatoes and repeatable crisping without crowded pale layers.",
-    verdict: "COSORI TurboBlaze is the best all-round fry format; Ninja AF181 is the crispness-focused upgrade.",
-    verdictReason: "A six-quart square drawer gives fries useful spread while staying manageable. Ninja's MaxCrisp-positioned 6.5-quart model is the better specialist comparison when frozen-food browning is the priority.",
+    verdict: "COSORI TurboBlaze is the best all-round fry format; the Ninja AF181 is the crispness-focused upgrade for frozen fries.",
+    verdictReason: "A six-quart square drawer gives fries useful spread while staying manageable on a normal counter, which is the balance this guide is built around. The Ninja AF181's MaxCrisp-positioned 6.5-quart model is the better specialist comparison when frozen-food browning is the priority and the household cooks fries often enough to value that headroom. The five-quart Ninja is the compact value comparison for one or two portions — the same crisping logic in a smaller batch, for kitchens where the full six-quart drawer is more machine than the counter allows.",
     audience: "This guide is for cooks who judge an air fryer by how consistently it browns fries rather than how many presets fit on the control panel.",
     decisionLens: "Fries need exposed surface, dry exteriors and periodic movement. A deep basket loaded to the top can hold more potato but usually produces a less even result.",
+    introExtra: [
+      "A good fry is mostly about air and surface. Each piece needs hot air moving across a dry exterior, which is why the basket floor matters more than the total volume of the basket. A deep basket can hold more potato by weight, but the pieces in the middle steam instead of crisping, so the batch comes out uneven: brown on top, pale and soft underneath. The guides on this site repeat the same rule in different words — a loose layer beats a full basket — because it is the single most reliable predictor of a good result.",
+      "Frozen and fresh fries are different cooking problems, and the machine that handles one well does not automatically handle the other. Frozen fries arrive coated and portioned, so they mainly need heat, space and one good shake. Fresh potatoes need drying, a light even coating of oil and more attention to thickness, because a wet or uneven cut will cook unevenly whatever the machine. The temperature control criterion in this guide exists for exactly this reason: frozen fries, fresh potatoes and shoestring cuts need different heat and timing, and a single fry preset cannot cover all three.",
+      "Finally, the habit matters as much as the hardware. The best fry results come from cooking the amount that fits in one loose layer, shaking once when the recipe and manual call for it, and cooking a second batch rather than overloading the first. A machine with a comfortable handle and a stable crisper plate makes that habit easy; a machine that is awkward to shake will be shaken less. That is why shake access is a criterion here, alongside basket floor and temperature control.",
+    ],
+    contentSections: [
+      {
+        id: "basket-floor",
+        eyebrow: "Sizing",
+        title: "Basket floor beats basket volume for fries",
+        paragraphs: [
+          "Fries brown where hot air can reach them, and hot air can only reach exposed surfaces. A wide square basket spreads fries in a thinner layer than a deep round basket of the same volume, so more of each piece is exposed and fewer pieces sit in the middle steaming. The COSORI TurboBlaze's six-quart square drawer is the best all-round format in this comparison for exactly this reason: it is wide enough to spread a practical home batch while staying manageable on the counter.",
+          "The practical test is the layer, not the litre count. Picture the usual serving spread across the basket floor: if it lies in one loose layer with space between pieces, the size is right. If it piles two deep, the size is wrong for that serving, and the fix is a second batch rather than a bigger pile. Five to seven quarts is the practical home range in this guide's decision rules, but the range only works when the floor is wide — a tall narrow five-quart basket can hold less usable fry layer than a wide four-quart one.",
+          "Shape is part of the same story. Square drawers use their corners; round baskets waste them. A round basket of the same capacity simply fits less food in one layer than a square drawer does. When comparing models, ask for the basket floor dimensions rather than the headline capacity.",
+        ],
+      },
+      {
+        id: "frozen-vs-fresh",
+        eyebrow: "Technique",
+        title: "Frozen fries and fresh potatoes need different handling",
+        paragraphs: [
+          "Frozen fries are the easier case. They are already cut, dried and lightly coated, so the job is mostly heat and space: spread them in a loose layer, use the temperature the recipe and manual suggest, and shake once partway through. The Ninja AF181's MaxCrisp positioning suits this job because frozen-food browning rewards strong final heat — but the same heat can move thin fries quickly from golden to overdone, so watch the last minutes rather than walking away.",
+          "Fresh potatoes need more preparation and more judgement. Cut evenly, dry thoroughly and coat lightly and evenly; wet surfaces and uneven cuts are the usual reason fresh fries disappoint. Thick pieces need enough time for the inside to cook, which is why colour alone is not a reliable guide — a golden exterior can hide an undercooked centre. Follow the recipe for the exact cut and check that thick pieces are cooked through before serving.",
+          "Oil deserves a short word too. Many frozen fries already contain oil and need none added. Fresh fries often benefit from a light, even coating, but too much oil before crisping makes the surface greasy rather than crisp, and seasoning added too early can burn. Add salt and seasoning after the fries have crisped, when they will stick to the hot surface instead of scorching.",
+        ],
+      },
+      {
+        id: "fry-care",
+        eyebrow: "Care",
+        title: "Cleaning up after fry night",
+        paragraphs: [
+          "Fries leave starch and oil on the basket, the crisper plate and the seams around them, and the residue hardens quickly once it cools. The easiest routine is to soak the basket and plate in warm soapy water while the meal is being served, then wash before the residue sets. A comfortable handle and a crisper plate that lifts out cleanly make this routine painless; a plate that sticks or corners that cannot be reached make it a chore that gets postponed.",
+          "Check the manual before using any cleaning tool. Abrasive pads can scratch coatings and finishes, and the damage makes the next cleaning harder. Dry the basket and plate thoroughly before reassembling, because moisture trapped in tight seams is where odours start.",
+          "Finally, keep the habit that protects the machine: wipe the interior and the area around the heater after greasy batches, and do not let oil pool in the lower basket between uses. Fries are a high-frequency food in many households, so the cleaning routine you will actually repeat matters as much as the cooking performance.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B0C33CHG99", award: "Best overall for fries", reason: "The six-quart square basket balances spread, batch size and an everyday countertop footprint.", watchout: "For the crispest result, do not treat the full basket volume as usable one-layer capacity." },
       { asin: "B0CS3V8M9H", award: "Best high-heat fry specialist", reason: "The 6.5-quart MaxCrisp format is directly aligned with frozen foods and stronger final browning.", watchout: "Higher heat can move quickly from golden to overdone, especially with thin fries." },
@@ -316,6 +474,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Do fries need oil?", answer: "Many frozen fries already contain oil. Fresh fries often benefit from a light, even coating; follow the recipe and model guidance." },
       { question: "Why are my fries soggy?", answer: "Crowding, surface moisture and insufficient shaking are common causes. Reduce the load before simply adding more time." },
       { question: "Can I stack fries?", answer: "Some overlap is workable if you shake repeatedly, but a loose layer produces the most consistent crisping." },
+      { question: "How do I stop fries from sticking together?", answer: "Spread them in one loose layer, dry fresh potatoes thoroughly and shake once during cooking. Pieces that touch will stick and stay pale where they meet, so space matters more than any setting." },
+      { question: "Should I preheat the air fryer for fries?", answer: "It depends on the model and recipe. Some machines and recipes call for preheating, others do not. Follow the exact manual and the recipe you are using rather than assuming." },
     ],
   }),
   buyingGuide({
@@ -324,9 +484,46 @@ const sourceBackedBuyingGuides: Guide[] = [
     eyebrow: "Chicken-thigh air fryer guide",
     description: "Compare 61 models by basket width, probe support, rendered-fat cleanup and the space needed to brown bone-in or boneless chicken thighs safely.",
     verdict: "Ninja AF141 is the best practical starting point for two to four chicken thighs.",
-    verdictReason: "Its five-quart drawer is easier to size and clean than a large oven while providing a useful everyday layer. Instant Vortex 6QT is the better comparison for slightly larger batches; probe-equipped models help only when the probe workflow will actually be used.",
+    verdictReason: "Its five-quart drawer is easier to size and clean than a large oven while providing a useful everyday layer for two to four thighs — the batch this guide is built around. The Instant Vortex 6QT is the better comparison for slightly larger batches, trading a wider drawer for the same single-zone simplicity. Probe-equipped models help only when the probe workflow will actually be used: a thermometer left in its packaging adds nothing, while a food thermometer used in the thickest part of the meat is the check that actually confirms the 165°F USDA guidance for poultry.",
     audience: "This guide is for cooks who want browned chicken skin and a safely cooked center without buying a much larger appliance than the normal batch requires.",
     decisionLens: "Thigh size, bone-in versus boneless cuts and spacing change cook time. Use a food thermometer in the thickest part and cook poultry to 165°F rather than relying on skin color.",
+    introExtra: [
+      "Chicken thighs are forgiving in flavour and unforgiving in geometry. They are thick, uneven pieces with skin, bone and fat that cook at different rates, so the question is not how powerful the machine is but how the pieces sit in it. Skin-side up, spaced apart, with hot air reaching each piece — that arrangement browns the skin and cooks the centre at the same time. Packed tightly below the rim, the same thighs steam, the skin stays pale and the centres lag behind.",
+      "Everything in this guide is framed by one number: 165°F, the safe minimum internal temperature for poultry in USDA guidance, measured with a food thermometer in the thickest part away from the bone. Skin colour, cooking time and the machine's own doneness signals are all secondary to that measurement. A probe built into the machine can help, but only when the probe workflow is actually used; a separate food thermometer used correctly does the same job on any model in this comparison.",
+      "Then there is the batch question. Bone-in skin-on thighs release fat and need space, so a five- or six-quart basket suits a small household batch of two to four pieces. Larger bone-in pieces or meal-prep portions will usually need a second round, and that is a normal outcome rather than a failure of the machine. Dual zones help only when a side dish genuinely needs a different temperature or finish time; for thighs alone, one broad drawer usually browns a larger single layer than two narrow baskets.",
+    ],
+    contentSections: [
+      {
+        id: "thigh-spacing",
+        eyebrow: "Technique",
+        title: "Spacing, skin and the 165°F check",
+        paragraphs: [
+          "Place thighs skin-side up with space between them. The basket floor, not the total depth, controls how many brown evenly, because each piece needs exposed skin and moving air. Two thighs with a gap between them will crisp better than four squeezed together, and the second batch will be ready before the first has gone cold. This is the same loose-layer logic the site's other guides use, applied to a thicker cut.",
+          "Bone-in and boneless thighs are different cooking problems. Bone slows heat in the centre, skin adds fat that must render, and thickness varies from piece to piece even in one pack. Follow a recipe written for the exact cut you bought, and expect the pieces to finish at slightly different times. Turning can help even the browning, and a skin-side-up finish often improves the final crispness.",
+          "Verify doneness with a food thermometer in the thickest part, away from the bone. USDA guidance sets 165°F as the safe minimum for all poultry, and that measurement is the only reliable check. Crisp skin, clear juices and cooking time are supporting evidence, not substitutes — and measuring against the bone gives a falsely low reading that can mislead.",
+        ],
+      },
+      {
+        id: "fat-and-cleanup",
+        eyebrow: "Care",
+        title: "Rendered fat: handling and cleanup",
+        paragraphs: [
+          "Bone-in skin-on thighs release a noticeable amount of fat, which collects below the crisper plate during cooking. A secure plate that lifts out safely and a lower basket with accessible corners make the difference between a quick clean and a greasy chore. Let the fat cool enough to handle safely, then dispose of it properly rather than pouring it down the sink.",
+          "Do not let rendered fat sit in a cold basket overnight. It hardens, smells and becomes much harder to remove, and it can attract pests in a warm kitchen. The routine that works is the same one the site's cleaning guidance recommends: soak the basket and plate in warm soapy water while the meal is served, wash before the residue hardens, and dry thoroughly before reassembling.",
+          "The same care applies to the machine's interior. Wipe the area around the heater and the basket seat after fatty batches, following the manual's guidance on what can be wiped and what should be left alone. A machine that is cleaned after each fatty batch stays pleasant; one that is cleaned weekly accumulates grease in places that are hard to reach.",
+        ],
+      },
+      {
+        id: "sides-and-zones",
+        eyebrow: "Meals",
+        title: "Cooking thighs with a side: one zone or two",
+        paragraphs: [
+          "A thigh dinner is usually a thigh plus a side, and the side is what decides whether a second zone earns its counter space. If the vegetables or starch can share the thigh's temperature and finish at the same time, one broad drawer does the whole meal in a single layer — the six-quart Instant Vortex format in this guide is built for exactly that. If the side needs a different temperature or a different finish time, a dual-zone machine lets the two run independently and finish together.",
+          "The mistake is to buy two zones for a timing conflict that rarely happens. Many households cook the thighs first, then the side in the same basket while the meat rests — a routine that needs no second zone at all. Before paying for dual baskets, count how often the side genuinely needs different settings in the same twenty minutes.",
+          "When a side does share the basket, keep the spacing rule. Vegetables tucked between thighs will steam rather than brown, and a crowded basket slows the thighs as well. Give each food its own area on the floor, and if the layer gets crowded, cook the side separately. A second short round beats a single crowded one.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B0CSZ7WBYW", award: "Best everyday thigh cooker", reason: "Five quarts offers a practical layer for a small household and keeps the basket manageable at the sink.", watchout: "Large bone-in pieces or meal prep portions may need a second round." },
       { asin: "B07VM1FT8W", award: "Best larger single basket", reason: "The six-quart Instant Vortex format adds spread for several thighs without the width of a dual-zone appliance.", watchout: "One zone cannot coordinate a side at a different temperature." },
@@ -345,6 +542,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Are bone-in thighs different from boneless?", answer: "Yes. Thickness, bone and skin change timing. Follow a recipe for the exact cut and verify doneness with a thermometer." },
       { question: "What internal temperature is safe?", answer: "USDA guidance is 165°F for all poultry, measured with a food thermometer in the thickest part away from bone." },
       { question: "Do thighs need flipping?", answer: "Many recipes benefit from turning, although skin-side-up finishing can improve browning. Follow the recipe and model manual." },
+      { question: "Can I cook frozen chicken thighs in an air fryer?", answer: "Follow a recipe written for frozen thighs and the exact manual for your model. Frozen pieces need more time and more even spacing, and the 165°F thermometer check matters even more because the outside can brown while the centre lags." },
+      { question: "Why are my chicken thighs dry?", answer: "Overcooking is the usual cause, and it often follows from judging doneness by time or colour alone. Use a food thermometer, pull the thighs at 165°F in the thickest part, and let them rest briefly before cutting." },
     ],
   }),
   buyingGuide({
@@ -353,9 +552,46 @@ const sourceBackedBuyingGuides: Guide[] = [
     eyebrow: "Value-first air fryer guide",
     description: "Compare affordable air fryers by usable basket area, essential controls, cleaning access and replacement support instead of a temporary sale badge.",
     verdict: "Ninja AF141 is the safer value baseline; Bella Slim and Chefman offer stronger space or capacity tradeoffs.",
-    verdictReason: "A budget pick should reduce purchase cost without creating batch, cleanup or support problems. Ninja's five-quart format is a balanced baseline, Bella's slim body targets tight counters, and Chefman's eight-quart drawer targets larger value batches.",
+    verdictReason: "A budget pick should reduce purchase cost without creating batch, cleanup or support problems — that is the test every model in this guide is judged against. Ninja's five-quart format is a balanced baseline because it covers common one- and two-person meals in a single layer without excess complexity. Bella's slim four-quart body targets tight counters where width is the constraint, and Chefman's eight-quart drawer targets larger value batches for households that cook family portions. None of them is the cheapest listing on the page, and that is deliberate: the cheapest listing is rarely the best value once fit, cleaning and support are counted.",
     audience: "This guide is for shoppers who want a dependable air-frying workflow at a lower purchase price and are willing to skip premium connectivity or complex presets.",
     decisionLens: "Price changes constantly, so value is judged by format, normal batch, controls, cleaning and part support. Check the current offer only after fit is established.",
+    introExtra: [
+      "Value is not the lowest price. A machine that costs less but forces two batches for every meal, is miserable to clean or cannot get a replacement basket will cost more in time and frustration than the saving was worth. This guide judges value by fit first: the basket shape and batch size for your normal meals, the controls you will actually use, the cleaning access, and whether the exact model has warranty, manual and replacement parts available. Price is compared only after those are settled — and only as the live offer on the day, because prices change constantly.",
+      "Budget machines often compensate for a lower price with a long list of presets, and the list can look like value. In practice, reliable time and temperature control matter far more than a preset menu. Most meals are cooked with a temperature, a time and a shake or turn; a machine that does those three things clearly and repeatably is worth more than one with twenty presets and a confusing panel. The criteria in this guide put essential controls ahead of the preset count for exactly this reason.",
+      "The other common trap is capacity. A small price gap between a five-quart and an eight-quart model can make the larger one look like a bargain, but a large basket that is only ever filled halfway wastes counter space, sink space and storage — and its size does not make a single portion cook better. Fix the useful capacity for your household first, then compare the offers within that size. The decision rules below follow the same order.",
+    ],
+    contentSections: [
+      {
+        id: "fit-before-price",
+        eyebrow: "Value",
+        title: "Fix the fit first, then compare prices",
+        paragraphs: [
+          "Start with the meal, not the offer. Map the normal batch — one or two portions, a protein and a side, a family serving — onto a basket floor, in one loose layer. Around five to six quarts is the strong general-purpose range in this guide, but smaller households should size around their normal layer and larger ones around theirs. A discount on the wrong format creates more batches and lower value, however large the saving looks.",
+          "Then check the controls the household will actually use. Temperature, time and a clear start or pause workflow matter more than a long preset menu or connectivity that nobody will set up. If several people will use the machine, the panel should be understandable to all of them without a manual on the counter. A budget machine with simple, reliable controls is a better buy than a cheaper one with a confusing interface.",
+          "Only then compare the live prices. Prices change constantly, so treat any offer as data for today, not a permanent fact about the model. Compare two or three models that already fit your capacity, space and cleaning needs, and check the exact model suffix — a similar-looking variant can have different capacity, controls or warranty.",
+        ],
+      },
+      {
+        id: "support-and-parts",
+        eyebrow: "Ownership",
+        title: "Warranty, manuals and replacement parts are part of the price",
+        paragraphs: [
+          "A budget air fryer is only cheap while it works, and the parts that decide that are not on the listing page. Check the warranty, the manual and the availability of replacement parts for the exact model before buying, rather than relying on brand reputation alone. The basket, crisper plate and any handle are the parts that wear or break first, and a model whose basket is no longer sold can become unusable from a single dropped plate.",
+          "The manual matters twice over: it documents the electrical requirements, the ventilation clearances and the cleaning rules for the exact model, and it is the reference for any warranty claim. Save it before purchase, and check that the model suffix on the listing matches the manual — a one-letter difference can mean a different capacity or control set.",
+          "This is also where the Ninja AF141 earns its position as the baseline in this guide. A five-quart single-basket format with straightforward controls is easier to support, clean and replace parts for than a more complex machine at the same price. The Bella Slim and Chefman alternatives trade some of that simplicity for space or capacity, and those trades are worth making only when the household genuinely needs them.",
+        ],
+      },
+      {
+        id: "budget-care",
+        eyebrow: "Care",
+        title: "Making a budget machine last",
+        paragraphs: [
+          "A low purchase price is not helpful if the crisper plate is frustrating to remove or a replacement basket is unavailable, and it is not helpful if the machine is cleaned so rarely that residue bakes on. Soak the basket and plate in warm soapy water while the meal is served, wash before residue hardens, and dry thoroughly before reassembling. Avoid abrasive tools unless the exact manual explicitly permits them.",
+          "Give the machine its clearances. Budget models are not exempt from ventilation requirements, and a machine pushed against a wall or under a low cabinet will run hotter and age faster. Keep the rear and side gaps the manual requires, and give the drawer a safe landing zone for a hot basket.",
+          "Finally, keep the habits that cost nothing: do not overload the basket to save a batch, do not use metal utensils that scratch the cooking surface unless the manual permits them, and do not ignore a loose handle or a sticking plate. Small problems caught early stay small; ignored, they are what end a budget machine's life.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B0CSZ7WBYW", award: "Best balanced budget baseline", reason: "The five-quart single-basket format covers common one- and two-person meals without excess complexity.", watchout: "It is rarely the cheapest listing on the page, so compare the live price once the fit is right." },
       { asin: "B0CYJDVT31", award: "Best space-saving value", reason: "The four-quart slim format prioritizes counter width and straightforward everyday portions.", watchout: "A narrow basket can limit broad foods even when total volume sounds adequate." },
@@ -374,6 +610,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Are presets important?", answer: "Not for most buyers. Reliable time and temperature control matter more than a long preset list." },
       { question: "What capacity gives the best value?", answer: "Around five to six quarts is a strong general-purpose range, but smaller or larger households should size around their normal layer." },
       { question: "What should never be sacrificed?", answer: "Clear electrical documentation, stable handling, intact food-contact surfaces and a safe, understandable control workflow." },
+      { question: "Is a cheap air fryer safe?", answer: "Safety depends on the exact model's electrical documentation, build and manual rather than its price. Check for clear electrical requirements, stable handling, intact food-contact surfaces and a safe, understandable control workflow before buying." },
+      { question: "Should I buy a refurbished budget air fryer?", answer: "Only from a source with a clear warranty and return policy, and only after confirming the exact model, its manual and replacement part availability. A refurbished unit without warranty support can cost more than a new budget model when a part fails." },
     ],
   }),
   buyingGuide({
@@ -411,9 +649,46 @@ const sourceBackedBuyingGuides: Guide[] = [
     eyebrow: "Two-zone air fryer guide",
     description: "Compare 20 dual-basket air fryers by individual basket width, synchronized finishing, removable dividers and the counter space required for two temperatures.",
     verdict: "Ninja DZ201 is the best proven two-zone baseline; DZ550 is the probe upgrade and COSORI TwinFry is the flexible-divider alternative.",
-    verdictReason: "The DZ201 defines the straightforward two-independent-basket workflow. DZ550 adds thermometer guidance for buyers who will use it, while TwinFry can exchange two zones for one larger open area.",
+    verdictReason: "The DZ201 defines the straightforward two-independent-basket workflow: two four-quart baskets, synchronized finishing and matched cooking options, with nothing extra to learn. The DZ550 expands capacity and adds thermometer guidance for buyers who will actually use the probe — a feature that earns its cost only when it is used, not when it stays in a drawer. The COSORI TwinFry is the flexible-divider alternative, able to exchange two zones for one larger open area, which removes the narrow-basket compromise on the days when one wide batch matters more than two separate ones.",
     audience: "This guide is for households that repeatedly cook a main and side, two dietary portions or two foods with different times and temperatures.",
     decisionLens: "Total capacity can hide two narrow baskets. Compare each zone's floor area and decide whether you need separation every week or one wide basket more often.",
+    introExtra: [
+      "A dual-basket air fryer answers one question: do two foods in this household genuinely need different temperatures or different finish times, on the same evening, often enough to pay for a second zone? A main and a side, two dietary portions, two sauces or two timings — if that conflict happens most nights, two zones are a real solution. If it happens once a month, one wide basket plus a short second round is the simpler and often cheaper answer. This guide is built around that test, because total capacity is the number that misleads most often here.",
+      "Total capacity hides the shape of each zone. Ten total quarts sounds generous until the two baskets are measured separately and each turns out too narrow for a fillet, a flatbread or a loose layer of vegetables. Compare each zone's floor area on its own, and decide whether the foods you actually cook will lie flat in one zone. The criteria below ask exactly this: measure what each basket holds independently, because two headline quarts do not help if a fillet cannot lie flat.",
+      "Two zones also cost counter width and sink volume. A dual body is wide, its handle-to-wall footprint is larger than a single drawer, and every meal produces two baskets and two crisper plates to wash. That cost is worth paying when the timing conflict is weekly; it is a daily tax when it is not. The TwinFry's removable divider is the interesting middle ground: two zones when separation matters, one open mega-zone when a broad batch matters more.",
+    ],
+    contentSections: [
+      {
+        id: "per-zone-floor",
+        eyebrow: "Sizing",
+        title: "Compare each zone, not the total",
+        paragraphs: [
+          "The most important measurement on a dual-basket machine is the floor of one basket. Lay the foods you cook most often — a fillet, a flatbread, a portion of vegetables — into one zone and see whether they lie flat in a single layer. If they do not, the total capacity is irrelevant: the food will stack, steam and brown unevenly, whatever the headline number says. The Ninja DZ201's two four-quart baskets are the baseline here because each zone is wide enough for a practical portion; narrower zones in other models can be a poor trade for the extra total volume.",
+          "The second measurement is the counter. A dual body is wide, and the full handle-to-wall footprint includes the drawer travel and the ventilation gaps the manual requires. Measure the counter depth and width, then the height to the cabinet above, before the machine arrives. A machine that fits the shelf but cannot open both drawers fully is not a two-zone machine in daily use.",
+          "Finally, consider the one-zone question. Some households need separation every night; others need it once a week and a wide single basket the rest of the time. The COSORI TwinFry's removable divider addresses exactly this pattern, turning two zones into one open mega-zone. If your cooking alternates between the two patterns, that flexibility is worth more than a slightly larger total capacity.",
+        ],
+      },
+      {
+        id: "sync-finish",
+        eyebrow: "Workflow",
+        title: "Sync Finish, Match Cook and the dinner timing problem",
+        paragraphs: [
+          "Two zones create a timing problem that one basket never has: foods that start together finish apart, or foods that finish together must start apart. Match Cook copies the same settings to both zones, which is useful when the two baskets hold the same food in two portions. Sync Finish is different: it staggers the start times so foods with different cook durations finish at the same moment, which is what a main-and-side dinner actually needs.",
+          "The distinction matters because the two features solve different problems, and confusing them is one of the common mistakes in this guide. Match Cook does not coordinate finish times; Sync Finish does not copy settings. Before buying, confirm which workflow the model actually offers and whether its controls make the distinction clear. A household that mainly cooks two portions of the same food needs Match Cook; a household that cooks a main and a side needs Sync Finish.",
+          "The probe is a separate question. The DZ550 adds thermometer guidance for protein doneness, which is genuinely useful when the probe workflow will be used — inserting the probe, trusting its reading, and confirming with a separate food thermometer when it matters. A probe that remains in a drawer adds cost, cleaning and storage without any benefit, so buy the probe model only when the household will use it.",
+        ],
+      },
+      {
+        id: "dual-care",
+        eyebrow: "Care",
+        title: "Washing two baskets without dreading it",
+        paragraphs: [
+          "Two baskets mean two sets of baskets and plates to wash, and the volume adds up: four removable pieces after a two-zone dinner, plus any divider. The routine that keeps this manageable is the same one the site's cleaning guidance recommends — soak in warm soapy water while the meal is served, wash before residue hardens, and dry thoroughly — applied twice. A divider that is easy to seal and clean earns its keep; one that traps grease in its seal becomes the part nobody wants to wash.",
+          "Check the manual for what can be washed how. Some baskets and plates are dishwasher-safe; others are not, and the manual for the exact model is the authority. Avoid abrasive tools unless the manual explicitly permits them, and dry bare metal and coated parts alike before reassembling, because moisture in tight seams is where odours start.",
+          "The width question returns at the sink as well as the counter. Two wide baskets need more sink space and more drying space than one drawer, and a household with a small sink will feel that every night. If the kitchen is tight, the TwinFry's single open zone has a quiet advantage: one broad basket to wash on the nights when separation is not needed.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B089TQWJKK", award: "Best two-zone baseline", reason: "The Ninja DZ201 offers two independent four-quart baskets with synchronized finish and matched cooking options.", watchout: "Each basket is narrower than a large single drawer and the body is wide." },
       { asin: "B0B15Q3HCQ", award: "Best smart-probe upgrade", reason: "The DZ550 expands capacity and adds a thermometer for protein doneness guidance.", watchout: "The probe and larger body add cost, cleaning and storage." },
@@ -432,6 +707,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "What does Sync Finish do?", answer: "It coordinates start times so foods with different cook durations finish together; exact controls vary by model." },
       { question: "Are removable dividers useful?", answer: "Yes when you alternate between two small foods and one broad batch, provided the divider is easy to seal and clean." },
       { question: "What is the main downside?", answer: "Counter width and two sets of baskets and plates to wash." },
+      { question: "Can I use only one basket in a dual air fryer?", answer: "Yes — most dual models run one zone alone. That is useful for small meals, but remember you are still heating and washing a wide two-zone body for a one-zone job." },
+      { question: "Do dual baskets cook slower than one large basket?", answer: "Not necessarily, but each zone is narrower, so a large single layer may need two rounds in a dual machine where one wide drawer would do it in one. Compare per-zone floor area, not total capacity." },
     ],
   }),
   buyingGuide({
