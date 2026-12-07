@@ -135,7 +135,7 @@ EXTRA_RECORDS = [
         "asin": "B096X9LGJ1",
         "title": "Ninja Foodi DZ401 10 Quart 6-in-1 DualZone XL Air Fryer, 2 Independent Baskets, Match Cook & Smart Finish",
         "image": "https://m.media-amazon.com/images/I/61A3ePViuoL._AC_SL1500_.jpg",
-        "amazonUrl": "https://www.amazon.com/dp/B096X9LGJ1?tag=visitbest07-20",
+        "amazonUrl": "https://www.amazon.com/dp/B096X9LGJ1?tag=countercrav0a-20",
     },
 ]
 

@@ -120,7 +120,7 @@ def extract_products(path: Path) -> list[dict[str, object]]:
                 "title": title,
                 "image": large_amazon_image(original_image),
                 "originalImage": original_image,
-                "amazonUrl": f"https://www.amazon.com/dp/{asin}?tag=visitbest07-20",
+                "amazonUrl": f"https://www.amazon.com/dp/{asin}?tag=countercrav0a-20",
             }
         )
 
