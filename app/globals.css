@@ -49,6 +49,10 @@ html {
   scroll-behavior: smooth;
   background: var(--bg);
   -webkit-text-size-adjust: 100%;
+  /* Safety net: no element may ever widen the page past the viewport, which
+     would cut content off at the right edge or add horizontal scrolling.
+     `clip` (not `hidden`) keeps sticky positioning working. */
+  overflow-x: clip;
 }
 
 body {
@@ -1168,6 +1172,32 @@ p {
   font-size: 0.78rem;
   letter-spacing: 0.04em;
   text-align: center;
+}
+
+/* ------------------------------------------------------------------ hero layout guards
+   The three hero grids use minmax() tracks with a fixed-pixel minimum on the
+   media column. Grid items default to min-width: auto (their min-content),
+   so a wide headline word, a long author line, or a large intrinsic image
+   could force a track wider than the shell and push the media column off
+   the right edge of the viewport. These guards let every hero item shrink
+   to its column, keep the media inside the shell, and show the full product
+   photo in hero plates instead of the cropped plate zoom. */
+.hero-layout > *,
+.page-hero-grid > *,
+.article-hero-grid > * {
+  min-width: 0;
+}
+
+.page-hero-media,
+.article-hero-media {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.hero-pick .plate img,
+.page-hero-media .plate img,
+.article-hero-media .plate img {
+  transform: none;
 }
 
 .filter-nav {
