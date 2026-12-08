@@ -791,6 +791,42 @@ p {
   font-size: 1rem;
 }
 
+/* ------------------------------------------------------------------ trending strip */
+.trending-strip {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 28px;
+  padding: 22px 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.trending-strip .plate {
+  box-shadow: none;
+}
+
+.trending-copy h2 {
+  margin-bottom: 6px;
+  font-size: 1.35rem;
+}
+
+.trending-copy p {
+  margin: 0 0 8px;
+  color: var(--ink-2);
+  font-size: 1rem;
+}
+
+.trending-copy .brand-line {
+  margin-bottom: 0;
+}
+
+.trending-actions {
+  justify-content: flex-end;
+}
+
 /* ------------------------------------------------------------------ cards */
 .category-grid {
   display: grid;
@@ -2166,6 +2202,16 @@ p {
     justify-content: flex-start;
   }
 
+  .trending-strip {
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .trending-actions {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+
   .article-jumpbar {
     top: 0;
   }
@@ -2262,6 +2308,12 @@ p {
   .closing-cta,
   .article-callout {
     padding: 28px 24px;
+  }
+
+  .trending-strip {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 16px;
+    padding: 18px 20px;
   }
 
   .verdict-box {
