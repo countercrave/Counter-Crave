@@ -141,7 +141,7 @@ export default function MethodologyPage() {
     image: [lead.image],
     dateModified: "2026-12-08",
     datePublished: "2026-12-08",
-    author: { "@type": "Person", name: "Saahil", jobTitle: "Founder of CounterCrave" },
+    author: { "@type": "Person", name: "Saahil", jobTitle: "Founder of CounterCrave", url: "https://countercrave.com/about", sameAs: ["https://www.linkedin.com/in/sahildigitalmarketing"] },
     publisher: { "@type": "Organization", name: "CounterCrave" },
     mainEntityOfPage: "https://countercrave.com/methodology",
   };

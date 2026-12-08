@@ -44,8 +44,32 @@ const steps = [
 
 export default function AboutPage() {
   const lead = categories[0];
+  const authorSchemas = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      name: "Saahil",
+      jobTitle: "Founder of CounterCrave",
+      url: "https://countercrave.com/about",
+      sameAs: ["https://www.linkedin.com/in/sahildigitalmarketing"],
+      description:
+        "Saahil is the founder of CounterCrave. He researches and compares kitchen appliances — air fryers, blenders, coffee makers and more — so buyers can pick the model that fits their cooking, space and budget.",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      name: "Navjeet Kamboj",
+      url: "https://countercrave.com/about",
+      sameAs: ["https://in.linkedin.com/in/navjeet-kamboj", "https://www.instagram.com/jeet_7.7/"],
+      description: "Navjeet Kamboj is an author at CounterCrave.",
+    },
+  ];
   return (
     <main id="main-content">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(authorSchemas) }}
+      />
       <section className="page-hero">
         <div className="shell page-hero-grid">
           <div>
@@ -67,6 +91,33 @@ export default function AboutPage() {
             </div>
             <figcaption>{totalCatalogProducts} product listings compared · {uniqueCatalogAsins} distinct models · {guides.length} guides</figcaption>
           </figure>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="shell">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow">About the authors</span>
+              <h2>The people behind CounterCrave.</h2>
+            </div>
+          </div>
+          <div className="page-prose">
+            <div>
+              <h3>Saahil</h3>
+              <p>Saahil is the founder of CounterCrave. He researches and compares kitchen appliances — air fryers, blenders, coffee makers and more — so buyers can pick the model that fits their cooking, space and budget.</p>
+              <p>
+                <a href="https://www.linkedin.com/in/sahildigitalmarketing" target="_blank" rel="noopener">Saahil on LinkedIn</a>
+              </p>
+            </div>
+            <div>
+              <h3>Navjeet Kamboj</h3>
+              <p>Navjeet Kamboj is an author at CounterCrave.</p>
+              <p>
+                <a href="https://in.linkedin.com/in/navjeet-kamboj" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/jeet_7.7/" target="_blank" rel="noopener">Instagram</a>
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 

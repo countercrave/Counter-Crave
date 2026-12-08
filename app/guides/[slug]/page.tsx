@@ -121,6 +121,13 @@ export default async function GuidePage({ params }: GuidePageProps) {
     .filter((candidate) => candidate.category === guide.category && candidate.slug !== guide.slug)
     .slice(0, 3);
 
+  const authorSchema = {
+    "@type": "Person",
+    name: "Saahil",
+    jobTitle: "Founder of CounterCrave",
+    url: `${origin}/about`,
+    sameAs: ["https://www.linkedin.com/in/sahildigitalmarketing"],
+  };
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -129,7 +136,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
     image: [lead.src],
     dateModified: guide.updatedIso ?? "2026-08-22",
     datePublished: "2026-08-22",
-    author: { "@type": "Organization", name: "CounterCrave Editorial" },
+    author: authorSchema,
     publisher: { "@type": "Organization", name: "CounterCrave" },
     mainEntityOfPage: `${origin}/guides/${guide.slug}`,
   };
@@ -167,7 +174,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
         name: guide.title,
         image: [lead.src],
         description: guide.description,
-        author: { "@type": "Organization", name: "CounterCrave Editorial" },
+        author: authorSchema,
         dateModified: "2026-08-22",
         recipeYield: "2 side servings",
         prepTime: "PT20M",
@@ -216,8 +223,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
               <li>{picks.length} top picks</li>
             </ul>
             <div className="author-line">
-              <span className="author-avatar" aria-hidden="true">CC</span>
-              <span><strong>CounterCrave Editorial</strong><br />Product-fit research, not sponsored rankings</span>
+              <span className="author-avatar" aria-hidden="true">S</span>
+              <span><strong><Link href="/about">Saahil</Link></strong><br />Founder of CounterCrave · Product-fit research, not sponsored rankings</span>
             </div>
           </div>
           {picks[0] && (
