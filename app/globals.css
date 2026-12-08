@@ -2423,6 +2423,8 @@ p {
 .article-meta { display: flex; flex-wrap: wrap; gap: 0; margin: 25px 0 21px; padding: 0; list-style: none; color: var(--ink-2); font-size: .78rem; font-weight: 600; }
 .article-meta li + li::before { margin-inline: 10px; color: var(--paprika); content: "•"; }
 .author-line { display: flex; align-items: center; gap: 12px; color: var(--ink-2); font-size: .82rem; line-height: 1.4; }
+.author-line > span:last-child { min-width: 0; overflow-wrap: break-word; }
+.page-hero-grid .author-line { max-width: 560px; margin-bottom: 26px; }
 .author-line strong { color: var(--ink); font-family: var(--display); }
 .author-avatar { display: grid; width: 42px; height: 42px; flex-shrink: 0; place-items: center; color: white; background: var(--enamel); border: 2px solid var(--ink); border-radius: 50%; font-family: var(--display); font-size: .74rem; font-weight: 800; }
 .article-hero-media { margin: 0; }
