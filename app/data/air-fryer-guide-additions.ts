@@ -66,11 +66,48 @@ const sourceBackedBuyingGuides: Guide[] = [
       "Compare glass, stainless-steel and explicitly PFAS-free cooking systems without confusing an exterior finish, viewing window or marketing phrase with the actual food-contact surface.",
     verdict: "Start with an exact food-contact-material claim, then choose the basket format that fits your meals.",
     verdictReason:
-      "The COSORI Iconic is the clearest conventional-drawer starting point because it pairs a stainless-steel exterior with a PFAS-free ceramic coating. Choose a Ninja Crispi glass system when visible glass food contact matters more than maximum one-batch capacity.",
+      "The COSORI Iconic is the clearest conventional-drawer starting point because it pairs a stainless-steel exterior with a PFAS-free ceramic coating, which keeps the material story simple to verify in one manual. Choose a Ninja Crispi glass system when visible glass food contact matters more than maximum one-batch capacity, and treat the six-quart COSORI TurboBlaze as the familiar all-round comparison when a square drawer and an explicit coating statement are the priorities.",
     audience:
       "This guide is for shoppers who want to reduce uncertainty around coatings and food-contact materials while still buying an air fryer that cooks useful portions.",
     decisionLens:
       "“Stainless steel,” “glass” and “PFAS-free” describe different parts or claims, so verify exactly which basket, tray, rack or coating touches food.",
+    introExtra: [
+      "The word non-toxic appears on a lot of air fryer listings, and it means less than it seems to. There is no single standard behind the phrase, so one listing can use it for a ceramic coating, another for a glass vessel and another for a stainless exterior — three different claims about three different parts of the machine. This guide treats the phrase as a starting question, not an answer, and the answer it looks for is always the same: exactly which part touches the food, and what is that part made of?",
+      "Three material families dominate the PFAS-aware end of the market, and each trades something away. Glass makes food contact visible and gives a different ownership feel, but it is heavier, breakable and usually offers less open cooking area than a large square drawer. Stainless steel is durable and familiar, but a stainless exterior does not automatically mean an uncoated stainless cooking surface — the basket interior, crisper plate and rack each need their own check. Ceramic-coated drawers keep the familiar basket workflow, but the coating is a wear item whose care and replacement matter.",
+      "Verification is a habit, not a one-time search. Claims change between model revisions, retailer summaries simplify manufacturer wording, and the same model name can cover different production runs. Before buying, read the current manual for the exact model and revision, save the material statement, and confirm that replacement baskets, trays or containers remain available. A material preference is only useful while the parts that carry it can still be bought.",
+    ],
+    contentSections: [
+      {
+        id: "pfas-terms",
+        eyebrow: "Terminology",
+        title: "PFAS, PTFE and ceramic: what the words actually claim",
+        paragraphs: [
+          "PFAS is a broad family of synthetic chemicals, and the term covers many different substances used across many industries. When an air fryer listing says PFAS-free, it is making a claim about the materials in that product, not a statement about the whole chemical family. The useful question is always narrower: which parts does the claim cover, and does the manufacturer documentation for the exact model say so?",
+          "PTFE and PFOA are more specific terms, and they are not interchangeable with PFAS-free. PTFE is the chemical name for the polymer used in some nonstick coatings; PFOA is a different substance that was historically used in making some fluoropolymers. A listing that says PTFE-free is making a narrower claim than one that says PFAS-free, and a listing that says PFOA-free is narrower still. Read the exact phrase and check it against the manual rather than assuming one term implies the others.",
+          "Ceramic coating is a material description, not a safety certification. It usually refers to a coating applied over a metal basket, and the manufacturer may describe it as PFAS-free — but the coating's composition, its durability and its care requirements all live in the exact manual. A ceramic-coated basket still needs the same checks as any coated surface: what is underneath, how it should be cleaned, and what happens when the coating wears.",
+        ],
+      },
+      {
+        id: "food-contact-check",
+        eyebrow: "Verification",
+        title: "How to check every food-contact part before you buy",
+        paragraphs: [
+          "An air fryer has several parts that touch food, and a claim about one of them says nothing about the others. The basket body, the crisper plate, the rack, the lid and any included accessories each need a separate check. Start with the manual's parts diagram and work through it piece by piece, noting the material of each one. A glass vessel with a coated crisper plate is a different product from a glass vessel with a glass or steel plate, and the listing rarely makes the distinction.",
+          "The exterior is the most common source of confusion. Stainless steel, in particular, is often used to describe the outer shell, while the basket interior uses a different material or coating entirely. The same applies to viewing windows and handles, which are frequently described with material words that do not apply to the cooking surface. When a listing says stainless steel, ask which part — and if the answer is not in the listing, the manual is the next place to look.",
+          "Model numbers and revisions matter because material claims can change. A coating statement for last year's revision may not describe this year's production, and retailer summaries often copy an older description. Confirm the claim for the exact model number and revision you are about to buy, and save the manual or the manufacturer's statement at the time of purchase so the claim is on record if anything changes later.",
+        ],
+      },
+      {
+        id: "material-care",
+        eyebrow: "Care",
+        title: "Caring for glass, stainless and ceramic surfaces",
+        paragraphs: [
+          "Each material family has its own cleaning rules, and following the wrong ones shortens the life of the surface. Glass vessels need gentle handling and protection from sudden temperature changes and knocks; they are heavier than drawers and can chip or crack if dropped. Stainless surfaces tolerate more scrubbing but can still be scratched, and scratches in a cooking surface collect residue and become harder to clean over time.",
+          "Ceramic coatings need the most careful routine. Avoid abrasive tools and harsh scouring unless the exact manual explicitly permits them, let the basket cool before soaking it, and dry it thoroughly before storing — trapped moisture in seams and under the crisper plate is where odours start. A coating that is treated gently lasts longer; one that is scrubbed aggressively wears faster, and once a coating is damaged it cannot be restored.",
+          "Replacement parts are the long-term test of any material choice. Before buying, check that the manufacturer still sells the basket, crisper plate, rack or glass container for the exact model. A material preference only survives while those parts are available — a glass vessel that cannot be replaced, or a coated basket that is no longer sold, turns a small breakage into the end of the appliance.",
+        ],
+      },
+    ],
     picks: [
       {
         asin: "B0FJYK886N",
@@ -114,6 +151,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Is a glass air fryer automatically coating-free?", answer: "The main vessel may be glass, but lids, crisper plates, racks or accessories can use other materials. Verify every food-contact component." },
       { question: "What does PFAS-free ceramic coating mean?", answer: "It is a manufacturer material claim that should be checked for the exact model. Read the current manual rather than a retailer summary." },
       { question: "Which format is easiest to own?", answer: "A square drawer is usually the most familiar. Glass improves visibility but is heavier; oven cavities offer flexibility but create more surfaces to clean." },
+      { question: "What does PFAS-free mean on an air fryer listing?", answer: "It is a manufacturer claim that the product's materials do not contain PFAS, a broad family of synthetic chemicals. Check the exact manual for the model, because the claim may cover only some parts and the wording varies between manufacturers." },
+      { question: "Do ceramic coatings wear out?", answer: "Like any coating, a ceramic coating wears with use, heat and cleaning. Follow the care instructions in the exact manual, avoid abrasive tools unless they are explicitly permitted, and check that a replacement basket is available for the model." },
     ],
   }),
   buyingGuide({
@@ -124,9 +163,46 @@ const sourceBackedBuyingGuides: Guide[] = [
       "A complete comparison of toaster-oven air fryers by cavity shape, rack positions, door clearance, sheet-pan fit and the cleanup cost of replacing several appliances.",
     verdict: "Choose the Nuwave Bravo XL Pro when adjustment and oven-style capacity matter more than drawer simplicity.",
     verdictReason:
-      "It combines air frying, oven functions and a grill format in one cavity. The Ninja Foodi XL Pro is the better comparison for buyers who want a familiar large air-oven layout, while the Cuisinart TOA-70 keeps controls comparatively direct.",
+      "It combines air frying, oven functions and a grill format in one cavity, which is the combination that makes a single countertop machine plausible as a replacement for several appliances. The Ninja Foodi XL Pro is the better comparison for buyers who want a familiar large air-oven layout with sheet-pan room, while the Cuisinart TOA-70 keeps controls comparatively direct for households that do not want to learn a new menu system.",
     audience: "This guide is for buyers who want toast, baking, broiling and air frying in one countertop cavity.",
     decisionLens: "Interior width, rack geometry and door swing matter more than the advertised quart count because they determine what cookware and food actually fit.",
+    introExtra: [
+      "A toaster oven air fryer is bought to replace things: the toaster, the small oven, sometimes the basket fryer as well. It earns that role only when the cavity genuinely fits the foods you cook most — toast, a pizza, a sheet pan of vegetables, a small casserole — without forcing you to cut things down or cook in halves. That is why this guide starts with interior width, rack geometry and door clearance rather than the advertised quart count, which says almost nothing about what actually fits.",
+      "The trade for that versatility is space and time. A larger cavity takes longer to heat and to move air through than a compact drawer, so a single portion of fries will usually be slower here than in a basket fryer. What you gain is breadth: toast for four, a whole pizza, a tray of roasted vegetables and a baked dish can all come out of the same machine. Buyers who cook one portion at a time will feel the trade every day; buyers who cook for a household will feel the benefit.",
+      "Daily life with one of these machines is about racks and surfaces. Racks move up and down for toast, baking, broiling and air frying, and each position changes how the heat reaches the food. The cavity has more interior surface than a drawer — ceiling, fan guard, door glass, crumb tray — and grease reaches all of it. The right machine is the one whose racks are easy to move, whose crumb tray slides out cleanly and whose door glass can be wiped without a disassembly project.",
+    ],
+    contentSections: [
+      {
+        id: "cavity-size",
+        eyebrow: "Cavity size",
+        title: "Cavity size: what actually fits inside",
+        paragraphs: [
+          "Start with the foods, not the numbers. Count the slices of toast you make on a normal morning, measure the diameter of the pizza you buy most often, and check the sheet pan or casserole dish you already own. Then compare those dimensions against the usable rack width in the manual, not the exterior size or the headline capacity. Handles, rack guides and the curve of the walls all reduce the width you can actually use.",
+          "Rack positions are part of the size question. A cavity with three or four rack levels lets you place food near the top element for broiling, in the middle for baking and lower down for air frying with room for air to circulate. A cavity with only two levels forces compromises: toast may sit too close to the element, or a tall casserole may not fit under the fan guard. Check how many positions exist and whether the rack slides out partway and stops, which makes loading a hot pan safer.",
+          "Door clearance is the measurement most buyers forget. A drop-down door needs the full depth of the door plus a landing zone in front of the machine for hot racks; French doors need less forward room but add seams and a second glass panel to clean. Measure the open-door path against your counter depth and the upper cabinets, and add the ventilation clearance the manual requires at the rear and sides — that clearance is part of the real footprint.",
+        ],
+      },
+      {
+        id: "modes",
+        eyebrow: "Modes",
+        title: "Toast, bake, broil, air fry: using each mode well",
+        paragraphs: [
+          "Each mode asks for a different rack position, and learning those positions is the whole skill of owning one of these machines. Toast and broiling want food close to the top element; baking wants the middle, where heat is most even; air frying wants the food on a rack or basket position with space above and below for air to move. The manual's recommended positions are a better starting point than trial and error, because they reflect how the elements and fan are arranged in that exact cavity.",
+          "Preheating matters more here than in a basket fryer, because a larger cavity takes longer to reach temperature and the food sits further from the elements. Give the machine the time it asks for, especially for baking, where an under-heated cavity produces pale bottoms and uneven rising. For air frying, the same patience pays off in the opposite direction: a fully heated cavity crisps from the moment the food goes in, rather than spending the first minutes catching up.",
+          "Rotation is part of the routine in a wide cavity. The rack nearest the door and the rack nearest the back wall do not always brown at the same rate, and a large tray of food may need turning halfway so every piece gets its turn near the fan. This is normal for oven-style machines and not a defect — but it is worth knowing before buying, because a machine that needs rotation for every batch is a different daily experience from a drawer that cooks one layer evenly on its own.",
+        ],
+      },
+      {
+        id: "oven-care",
+        eyebrow: "Care",
+        title: "Cleaning an oven cavity without the chore",
+        paragraphs: [
+          "An oven cavity collects grease in places a drawer never has: the ceiling, the fan guard, the door glass and the walls behind the racks. The habit that keeps it manageable is small and frequent — wipe the interior while it is still slightly warm after cooking, empty the crumb tray before it fills, and wash racks and pans before residue bakes on. A weekly deep wipe takes minutes when the daily habit holds; it takes an afternoon when it does not.",
+          "The crumb tray deserves a check before buying. It should slide out fully without tilting and spilling crumbs back into the machine, and it should be washable without bending. Racks should lift out without forcing, and the door glass should be reachable with a cloth — some designs hide the inner glass behind a frame that traps grease. These are the details that decide whether cleaning is a two-minute job or a dreaded one.",
+          "Follow the manual's cleaning guidance for the exact model, especially around the heating elements and the fan guard, which should never be scrubbed with abrasive tools unless the manual explicitly permits it. Check that replacement racks, trays and crumb trays are sold for the exact model, because these are the parts that wear out or get dropped — and an oven that cannot be fitted with a new rack is an oven with a shortened life.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B0D7D3CZ1S", award: "Best versatile starting point", reason: "The listing combines a large air-fryer toaster-oven cavity with grill capability and broad adjustment.", watchout: "More modes and accessories create a steeper setup and cleaning routine." },
       { asin: "B08BXX69K4", award: "Best for large oven-style batches", reason: "The Ninja Foodi XL Pro format suits sheet-pan foods, toast and multi-rack cooking better than a compact drawer.", watchout: "Measure depth, door clearance and upper-cabinet ventilation before buying." },
@@ -145,6 +221,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Can it replace a toaster?", answer: "Many can, but toast speed and evenness depend on element layout and rack position. Check the exact manual and owner workflow." },
       { question: "How much counter space should I allow?", answer: "Use the official exterior dimensions, then add the required rear, side and upper ventilation plus the full door swing." },
       { question: "Who should keep a basket air fryer?", answer: "Anyone prioritizing small-batch speed, a removable wash area and the simplest weeknight workflow." },
+      { question: "Which rack position should I use for air frying?", answer: "Usually a middle or upper-middle position with space above and below the food for air to circulate. Follow the positions in the exact manual, because element and fan layout differ between models." },
+      { question: "Can I use a regular sheet pan in a toaster oven air fryer?", answer: "Only if it fits the usable rack width with clearance and is rated for the temperature you will use. Measure the pan against the rack dimensions in the manual, and leave room for air to move around it." },
     ],
   }),
   buyingGuide({
@@ -221,9 +299,46 @@ const sourceBackedBuyingGuides: Guide[] = [
     eyebrow: "Wing-night air fryer guide",
     description: "Compare 59 air fryers by basket floor, maximum heat, shake access and batch workflow for wings with crisp skin and fewer pale contact points.",
     verdict: "The Ninja Air Fryer XL AF181 is the strongest wing-focused format in this comparison.",
-    verdictReason: "Its 6.5-quart drawer and MaxCrisp positioning suit a loose wing layer better than a narrow compact basket. COSORI TurboBlaze is the more balanced everyday alternative; a dual-basket Chefman helps when two sauces or timings matter.",
+    verdictReason: "Its 6.5-quart drawer and MaxCrisp positioning suit a loose wing layer better than a narrow compact basket, which is the detail that decides whether wings come out crisp or steamed. COSORI TurboBlaze is the more balanced everyday alternative for households that want one machine for wings and everything else; a dual-basket Chefman helps when two sauces or timings matter, though each basket gives up some uninterrupted floor.",
     audience: "This guide is for cooks who make wings often enough that basket shape, batch count and shake access deserve more weight than decorative presets.",
     decisionLens: "Wing crispness comes from exposed skin and moving air, so compare floor area and spacing before total quarts. Poultry must reach a safe internal temperature measured with a thermometer.",
+    introExtra: [
+      "Wings are the air fryer's hardest honest test. The skin has to dry out and crisp while the meat underneath finishes cooking, and both jobs depend on hot air reaching every surface. That is why this guide weighs basket floor and spacing above the preset count or the headline capacity: a machine that fits twenty wings in a loose layer will outperform a bigger machine that forces them into a pile, because stacked skin stays pale and damp no matter how high the heat is set.",
+      "The working method is simple and it does not change much between models. Pat the wings dry, season them, spread them in one layer with space between pieces, and turn or shake them partway so the contact points get their turn in the moving air. Sauce goes on after the skin has crisped, not before, because a wet coating insulates the skin from the heat that would have dried it. The only number that settles doneness is the thermometer: poultry should reach 165°F inside, and colour alone is not a reliable check.",
+      "Then there is the part of wing night nobody photographs: the rendered fat. Wings release a surprising amount of it, and it collects below the crisper plate and around the basket seams. A machine earns its place in a wing routine when the plate lifts out without a struggle, the corners are reachable with a sponge, and the fat can be wiped away before it bakes on. If cleaning is a chore, wings become a rare treat instead of a regular meal — so this guide treats cleanup access as a buying criterion, not an afterthought.",
+    ],
+    contentSections: [
+      {
+        id: "batch-size",
+        eyebrow: "Batch size",
+        title: "How many wings fit in one batch — and how to plan the second",
+        paragraphs: [
+          "The honest answer to how many wings fit is that it depends on the wing size and the basket floor, not the quart number. Count the wings that fit in one loose layer with a small gap between pieces, and that is the real batch size for crisp results. A wide square drawer usually fits more in that layer than a round basket of the same capacity, because the corners of a square floor are usable cooking area while the curved edges of a round basket are not.",
+          "When the crowd is bigger than one batch, plan the sequence rather than overloading the basket. Cook the first batch, move it to a warm oven or a covered tray while the second batch cooks, and sauce everything together at the end so the first batch does not go cold or soggy while it waits. Two even batches beat one crowded batch every time, and they take little extra effort once the routine is set.",
+          "Capacity still matters, just in the right way. Five to seven quarts is the useful home range for wing batches because it gives a family-sized loose layer without turning the machine into a piece of furniture. Below that, wing night becomes a relay of small batches; above it, the machine may be too large to heat quickly for a modest portion. Match the basket floor to the number of wings you actually cook on a normal wing night, not to the largest party you might host once a year.",
+        ],
+      },
+      {
+        id: "crisping-technique",
+        eyebrow: "Technique",
+        title: "Crisping technique: dry skin, space and a mid-cook shake",
+        paragraphs: [
+          "Crisp skin starts before the wings go in the basket. Pat them thoroughly dry with paper towels, because surface moisture has to evaporate before browning can begin, and wet skin steams instead of crisping. A light coating of oil is optional and a matter of preference; what matters more is that the seasoning is applied evenly and the wings are not dripping with marinade when they go in.",
+          "Spacing does the rest of the work. Leave a gap between pieces so hot air can move around each wing, and resist the urge to squeeze in a few more — those extra wings cost the whole batch its crispness. Halfway through, pull the basket out and turn or shake the wings so the pale contact points where they touched the plate get exposed to the air. That single interruption is the difference between evenly browned wings and wings that are crisp on top and soft underneath.",
+          "Finishing at high heat is a common way to firm up the skin, but it works only when the wings are already nearly done; blasting raw wings at maximum heat browns the outside before the inside is safe. Follow the recipe and model guidance for timing, and check the thickest part of the largest wing with a food thermometer. If some pieces finish before others, pull the finished ones out rather than letting them dry out while the rest catch up.",
+        ],
+      },
+      {
+        id: "sauce-and-cleanup",
+        eyebrow: "Sauce and care",
+        title: "Sauce timing and cleaning up the rendered fat",
+        paragraphs: [
+          "Sauce timing is where many wing batches lose their crispness. Wet sauce applied before cooking coats the skin and shields it from the drying air, so the wings come out soft even when the basket was not crowded. The better sequence is to crisp the wings plain, then toss them in warmed sauce just before serving so the coating is fresh and the skin underneath stays firm. Dry rubs can go on before cooking; wet sauces belong at the end.",
+          "If two flavours are on the menu, cook the batches plain and sauce them separately afterwards, or use a dual-basket machine so each flavour runs on its own timing. Saucing in the basket also leaves sticky residue on the crisper plate and basket walls, which hardens as the machine cools and becomes much harder to remove later.",
+          "Cleaning starts while the meal is being served: lift out the crisper plate, wipe away the rendered fat with a paper towel before it sets, and soak the basket and plate in warm soapy water. Avoid abrasive tools unless the exact manual permits them, and dry the parts thoroughly before reassembling so trapped moisture does not leave an odour. Check that replacement baskets and plates are sold for the exact model, because a wing routine wears those parts faster than most other cooking.",
+        ],
+      },
+    ],
     picks: [
       { asin: "B0CS3V8M9H", award: "Best wing-focused drawer", reason: "A 6.5-quart MaxCrisp format offers useful heat headroom and room for a loose layer.", watchout: "A large batch still needs turning or shaking and may require two rounds." },
       { asin: "B0C33CHG99", award: "Best everyday all-rounder", reason: "The six-quart square drawer balances wing space with a manageable family-kitchen footprint.", watchout: "One basket means every flavor and cook time shares the same zone." },
@@ -242,6 +357,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "What temperature makes wings crispy?", answer: "Many recipes finish at high heat, but follow the model and recipe guidance. Confirm 165°F internally with a food thermometer." },
       { question: "Should wings be flipped?", answer: "Turning or shaking exposes pale contact areas and usually improves even browning." },
       { question: "Is one large basket better than dual baskets?", answer: "For one large flavor batch, usually yes. Dual zones win when flavors, sides or timing need separation." },
+      { question: "Should I sauce wings before or after air frying?", answer: "After. Sauce applied before cooking keeps the skin wet and soft. Crisp the wings plain, then toss them in warmed sauce just before serving." },
+      { question: "How do I keep the first batch warm while the second cooks?", answer: "Move the finished batch to a warm oven or a covered tray while the next batch cooks, then sauce all the wings together at the end so nothing goes cold or soggy while it waits." },
     ],
   }),
   buyingGuide({
