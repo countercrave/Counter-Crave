@@ -22,6 +22,47 @@ const featuredSlugs = [
   "best-built-in-wine-and-beverage-fridge",
 ];
 
+const byNeedSlugs = [
+  "best-small-air-fryer",
+  "best-budget-air-fryer",
+  "best-non-toxic-air-fryer",
+];
+
+const faqs: { question: string; answer: string; link?: { href: string; label: string } }[] = [
+  {
+    question: "How do you choose the three picks in each guide?",
+    answer:
+      "We start with the job the appliance has to do every week — portions, counter space, and cleanup — then compare the full Amazon field and keep the three models that fit different kitchens. Every pick names the kitchen it is wrong for, so you can see why the pick is the pick.",
+    link: { href: "/about", label: "See the full method" },
+  },
+  {
+    question: "Do you earn a commission if I buy through a link?",
+    answer:
+      "Yes. CounterCrave is reader-supported: when you buy through an Amazon link on this site, we may earn a commission at no extra cost to you. It does not change what we recommend — a model earns its place by solving a real kitchen constraint, not by paying more.",
+    link: { href: "/disclosure", label: "Read the full disclosure" },
+  },
+  {
+    question: "Have you tested every product yourself?",
+    answer:
+      "No — and we say so on the guides. We compare the full field on the factors that matter for daily cooking, using specifications, listing data, and real buyer feedback. We do not claim hands-on testing we have not done.",
+  },
+  {
+    question: "Why don't you show prices on the site?",
+    answer:
+      "Prices on Amazon change often, so a price printed here would go stale. The Amazon listing always shows the current price — use the Buy button on any product to check it before you decide.",
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
+};
+
 const finderAsins: Record<string, string> = {
   "cosori-turboblaze": "B0C33CHG99",
   "ninja-af141": "B0CSZ7WBYW",
@@ -51,13 +92,23 @@ const featuredGuides = featuredSlugs
   .map((slug) => guides.find((guide) => guide.slug === slug))
   .filter((guide): guide is (typeof guides)[number] => Boolean(guide));
 
+const byNeedGuides = byNeedSlugs
+  .map((slug) => guides.find((guide) => guide.slug === slug))
+  .filter((guide): guide is (typeof guides)[number] => Boolean(guide));
+
+const totalFaqs = guides.reduce((sum, guide) => sum + (guide.faqs?.length ?? 0), 0);
+
 export default function Home() {
   const heroPick = getProduct("cosori-turboblaze");
   const heroCatalog = heroPick ? getCatalogProduct(heroPick.asin) : undefined;
-  const newGuides = guides.filter((guide) => guide.isNew);
 
   return (
     <main id="main-content">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }}
+      />
+
       <section className="home-hero">
         <div className="shell hero-layout">
           <div className="hero-copy">
@@ -116,22 +167,20 @@ export default function Home() {
         </section>
       )}
 
-      {newGuides.length > 0 && (
-        <section className="section section-flush" id="new">
-          <div className="shell">
-            <div className="section-heading">
-              <div>
-                <span className="eyebrow">Just published</span>
-                <h2>Three new guides: pizza ovens, wine coolers and built-in beverage fridges.</h2>
-              </div>
-              <p>Each one compares the full Amazon field, minus the accessories and duplicates that clutter a search.</p>
+      <section className="section" id="by-need">
+        <div className="shell">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow">Shop by your kitchen</span>
+              <h2>Start with your kitchen, not the appliance.</h2>
             </div>
-            <div className="guide-grid guide-grid-three">
-              {newGuides.map((guide) => <GuideCard guide={guide} key={guide.slug} />)}
-            </div>
+            <p>Small counter, tight budget, or a non-toxic kitchen — pick the constraint first and the guide does the rest.</p>
           </div>
-        </section>
-      )}
+          <div className="guide-grid guide-grid-three">
+            {byNeedGuides.map((guide) => <GuideCard guide={guide} key={guide.slug} />)}
+          </div>
+        </div>
+      </section>
 
       <section className="section section-tint" id="categories">
         <div className="shell">
@@ -214,16 +263,47 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section section-tint" id="faq">
+        <div className="shell">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow">Good to know</span>
+              <h2>Questions, answered straight.</h2>
+            </div>
+            <p>How the picks are made, how the site earns, and what we do — and do not — claim.</p>
+          </div>
+          <div className="faq-list">
+            {faqs.map((faq, index) => (
+              <details key={faq.question} open={index === 0}>
+                <summary>{faq.question}</summary>
+                <p>
+                  {faq.answer}{" "}
+                  {faq.link && (
+                    <Link href={faq.link.href} className="text-link">
+                      {faq.link.label} <span aria-hidden="true">→</span>
+                    </Link>
+                  )}
+                </p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section">
         <div className="shell closing-cta">
           <div>
             <span className="eyebrow">Still comparing?</span>
             <h2>Open the guide closest to your real question.</h2>
             <p>Every guide starts with a direct recommendation, then shows exactly who should choose a different model.</p>
+            <p className="brand-line" style={{ marginTop: "20px" }}>
+              {guides.length} guides · {totalCatalogProducts.toLocaleString()} Amazon listings compared · {categories.length} appliance categories · {totalFaqs} answered questions
+            </p>
           </div>
           <div className="button-row">
-            <Link href="/guides/best-air-fryers-2026" className="button">Compare air fryers</Link>
-            <Link href="/guides/best-pizza-oven-for-home" className="button button-secondary">Compare pizza ovens</Link>
+            <Link href="#finder" className="button">Find my match</Link>
+            <Link href="/guides" className="button button-secondary">Browse all guides</Link>
+            <Link href="/recipes" className="text-link">Dinner ideas <span aria-hidden="true">→</span></Link>
           </div>
         </div>
       </section>
