@@ -19,8 +19,8 @@ export function SiteHeader() {
             src="/logo.png"
             alt="CounterCrave - Count • Calculate • Crave More"
             className="brand-logo"
-            width={240}
-            height={50}
+            width={1024}
+            height={341}
           />
         </Link>
         <nav className="desktop-nav" aria-label="Primary navigation">
@@ -57,7 +57,7 @@ export function SiteFooter() {
               alt="CounterCrave - Count • Calculate • Crave More"
               className="brand-logo footer-logo"
               width={220}
-              height={46}
+              height={73}
             />
           </Link>
           <p>

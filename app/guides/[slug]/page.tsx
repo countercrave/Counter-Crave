@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GuideCard } from "../../components/GuideCard";
@@ -222,7 +223,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           {picks[0] && (
             <figure className="article-hero-media">
               <div className="plate plate-xl">
-                <img src={picks[0].image} alt={picks[0].imageAlt} fetchPriority="high" decoding="async" referrerPolicy="no-referrer" />
+                <Image src={picks[0].image} alt={picks[0].imageAlt} fill sizes="(max-width: 800px) 100vw, 50vw" priority referrerPolicy="no-referrer" />
               </div>
               <figcaption>
                 <span className="award-sticker">{picks[0].award}</span>

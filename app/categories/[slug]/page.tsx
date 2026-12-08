@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GuideCard } from "../../components/GuideCard";
@@ -76,7 +77,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           </div>
           <figure className="page-hero-media">
             <div className="plate plate-xl">
-              <img src={category.image} alt={category.imageAlt} fetchPriority="high" decoding="async" referrerPolicy="no-referrer" />
+              <Image src={category.image} alt={category.imageAlt} fill sizes="(max-width: 900px) 100vw, 50vw" priority referrerPolicy="no-referrer" />
             </div>
             <figcaption>Most recommended model: {category.featuredModel}</figcaption>
           </figure>

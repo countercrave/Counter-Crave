@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Guide } from "../data/guide-data";
 import { guideLabel, guideLeadImage } from "../data/guide-helpers";
@@ -7,7 +8,7 @@ export function GuideCard({ guide, compact = false }: { guide: Guide; compact?: 
   return (
     <article className={`guide-card${compact ? " guide-card-compact" : ""}`}>
       <Link href={`/guides/${guide.slug}`} className="guide-card-media" aria-label={guide.title}>
-        <img src={lead.src} alt={lead.alt} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+        <Image src={lead.src} alt={lead.alt} fill sizes="(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 33vw" referrerPolicy="no-referrer" />
         <span className="guide-card-label">{guideLabel(guide)}</span>
         {guide.isNew && <span className="new-badge">New</span>}
       </Link>

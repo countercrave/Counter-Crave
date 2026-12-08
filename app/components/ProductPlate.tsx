@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 
 export function ProductPlate({
@@ -15,12 +16,12 @@ export function ProductPlate({
 }) {
   return (
     <div className={`plate plate-${size}`}>
-      <img
+      <Image
         src={src}
         alt={alt}
-        loading={priority ? "eager" : "lazy"}
-        fetchPriority={priority ? "high" : "auto"}
-        decoding="async"
+        fill
+        sizes={size === "xl" ? "(max-width: 900px) 100vw, 50vw" : "(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 33vw"}
+        priority={priority}
         referrerPolicy="no-referrer"
       />
       {children}
