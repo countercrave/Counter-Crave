@@ -11,6 +11,22 @@ export const metadata: Metadata = {
   title: { absolute: "Best Kitchen Appliances 2026 | CounterCrave" },
   description:
     "Air fryers, blenders, coffee makers and more — compared by portions, space and cleanup, not feature lists.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    title: "Best Kitchen Appliances 2026 | CounterCrave",
+    description:
+      "Air fryers, blenders, coffee makers and more — compared by portions, space and cleanup, not feature lists.",
+    url: "/",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Best Kitchen Appliances 2026 | CounterCrave",
+    description:
+      "Air fryers, blenders, coffee makers and more — compared by portions, space and cleanup, not feature lists.",
+    images: ["/countercrave-og.png"],
+  },
 };
 
 const featuredSlugs = [
@@ -63,6 +79,27 @@ const faqSchema = {
   })),
 };
 
+const siteSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://countercrave.com/#organization",
+      name: "CounterCrave",
+      url: "https://countercrave.com",
+      logo: "https://countercrave.com/logo.png",
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://countercrave.com/#website",
+      url: "https://countercrave.com",
+      name: "CounterCrave",
+      inLanguage: "en",
+      publisher: { "@id": "https://countercrave.com/#organization" },
+    },
+  ],
+};
+
 const finderAsins: Record<string, string> = {
   "cosori-turboblaze": "B0C33CHG99",
   "ninja-af141": "B0CSZ7WBYW",
@@ -107,6 +144,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema).replace(/</g, "\\u003c") }}
       />
 
       <section className="home-hero">

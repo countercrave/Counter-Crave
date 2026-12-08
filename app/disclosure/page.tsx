@@ -6,6 +6,19 @@ export const metadata: Metadata = {
   title: "Affiliate Disclosure",
   description:
     "CounterCrave affiliate-link and editorial-independence disclosure for kitchen appliance buying guides.",
+  alternates: { canonical: "/disclosure" },
+  openGraph: {
+    title: "Affiliate Disclosure",
+    description:
+      "CounterCrave affiliate-link and editorial-independence disclosure for kitchen appliance buying guides.",
+    url: "/disclosure",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Affiliate Disclosure",
+    description:
+      "CounterCrave affiliate-link and editorial-independence disclosure for kitchen appliance buying guides.",
+  },
 };
 
 export default function DisclosurePage() {

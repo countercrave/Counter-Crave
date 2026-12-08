@@ -82,7 +82,7 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
       title: guide.title,
       description: guide.description,
       images: [{ url: lead.src, alt: lead.alt }],
-      modifiedTime: "2026-08-22T00:00:00Z",
+      modifiedTime: guide.updatedIso ? `${guide.updatedIso}T00:00:00Z` : "2026-08-22T00:00:00Z",
     },
     twitter: {
       card: "summary_large_image",
@@ -127,7 +127,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
     headline: guide.title,
     description: guide.description,
     image: [lead.src],
-    dateModified: "2026-08-22",
+    dateModified: guide.updatedIso ?? "2026-08-22",
     datePublished: "2026-08-22",
     author: { "@type": "Organization", name: "CounterCrave Editorial" },
     publisher: { "@type": "Organization", name: "CounterCrave" },

@@ -8,6 +8,19 @@ export const metadata: Metadata = {
   title: "How CounterCrave Chooses Kitchen Products",
   description:
     "The product-fit method, source checks and editorial standards behind CounterCrave kitchen buying guides.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: "How CounterCrave Chooses Kitchen Products",
+    description:
+      "The product-fit method, source checks and editorial standards behind CounterCrave kitchen buying guides.",
+    url: "/about",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "How CounterCrave Chooses Kitchen Products",
+    description:
+      "The product-fit method, source checks and editorial standards behind CounterCrave kitchen buying guides.",
+  },
 };
 
 const steps = [

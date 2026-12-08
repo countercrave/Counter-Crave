@@ -8,6 +8,19 @@ export const metadata: Metadata = {
   title: "Kitchen Appliance Buying Guides",
   description:
     "Long-form kitchen guides for air fryers, blenders, coffee makers, rice cookers, vacuum sealers, wine coolers and pizza ovens, each with Amazon-backed picks and clear buyer-fit advice.",
+  alternates: { canonical: "/guides" },
+  openGraph: {
+    title: "Kitchen Appliance Buying Guides",
+    description:
+      "Long-form kitchen guides for air fryers, blenders, coffee makers, rice cookers, vacuum sealers, wine coolers and pizza ovens, each with Amazon-backed picks and clear buyer-fit advice.",
+    url: "/guides",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kitchen Appliance Buying Guides",
+    description:
+      "Long-form kitchen guides for air fryers, blenders, coffee makers, rice cookers, vacuum sealers, wine coolers and pizza ovens, each with Amazon-backed picks and clear buyer-fit advice.",
+  },
 };
 
 const sectionCopy: Record<string, { title: string; description: string }> = {

@@ -19,6 +19,8 @@ type BuyingGuideConfig = {
   verdictReason: string;
   audience: string;
   decisionLens: string;
+  updated?: string;
+  updatedIso?: string;
   introExtra?: string[];
   contentSections?: GuideContentSection[];
   picks: SourcePick[];
@@ -37,7 +39,8 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
     description: config.description,
     image: fallbackImage,
     imageAlt: config.title,
-    updated,
+    updated: config.updated ?? updated,
+    updatedIso: config.updatedIso,
     readTime: "22 min read",
     verdict: config.verdict,
     verdictReason: config.verdictReason,
@@ -60,6 +63,8 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
 const sourceBackedBuyingGuides: Guide[] = [
   buyingGuide({
     slug: "best-non-toxic-air-fryer",
+    updated: "December 8, 2026",
+    updatedIso: "2026-12-08",
     title: "Best Non-Toxic Air Fryer: 24 PFAS-Aware Models Compared",
     eyebrow: "Materials-first air fryer guide",
     description:
@@ -157,6 +162,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-toaster-oven-air-fryer",
+    updated: "December 8, 2026",
+    updatedIso: "2026-12-08",
     title: "Best Toaster Oven Air Fryer: 22 Countertop Ovens Compared",
     eyebrow: "Countertop oven buying guide",
     description:
@@ -227,6 +234,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-small-air-fryer",
+    updated: "December 7, 2026",
+    updatedIso: "2026-12-07",
     title: "Best Small Air Fryer: 24 Compact Models for Tight Counters",
     eyebrow: "Compact air fryer guide",
     description: "Find a genuinely small air fryer by exterior footprint, basket floor and portion fit—not by a miniature-looking product photo.",
@@ -295,6 +304,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-air-fryer-chicken-wings",
+    updated: "December 8, 2026",
+    updatedIso: "2026-12-08",
     title: "Best Air Fryer for Chicken Wings: 59 Models for Crisp, Even Batches",
     eyebrow: "Wing-night air fryer guide",
     description: "Compare 59 air fryers by basket floor, maximum heat, shake access and batch workflow for wings with crisp skin and fewer pale contact points.",
@@ -363,6 +374,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-air-fryer-microwave-combo",
+    updated: "December 7, 2026",
+    updatedIso: "2026-12-07",
     title: "Best Air Fryer Microwave Combo: 20 Space-Saving Multicookers",
     eyebrow: "Microwave combination guide",
     description: "Compare microwave–air-fryer combinations by cavity size, turntable or rack workflow, power, ventilation and whether one appliance can realistically replace two.",
@@ -460,6 +473,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-stainless-steel-air-fryer",
+    updated: "December 7, 2026",
+    updatedIso: "2026-12-07",
     title: "Best Stainless Steel Air Fryer: 21 Models Compared",
     eyebrow: "Stainless air fryer guide",
     description: "Compare stainless-finish drawers and stainless-cavity ovens while separating exterior appearance from the material that actually contacts food.",
@@ -529,6 +544,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-air-fryers-for-french-fries",
+    updated: "December 7, 2026",
+    updatedIso: "2026-12-07",
     title: "Best Air Fryers for French Fries: 24 Models for Better Browning",
     eyebrow: "French-fry performance guide",
     description: "Compare basket width, high-heat control and shake access for frozen fries, hand-cut potatoes and repeatable crisping without crowded pale layers.",
@@ -597,6 +614,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-air-fryer-chicken-thighs",
+    updated: "December 7, 2026",
+    updatedIso: "2026-12-07",
     title: "Best Air Fryer for Chicken Thighs: 61 Models Compared",
     eyebrow: "Chicken-thigh air fryer guide",
     description: "Compare 61 models by basket width, probe support, rendered-fat cleanup and the space needed to brown bone-in or boneless chicken thighs safely.",
@@ -665,6 +684,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-budget-air-fryer",
+    updated: "December 7, 2026",
+    updatedIso: "2026-12-07",
     title: "Best Budget Air Fryer: 22 Value Models Worth Comparing",
     eyebrow: "Value-first air fryer guide",
     description: "Compare affordable air fryers by usable basket area, essential controls, cleaning access and replacement support instead of a temporary sale badge.",
@@ -762,6 +783,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-dual-basket-air-fryer",
+    updated: "December 7, 2026",
+    updatedIso: "2026-12-07",
     title: "Best Dual Basket Air Fryer: 20 Two-Zone Models Compared",
     eyebrow: "Two-zone air fryer guide",
     description: "Compare 20 dual-basket air fryers by individual basket width, synchronized finishing, removable dividers and the counter space required for two temperatures.",

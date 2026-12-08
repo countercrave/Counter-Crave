@@ -41,6 +41,7 @@ export type Guide = {
   image: string;
   imageAlt: string;
   updated: string;
+  updatedIso?: string;
   readTime: string;
   verdict: string;
   verdictReason: string;
