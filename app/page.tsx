@@ -49,7 +49,7 @@ const faqs: { question: string; answer: string; link?: { href: string; label: st
     question: "How do you choose the three picks in each guide?",
     answer:
       "We start with the job the appliance has to do every week — portions, counter space, and cleanup — then compare the full Amazon field and keep the three models that fit different kitchens. Every pick names the kitchen it is wrong for, so you can see why the pick is the pick.",
-    link: { href: "/about", label: "See the full method" },
+    link: { href: "/methodology", label: "See the full method" },
   },
   {
     question: "Do you earn a commission if I buy through a link?",
@@ -293,7 +293,7 @@ export default function Home() {
               Marketplace rank and preset count do not decide our order. We connect a model&apos;s
               format to portions, ingredients, space and the friction of owning it.
             </p>
-            <Link href="/about" className="button button-light">See the full method</Link>
+            <Link href="/methodology" className="button button-light">See the full method</Link>
           </div>
           <ol className="method-steps">
             <li><span>1</span><div><h3>Name the repeated job</h3><p>We start with what you cook every week, not a rare edge case.</p></div></li>

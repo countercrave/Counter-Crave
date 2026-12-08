@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${origin}/guides`, lastModified: updated, changeFrequency: "weekly", priority: 0.9 },
     { url: `${origin}/about`, lastModified: updated, changeFrequency: "monthly", priority: 0.5 },
     { url: `${origin}/disclosure`, lastModified: updated, changeFrequency: "yearly", priority: 0.3 },
+    { url: `${origin}/methodology`, lastModified: homeUpdated, changeFrequency: "monthly", priority: 0.5 },
     ...categories.map((category) => ({
       url: `${origin}/categories/${category.slug}`,
       lastModified: updated,

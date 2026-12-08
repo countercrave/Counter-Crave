@@ -407,7 +407,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             {isEditorial
               ? "We separate the repeatable principle from the model-specific setting, use starting ranges and visual cues instead of one universal timer, and defer to the manufacturer manual and USDA guidance for care and safety."
               : `We start from the kitchen job behind the search, remove accessories, consumables and colour duplicates from the Amazon field, then order the ${subject}s by how well each format fits that job with the fewest ownership penalties. Specs come from each listing; we do not convert star ratings or copied reviews into test claims.`}{" "}
-            Some links earn CounterCrave a commission at no cost to you; that never changes the order. <Link href="/about">Read the full method</Link> or the <Link href="/disclosure">affiliate disclosure</Link>.
+            Some links earn CounterCrave a commission at no cost to you; that never changes the order. <Link href="/methodology">Read the full method</Link> or the <Link href="/disclosure">affiliate disclosure</Link>.
           </aside>
 
           <div className="article-callout">

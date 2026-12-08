@@ -32,6 +32,7 @@
 ## About this site
 
 - How we choose: https://countercrave.com/about
+- How we test & choose: https://countercrave.com/methodology
 - Affiliate disclosure: https://countercrave.com/disclosure
 - Recipes: https://countercrave.com/recipes
 - All guides: https://countercrave.com/guides

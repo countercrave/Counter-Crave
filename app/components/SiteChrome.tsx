@@ -39,6 +39,7 @@ export function SiteHeader() {
             <Link href="/categories/vacuum-sealers">Vacuum sealers</Link>
             <Link href="/#finder">Find my match</Link>
             <Link href="/about">How we choose</Link>
+            <Link href="/methodology">How we test</Link>
           </div>
         </details>
       </div>
@@ -89,6 +90,7 @@ export function SiteFooter() {
         <div>
           <h2>Trust</h2>
           <Link href="/about">How we choose</Link>
+          <Link href="/methodology">How we test</Link>
           <Link href="/disclosure">Affiliate disclosure</Link>
           <a href="mailto:hello@countercrave.com">Contact</a>
         </div>

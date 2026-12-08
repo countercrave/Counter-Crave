@@ -120,6 +120,10 @@ export default function AboutPage() {
               voltage, dimensions, warranty and safety directions on the listing and current manual before
               you buy.
             </p>
+            <p>
+              The full methodology — what we check in every listing, the sources we use, and what we do not test — is on the{" "}
+              <Link href="/methodology">methodology page</Link>.
+            </p>
           </div>
         </div>
       </section>
