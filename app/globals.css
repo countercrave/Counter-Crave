@@ -2731,3 +2731,24 @@ table a:hover {
   .visual-cue { border: 1px solid #aaa; }
 }
 
+
+/* Keep anchored guide sections clear of the wrapped sticky jump bar. */
+.article-content section,
+.article-content .verdict-box,
+.article-content .editorial-section,
+.article-content .recipe-card,
+.article-content .dinner-explorer,
+.article-content .dinner-card {
+  scroll-margin-top: 176px;
+}
+
+@media (max-width: 800px) {
+  .article-content section,
+  .article-content .verdict-box,
+  .article-content .editorial-section,
+  .article-content .recipe-card,
+  .article-content .dinner-explorer,
+  .article-content .dinner-card {
+    scroll-margin-top: 24px;
+  }
+}
