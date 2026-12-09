@@ -60,7 +60,7 @@ const checks = [
   },
   {
     title: "Materials as stated",
-    body: "Coating, basket and jar materials are taken from the listing and the manual. Where a material claim matters — for example a non-toxic or ceramic coating — we say what the listing actually states and link to the explainer instead of asserting a health claim.",
+    body: "Coating, basket and jar materials are taken from the listing and the manual. Where a material claim matters — for example a non-toxic or ceramic coating — we say what the listing actually states and point to our PFAS explainer (/pfas-in-air-fryers) instead of asserting a health claim.",
   },
   {
     title: "Controls and presets",
@@ -239,6 +239,9 @@ export default function MethodologyPage() {
             <h2>Listings, manuals, and owners — in that order.</h2>
             <p>
               Every guide starts from the product&apos;s own listing and its manual, plus the manufacturer&apos;s documentation. We also read owner feedback — the reviews written months after purchase, where first-impression enthusiasm has worn off and real patterns show up. A complaint repeated across many owners matters; a single complaint does not.
+            </p>
+            <p>
+              For coating claims specifically, our <Link href="/pfas-in-air-fryers" className="text-link">PFAS in air fryers explainer</Link> sets out what PTFE, PFOA-free, PFAS-free and ceramic labels do and do not prove, with FDA and EPA sources.
             </p>
             <p>
               Where an independent test kitchen has published measurements for a model, we check them against the listing. A measurement that contradicts the listing is a reason to look harder, not something we smooth over.
