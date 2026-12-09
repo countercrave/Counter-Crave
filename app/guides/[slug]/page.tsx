@@ -298,6 +298,36 @@ export default async function GuidePage({ params }: GuidePageProps) {
                   {section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
                 </ul>
               )}
+              {section.table && (
+                <div className="table-scroll">
+                  <table className="decision-table" aria-label={section.table.caption}>
+                    <thead>
+                      <tr>
+                        {section.table.columns.map((column) => <th scope="col" key={column}>{column}</th>)}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {section.table.rows.map((row) => (
+                        <tr key={row[0]}>
+                          <th scope="row">{row[0]}</th>
+                          {row.slice(1).map((cell, cellIndex) => <td key={`${row[0]}-${cellIndex}`}>{cell}</td>)}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              {section.links && (
+                <p className="article-aside">
+                  Keep comparing:{" "}
+                  {section.links.map((link, linkIndex) => (
+                    <span key={link.href}>
+                      {linkIndex > 0 ? " · " : ""}
+                      <Link href={link.href}>{link.label}</Link>
+                    </span>
+                  ))}
+                </p>
+              )}
             </section>
           ))}
 

@@ -23,7 +23,7 @@ type BuyingGuideConfig = {
   description: string;
   verdict: string;
   verdictReason: string;
-  intro: [string, string, string];
+  intro: string[];
   picksHeading: string;
   picks: SourcePick[];
   formatTitle: string;
@@ -32,6 +32,9 @@ type BuyingGuideConfig = {
   ownershipTitle: string;
   ownershipIntro: string;
   ownershipBullets: string[];
+  updated?: string;
+  updatedIso?: string;
+  extraSections?: GuideContentSection[];
   criteria: GuideCriterion[];
   decisionRules: string[];
   mistakes: string[];
@@ -60,6 +63,7 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
       paragraphs: [config.ownershipIntro],
       bullets: config.ownershipBullets,
     },
+    ...(config.extraSections ?? []),
   ];
 
   return {
@@ -70,7 +74,8 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
     description: config.description,
     image: fallbackImage[config.category],
     imageAlt: config.title,
-    updated,
+    updated: config.updated ?? updated,
+    updatedIso: config.updatedIso,
     readTime: "28 min read",
     verdict: config.verdict,
     verdictReason: config.verdictReason,
@@ -196,6 +201,8 @@ export const smallApplianceGuideAdditions: Guide[] = [
   }),
   buyingGuide({
     slug: "best-home-espresso-machines",
+    updated: "December 9, 2026",
+    updatedIso: "2026-12-09",
     title: "Best Home Espresso Machines: 60 Models Compared",
     category: "coffee-makers",
     eyebrow: "Home espresso guide",
@@ -208,6 +215,7 @@ export const smallApplianceGuideAdditions: Guide[] = [
       "The best home espresso machine is the one whose learning curve matches the drink you want every morning. A manual or semi-automatic machine gives more influence over dose, distribution and milk texture, but it also makes grinder quality and technique part of the purchase. An assisted or all-in-one system reduces decisions at the cost of size, complexity and cleaning.",
       "Do not rank machines by advertised pump pressure alone. Espresso at the coffee bed depends on the complete system, including grind, dose, basket and flow. A stable grinder, repeatable preparation and fresh coffee usually matter more than a headline 15- or 20-bar pump claim.",
       "Milk drinks add a second workflow. A steam wand rewards practice and can create fine texture; automatic milk systems prioritize consistency and speed but add tubes and containers. Check warm-up behavior, recovery between brewing and steaming, tank removal direction and the space needed to lock in the portafilter.",
+      "Beginner intent changes the ranking logic. A forgiving basket, understandable controls, a realistic grinder plan and a milk system you will clean are more useful than a long feature list. This guide therefore compares workflow and ownership first, then shows which exact specifications the catalog states for the three picks and which details must be verified on the listing or manual.",
     ],
     picksHeading: "Three Amazon espresso picks for traditional, budget and all-in-one buyers",
     picks: [
@@ -221,21 +229,88 @@ export const smallApplianceGuideAdditions: Guide[] = [
     ownershipTitle: "Budget for the complete espresso station",
     ownershipIntro: "The machine is only one part of a traditional setup. Include grinder, scale, tamper fit, knock box, milk pitcher, water treatment and cleaning supplies in the plan.",
     ownershipBullets: ["Measure space with the portafilter handle rotated into place.", "Check whether the water tank lifts upward or slides out the rear.", "Confirm basket diameter before buying accessories.", "Purge and wipe a steam wand immediately after every use.", "Follow backflush, descale and water-filter instructions for the exact machine."],
+    extraSections: [
+      {
+        id: "beginner-workflow",
+        eyebrow: "Beginner workflow",
+        title: "What makes a home espresso machine beginner-friendly?",
+        paragraphs: [
+          "Forgiveness comes from the whole system. A pressurized basket can make suitable pre-ground coffee or an imperfect grind more drinkable, while a non-pressurized basket exposes dose, distribution and grind errors more clearly. Neither is automatically better: the first lowers the entry barrier, the second gives a more direct path to control as technique improves.",
+          "The grinder is not an optional accessory for traditional espresso. Fine, repeatable adjustment matters because small grind changes alter flow through the coffee bed. If the machine does not include a suitable grinder, reserve counter space and budget for one instead of spending the entire amount on the brewing unit.",
+          "Milk adds a separate skill and cleaning path. An adjustable or manual frother teaches texture control but requires immediate purging and wiping. A multi-drink system can simplify household choice, yet every extra mode adds setup, parts and descaling or milk-path procedures to learn.",
+          "Price comparisons need the same honesty. The catalog does not provide a verified dated price for these picks, so this guide does not label a machine by a temporary dollar figure. Compare the complete station cost on the day you buy: machine, grinder if needed, scale, tamper fit, milk pitcher, water treatment and cleaning supplies.",
+        ],
+        bullets: [
+          "Confirm whether pressurized, non-pressurized or both basket types are included.",
+          "Confirm portafilter diameter before buying a tamper, basket or dosing accessory.",
+          "Check whether a grinder is built in, sold separately or not stated in the catalog.",
+          "Compare warm-up and brew-to-steam recovery in the exact manual, not from pump-bar claims.",
+          "Check tank removal direction, drip-tray access and clearance under cabinets.",
+          "Read the backflush, descale, water-filter and milk-cleaning routine before ordering.",
+        ],
+      },
+      {
+        id: "espresso-pick-features",
+        eyebrow: "Feature comparison",
+        title: "The three picks, feature by feature",
+        paragraphs: [
+          "The catalog is especially sparse for espresso: two picks have no catalog specs and each pick has only one or two catalog pros. The table therefore separates verified catalog facts from details that are not stated and must be checked on the exact listing or manufacturer manual. It does not invent tank size, pump pressure, portafilter diameter, grinder inclusion, warranty or price.",
+        ],
+        table: {
+          caption: "Best home espresso machine top-pick feature comparison",
+          columns: ["Feature", "De'Longhi Classic Signature", "De'Longhi Stilosa", "Ninja Luxe Café Premier"],
+          rows: [
+            ["Catalog format", "Espresso machine", "Espresso machine", "Espresso machine; 3-in-1"],
+            ["Drink modes stated", "Espresso shots and milk drinks", "Espresso shots and milk drinks", "Espresso, drip coffee and cold brew"],
+            ["Milk system stated", "Adjustable milk frother", "Manual milk frother", "Milk system detail not stated in catalog fields"],
+            ["Grinder stated", "Not stated in catalog fields—verify", "Not stated in catalog fields—verify", "Not stated in catalog fields—verify"],
+            ["Basket and portafilter", "Diameter and basket type not stated—verify", "Traditional portafilter workflow; diameter not stated", "Diameter and basket type not stated—verify"],
+            ["Best for", "Traditional espresso and milk-drink practice", "Compact, hands-on practice at an approachable entry point", "Households wanting espresso, drip and cold brew in one station"],
+            ["Skip it if", "You do not want to manage grind and puck preparation", "You want assisted controls or minimal technique", "You want the smallest, simplest cleaning routine"],
+            ["Verify before buying", "Tank, dimensions, basket, grinder plan, warranty and current price", "Tank, dimensions, basket, grinder plan, warranty and current price", "Tank, dimensions, grinder, milk path, warranty and current price"],
+          ],
+        },
+      },
+      {
+        id: "station-care-safety",
+        eyebrow: "Ownership check",
+        title: "Station size, cleaning and hot-water safety",
+        paragraphs: [
+          "Measure the machine with the portafilter handle rotated into place, the tank being removed and a milk pitcher under the wand. A compact body can still need a deep working area. Keep electrical parts away from sink splash, treat steam and hot water as burn hazards, and follow the manual for pressure release and cleaning chemicals.",
+          "Coffee oils, milk residue and mineral scale are three different maintenance problems. Wipe and purge the milk system immediately after use, clean the group and basket as directed, and descale or backflush only by the exact machine procedure. A model with fewer modes can be the better beginner purchase if its routine is the one you will actually repeat.",
+        ],
+        steps: [
+          { title: "Plan the station", body: "Allow room for grinder, scale, tamper, knock box, pitcher, tank removal and portafilter swing." },
+          { title: "Dial in one variable", body: "Keep dose and preparation repeatable while adjusting grind in small steps." },
+          { title: "Clean milk immediately", body: "Purge and wipe the wand or flush the milk path exactly as the manual directs." },
+          { title: "Maintain water quality", body: "Use the specified filter, descale and backflush schedule for the exact machine." },
+        ],
+        links: [
+          { label: "Best grind-and-brew coffee maker", href: "/guides/best-grind-and-brew-coffee-maker" },
+          { label: "Best drip coffee machine", href: "/guides/best-drip-coffee-machine" },
+          { label: "Best single-serve coffee maker", href: "/guides/best-single-serve-coffee-maker" },
+          { label: "How we test and choose", href: "/methodology" },
+        ],
+      },
+    ],
     criteria: [
       { title: "Workflow level", body: "Choose manual control, assisted preparation or one-touch automation based on the effort you want before caffeine." },
       { title: "Grinder plan", body: "Traditional espresso requires fine, repeatable adjustment; a general blade grinder is not an equivalent partner." },
       { title: "Milk system", body: "Steam wands reward technique, while automatic systems trade texture control for consistency and extra cleaning." },
       { title: "Counter clearance", body: "Portafilter swing, top-fill tanks and bean hoppers need operating space beyond the body dimensions." },
       { title: "Maintenance routine", body: "Coffee oils, milk residue and mineral scale need separate cleaning procedures." },
+      { title: "Verified specifications", body: "Tank size, basket diameter, grinder inclusion, dimensions and warranty must come from the exact listing or manual when the catalog does not state them." },
     ],
-    decisionRules: ["Choose semi-automatic for hands-on learning.", "Choose assisted controls when repeatability matters more than full manual control.", "Choose an all-in-one only if its extra drink modes will be used weekly.", "Reserve budget for an espresso-capable grinder.", "Check water and milk cleaning procedures before buying."],
-    mistakes: ["Buying by pump-bar number alone.", "Pairing a traditional machine with an unsuitable grinder.", "Forgetting portafilter and tank clearance.", "Leaving milk residue on or inside the frothing system.", "Expecting café consistency without a repeatable dose and grind."],
+    decisionRules: ["Choose semi-automatic for hands-on learning.", "Choose assisted controls when repeatability matters more than full manual control.", "Choose an all-in-one only if its extra drink modes will be used weekly.", "Reserve budget for an espresso-capable grinder.", "Check water and milk cleaning procedures before buying.", "Verify basket type and diameter before buying accessories."],
+    mistakes: ["Buying by pump-bar number alone.", "Pairing a traditional machine with an unsuitable grinder.", "Forgetting portafilter and tank clearance.", "Leaving milk residue on or inside the frothing system.", "Expecting café consistency without a repeatable dose and grind.", "Assuming a multi-drink label means every accessory and grinder is included."],
     faqs: [
       { question: "How much should a beginner spend on espresso?", answer: "Set a complete budget for machine, grinder and basic accessories. A balanced entry setup is usually more useful than putting nearly everything into the machine." },
       { question: "Do I need a grinder?", answer: "For non-pressurized traditional espresso, a capable adjustable grinder is central. Pressurized baskets can be more forgiving of suitable pre-ground coffee." },
       { question: "Is 20-bar pressure better than 15 bar?", answer: "Not by itself. Advertised pump maximum is not a direct measure of extraction quality at the coffee bed." },
       { question: "Which machine is easiest for milk drinks?", answer: "Automatic milk systems reduce technique, while a steam wand gives more texture control after practice." },
       { question: "Can one machine replace drip coffee?", answer: "Only a multi-format model designed for both. An Americano from espresso is not identical to brewed drip coffee." },
+      { question: "What is a pressurized basket?", answer: "It adds restriction after the coffee bed, making flow more forgiving of grind and preparation. It can help beginners, but it also limits how directly grind changes control extraction." },
+      { question: "Why is my espresso sour or bitter?", answer: "Sour, fast shots often point to under-extraction; bitter, slow shots often point to over-extraction. Change one variable at a time, starting with grind, while keeping dose and preparation repeatable." },
     ],
   }),
   buyingGuide({

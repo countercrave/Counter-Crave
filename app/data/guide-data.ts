@@ -30,6 +30,12 @@ export type GuideContentSection = {
   paragraphs?: string[];
   bullets?: string[];
   steps?: { title: string; body: string }[];
+  table?: {
+    caption: string;
+    columns: string[];
+    rows: string[][];
+  };
+  links?: { label: string; href: string }[];
 };
 
 export type Guide = {
@@ -170,14 +176,82 @@ const coreGuides: Guide[] = [
     image:
       "https://www.bigw.com.au/medias/sys_master/images/images/h2f/h9d/136554080829470.jpg",
     imageAlt: "Real Ninja Air Fryer Pro AF141 product photograph",
-    updated,
-    readTime: "11 min read",
+    updated: "December 9, 2026",
+    updatedIso: "2026-12-09",
+    readTime: "18 min read",
     verdict: "The Ninja Air Fryer Pro AF141 is the best fit for most solo cooks.",
     verdictReason:
       "A five-quart basket is not the smallest option, but it is far more flexible than a miniature drawer. It can cook a protein and vegetables, reheat two slices of pizza without overlap, and still has a compact single-basket footprint.",
     intro: [
       "Solo cooking does not mean buying the tiniest air fryer. Very small drawers can force food into a pile, turn a simple dinner into two batches and leave no room for leftovers. The more useful target is the smallest appliance that can hold your normal complete meal in a loose layer.",
       "For most one-person kitchens, that points to a four- or five-quart basket with uncomplicated controls. The compact option wins only if it remains easy to use every day: enough room for a chicken breast and vegetables, a basket that fits the sink, and a drawer that can open without moving the coffee machine.",
+      "The search behind this guide is usually not “smallest possible.” It is a solo cook asking what size air fryer for one person can handle a complete dinner, leftovers and reheating without taking over a studio, dorm or small apartment counter. That is why the comparison below separates snack capacity from complete-meal capacity and treats basket shape, controls, coating, cleaning and storage as part of the size decision.",
+      "No model here needs to win every category. The five-quart Ninja is the balanced starting point, the six-quart COSORI is for meal prep and larger vegetable loads, and the six-quart Instant Vortex Plus is for cooks who value a viewing window. If your normal meal is only a small snack portion, all three may be more appliance than you need; if you cook a protein plus vegetables several nights a week, the extra surface area is the point.",
+    ],
+    contentSections: [
+      {
+        id: "solo-size-ladder",
+        eyebrow: "Sizing guide",
+        title: "What size air fryer does one person actually need?",
+        paragraphs: [
+          "Quart capacity describes volume, but crisping depends on exposed surface. A wide basket can hold food in a looser layer than a deep, narrow basket with the same headline number. Use the ladder below as a starting point, then compare the basket floor with the plate of food you cook most often.",
+          "A two-quart class model can be right for snacks, a small portion of fries or reheating, yet it often turns a complete dinner into batches. Four to five quarts is the safer solo range when vegetables, a protein and leftovers are normal. Six quarts makes sense when you meal-prep, cook bulky vegetables, or regularly make tomorrow’s lunch at the same time.",
+          "Also separate capacity from controls. A solo cook who reheats pizza, roasts vegetables and cooks one protein may use only a few functions every week. Extra programs are useful when they match real meals; they do not compensate for a basket that is too narrow, a drawer that cannot open in the available space, or parts that are unpleasant to wash.",
+        ],
+        table: {
+          caption: "Air fryer size ladder for one person",
+          columns: ["Capacity class", "Best solo use", "Watch-out"],
+          rows: [
+            ["About 2 qt", "Snacks, small reheats and very light portions", "Complete meals often need batches"],
+            ["About 4 qt", "One complete meal with better airflow", "Less room for meal prep or bulky vegetables"],
+            ["5 qt", "Everyday solo dinners plus modest leftovers", "Larger than dorm-style mini models"],
+            ["6 qt", "Meal prep, larger vegetables and two portions", "More counter, sink and storage burden"],
+          ],
+        },
+      },
+      {
+        id: "solo-pick-features",
+        eyebrow: "Feature comparison",
+        title: "The three picks, feature by feature",
+        paragraphs: [
+          "The table uses the verified catalog and site-data fields available for these exact picks. Where the catalog does not state a dimension, wattage, warranty or coating detail, the guide does not invent it; check the exact Amazon listing and manufacturer manual before ordering.",
+        ],
+        table: {
+          caption: "Best air fryer for one person top-pick feature comparison",
+          columns: ["Feature", "Ninja Air Fryer Pro AF141", "COSORI TurboBlaze 6-Qt", "Instant Vortex Plus 6QT ClearCook"],
+          rows: [
+            ["Capacity and format", "5 qt; compact single basket", "6 qt; single square basket", "6 qt; single basket with window"],
+            ["Controls and programs", "4 cooking functions: air fry, roast, reheat and dehydrate", "DC motor; 9 functions; 90–450°F range in site data", "6-in-1 functionality; ClearCook window and internal light"],
+            ["Materials and coating", "Coating material not stated in catalog fields", "PFAS-free ceramic coating stated in catalog title/pros", "Coating material not stated in catalog fields"],
+            ["Cleaning", "Dishwasher-safe parts in site data", "Dishwasher-safe basket and plate in site data", "Window seam collects grease and needs wiping"],
+            ["Best for", "One or two people who want simple controls and useful capacity", "Meal prep, larger vegetables and two portions", "Checking browning without repeatedly opening the drawer"],
+            ["Skip it if", "You need a viewing window or family-size batches", "You cook only snack portions or must store it after every use", "You want the simplest cleanup or more than one temperature zone"],
+            ["Verify before buying", "Exact dimensions, wattage, coating and warranty", "Exact dimensions, wattage and warranty", "Exact dimensions, wattage, coating and warranty"],
+          ],
+        },
+      },
+      {
+        id: "counter-storage-care",
+        eyebrow: "Ownership check",
+        title: "Counter space, storage, cleaning and safety",
+        paragraphs: [
+          "Measure the closed appliance, the open drawer path and the landing space for a hot basket. Leave the ventilation clearance required by the exact manual, keep the cord and body away from water, and never assume a dorm, RV or shared kitchen circuit can support the model until you check its electrical rating.",
+          "Cleaning is part of capacity. A basket that fits the sink and a crisper plate you can reach around will be used more often than a slightly larger model that is awkward to wash. For the windowed Instant model, include the window seam in the routine; for every model, follow the manual before using liners, racks or cookware inside the basket.",
+          "Choose by the meal pattern you repeat, not the largest meal you can imagine. Snack-only cooking favors a smaller footprint; protein-plus-vegetable dinners favor five quarts; meal prep favors six. That distinction prevents both under-buying into daily batches and over-buying a large appliance that lives in a cupboard because it is too awkward to lift, wash, store or leave ready on the counter for ordinary everyday solo cooking at home.",
+        ],
+        steps: [
+          { title: "Measure the working footprint", body: "Record width, depth, height, drawer travel and cabinet clearance before comparing capacity." },
+          { title: "Check the electrical fit", body: "Confirm wattage and circuit requirements on the exact listing or manual, especially for dorms and RVs." },
+          { title: "Plan the wash routine", body: "Confirm which parts are dishwasher-safe and whether the basket fits your sink." },
+          { title: "Cook in a loose layer", body: "Leave air gaps, turn or shake when the recipe calls for it, and verify poultry and reheated leftovers with a food thermometer." },
+        ],
+        links: [
+          { label: "Best small air fryer", href: "/guides/best-small-air-fryer" },
+          { label: "Best 5-quart air fryer", href: "/guides/best-5-quart-air-fryer" },
+          { label: "Best air fryer for 2 people", href: "/guides/best-air-fryer-for-two-people" },
+          { label: "PFAS in air fryers", href: "/pfas-in-air-fryers" },
+        ],
+      },
     ],
     picks: [
       {
@@ -223,6 +297,11 @@ const coreGuides: Guide[] = [
         body:
           "A solo cook rarely needs synchronized zones or a probe. Direct time and temperature controls plus reheat are usually more useful than a dense panel of presets.",
       },
+      {
+        title: "Coating and cleaning claims need exact wording",
+        body:
+          "A stainless exterior, a viewing window and a PFAS-free coating claim describe different parts. Check which basket, plate or coating touches food, and confirm dishwasher guidance for the exact model rather than relying on the category label.",
+      },
     ],
     decisionRules: [
       "Pick four quarts when counter space is severe and portions are genuinely small.",
@@ -256,6 +335,16 @@ const coreGuides: Guide[] = [
         question: "Will an air fryer replace my microwave?",
         answer:
           "No. It excels at dry, crisp reheating; a microwave remains faster for liquids, steamed foods and dishes where moisture retention matters.",
+      },
+      {
+        question: "Is a 2-quart air fryer enough for one person?",
+        answer:
+          "It can be enough for snacks, small reheats and light portions. For a protein plus vegetables, leftovers or bulky foods, four to five quarts usually gives a more useful single layer.",
+      },
+      {
+        question: "Can I use one in a dorm or RV?",
+        answer:
+          "Only if the exact model’s wattage, clearance, ventilation and housing rules allow it. The catalog fields here do not state every electrical rating, so verify the listing and manual before buying.",
       },
     ],
   },
@@ -1059,14 +1148,81 @@ const coreGuides: Guide[] = [
       "The right hand blender controls suction and splatter, reaches the pot comfortably and cleans faster than transferring hot soup to a pitcher.",
     image: "https://m.media-amazon.com/images/I/71Ch0rJRJdL._AC_SL1500_.jpg",
     imageAlt: "Braun MultiQuick 7 immersion blender and attachments",
-    updated,
-    readTime: "14 min read",
+    updated: "December 9, 2026",
+    updatedIso: "2026-12-09",
+    readTime: "18 min read",
     verdict: "The Braun MultiQuick 7 is the best versatile immersion system; the Vitamix 5-Speed is the sturdier long-term pick for soup and sauce.",
     verdictReason:
       "Braun's ActiveBlade and pressure-sensitive control suit cooks who want power and attachments. The Vitamix keeps things simple with five speeds, a long stainless shaft and a scratch-resistant guard that suits daily pot work.",
     intro: [
       "An immersion blender solves a different problem from a countertop blender. It brings the blade to the pot, avoids transferring hot liquid and can emulsify a sauce in a narrow vessel. Performance depends as much on the bell shape, shaft length and grip as on wattage.",
       "For soup, start with the blade fully submerged and move the head slowly. A powerful motor cannot correct a shallow angle that pulls air into the liquid. Anti-suction geometry, gradual speed control and a comfortable trigger help more than an oversized attachment bundle you will not use.",
+      "The real search intent is practical: blend hot soup in the pot without splashing, scratching cookware, stalling on fibrous vegetables or transferring liquid to a countertop jar. Shaft reach, bell design, pan guard, speed control, detachable parts and run-time limits therefore matter as much as the wattage printed in a listing title.",
+      "This guide separates a versatile attachment system from a focused soup tool. Braun is the system pick, Vitamix is the straightforward five-speed pick, and Breville is the ergonomic anti-suction pick. The feature table below shows only verified catalog/site-data fields and marks the details the catalog does not state, so you can verify the exact bundle before ordering.",
+    ],
+    contentSections: [
+      {
+        id: "soup-workflow",
+        eyebrow: "Soup workflow",
+        title: "What makes an immersion blender good for soup?",
+        paragraphs: [
+          "A soup blender has to reach the bottom of your usual pot while keeping the motor body clear of steam and liquid. It also has to start gently enough to avoid throwing hot soup upward. A guarded bell that circulates liquid without clamping to the pot bottom is easier to steer through a full batch than a bare, aggressive head.",
+          "Texture is the second job. Some cooks want a completely smooth purée; others want to stop at a rustic soup or emulsify a sauce without thinning it. Gradual speed control helps you approach that point slowly, while a chopper or whisk only adds value if those attachments replace tools you already use.",
+          "Batch size changes the right tool as well. A narrow jug can help a small sauce circulate, while a wide stockpot needs enough shaft reach and motor control to move through the full volume without lifting the bell. Fibrous vegetables, skins and seeds may need stirring and rest periods between bursts; forcing one continuous run can overheat the motor and still leave texture uneven. If the recipe must be completely smooth and seed-free, a countertop blender may remain the better tool despite the extra transfer and washing.",
+          "Corded and cordless designs also create different ownership checks. The catalog does not state battery capacity or run time for every model in the wider field, so do not assume a cordless version can finish a large pot. For the three picks here, verify the exact power source, shaft length, attachment bundle and replacement-part availability on the listing before treating the award as a final purchase decision.",
+        ],
+        bullets: [
+          "Match shaft reach to your tallest regular pot, not a rare stockpot.",
+          "Start low with the bell submerged, then increase speed only after circulation is established.",
+          "Check whether the guard is suitable for your cookware surface.",
+          "Confirm detachable-shaft and dishwasher guidance in the exact manual.",
+          "Respect run-time and rest limits for thick mixtures; do not treat wattage as permission to blend continuously.",
+          "Keep the motor body, cord and controls away from heat, steam and liquid.",
+        ],
+      },
+      {
+        id: "immersion-pick-features",
+        eyebrow: "Feature comparison",
+        title: "The three picks, feature by feature",
+        paragraphs: [
+          "Catalog detail is uneven for immersion blenders: one pick has no catalog specs or pros, while the site data carries the useful feature fields. The table combines those verified fields and labels missing shaft length, weight, warranty and exact bundle details for verification.",
+        ],
+        table: {
+          caption: "Best immersion blender for soup top-pick feature comparison",
+          columns: ["Feature", "Braun MultiQuick 7 MQ7045X", "Vitamix 5-Speed", "Breville Control Grip BSB510XL"],
+          rows: [
+            ["Format", "Immersion blender system; 3-in-1 catalog format", "Five-speed corded immersion blender", "Ergonomic immersion blender set"],
+            ["Controls", "Pressure-sensitive speed control", "Five speed levels", "15-speed control in site data"],
+            ["Blade and guard", "ActiveBlade shaft", "Four-pronged blade; protective bell guard", "Bell-shaped anti-suction base"],
+            ["Attachments", "Whisk and chopper attachments; processor bowl in catalog pros", "No whisk or chopper in the basic package", "Whisk, chopping bowl and 42-oz jug in site data"],
+            ["Power stated", "1000W class, market dependent—verify exact listing", "625 watts", "Not stated in catalog/site fields"],
+            ["Best for", "Soup, sauce, purée, hummus and chopping in one system", "Frequent soup and sauce with simple controls", "Grip comfort, gradual texture control and low suction"],
+            ["Skip it if", "You want one-button simplicity or minimal storage", "You need included whisk/chopper attachments", "You need the smallest storage footprint"],
+            ["Verify before buying", "Exact shaft length, bundle, weight and warranty", "Exact shaft length, weight and warranty", "Exact shaft length, power, bundle and warranty"],
+          ],
+        },
+      },
+      {
+        id: "cleaning-safety",
+        eyebrow: "Care and safety",
+        title: "Cleaning, cookware and hot-liquid safety",
+        paragraphs: [
+          "Detachable shafts are easier to rinse and store, but dishwasher rules vary by part and model. Never immerse the motor body unless the manual explicitly allows it. Dry the shaft connection before storage, and inspect the guard for trapped food after fibrous soups or sauces.",
+          "For hot soup, remove the pot from active heat when the manual requires it, let violent boiling settle, insert the head before switching on and keep the bell submerged. A pan guard can reduce contact risk, but it does not make every cookware surface automatically safe; check both appliance and cookware instructions.",
+          "Skip the attachment system if you only purée soup twice a year and have no storage for a chopper bowl. Skip the focused model if whisking and small-batch chopping are weekly jobs. The right pick is the one whose attachments, cleaning routine and shaft reach match the pot you already own, not the longest feature list or the highest advertised wattage in a marketplace title or an unverified bundle claim.",
+        ],
+        steps: [
+          { title: "Set the pot safely", body: "Use a stable vessel, avoid overfilling and keep the cord away from burners and steam." },
+          { title: "Start submerged and slow", body: "Place the bell under the surface before starting, then raise speed gradually." },
+          { title: "Move slowly", body: "Guide the head through the pot without lifting it into the surface or pressing it hard into delicate cookware." },
+          { title: "Clean by part", body: "Detach only the parts the manual allows, wash or rinse as directed, and dry the connection before storage." },
+        ],
+        links: [
+          { label: "Best blender for the kitchen", href: "/guides/blender-for-kitchen" },
+          { label: "Best blenders for smoothies", href: "/guides/best-blender-for-smoothies" },
+          { label: "How we test and choose", href: "/methodology" },
+        ],
+      },
     ],
     picks: [
       {
@@ -1112,6 +1268,10 @@ const coreGuides: Guide[] = [
         body:
           "A whisk or chopper adds value only if it replaces something you would otherwise buy or wash. More attachments are not free; they take space and create compatibility questions later.",
       },
+      {
+        title: "Cleaning and run-time limits are ownership specs",
+        body: "Confirm which shaft and attachments detach, which parts may go in a dishwasher, and how long the motor may run before resting. Those details decide whether a powerful stick blender stays pleasant for weekly soup.",
+      },
     ],
     decisionRules: [
       "Choose Braun for maximum control and a broad attachment system.",
@@ -1145,6 +1305,14 @@ const coreGuides: Guide[] = [
         question: "Can a hand blender replace a countertop blender?",
         answer:
           "It can replace one for soups, sauces, emulsions and some soft smoothies. It is not the ideal tool for large frozen drinks, crushing much ice or ultra-smooth seed-heavy blends.",
+      },
+      {
+        question: "How long should the shaft be for soup?",
+        answer: "Long enough to reach the bottom of your usual pot while keeping the motor body clear of liquid and steam. The catalog does not state shaft length for every pick here, so verify the exact listing or manual.",
+      },
+      {
+        question: "Why does the blender stick to the bottom of the pot?",
+        answer: "Suction around the bell can pull the head down. Start slowly, tilt slightly as the manual allows, keep the bell submerged and choose anti-suction guard geometry if this happens often.",
       },
     ],
   },
