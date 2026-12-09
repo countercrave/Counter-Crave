@@ -2738,7 +2738,8 @@ table a:hover {
 .article-content .editorial-section,
 .article-content .recipe-card,
 .article-content .dinner-explorer,
-.article-content .dinner-card {
+.article-content .dinner-card,
+.article-wide {
   scroll-margin-top: 176px;
 }
 
@@ -2748,7 +2749,8 @@ table a:hover {
   .article-content .editorial-section,
   .article-content .recipe-card,
   .article-content .dinner-explorer,
-  .article-content .dinner-card {
+  .article-content .dinner-card,
+  .article-wide {
     scroll-margin-top: 24px;
   }
 }
