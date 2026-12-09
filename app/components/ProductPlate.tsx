@@ -55,16 +55,22 @@ export function BuyButton({ href, small = false, label = "Buy Now" }: { href: st
 }
 
 export function ProsCons({ pros, cons, compact = false }: { pros: string[]; cons: string[]; compact?: boolean }) {
+  if (pros.length === 0 && cons.length === 0) return null;
+  const single = pros.length === 0 || cons.length === 0;
   return (
-    <div className={`pros-cons${compact ? " pros-cons-compact" : ""}`}>
-      <div className="pros">
-        <strong>Good</strong>
-        <ul>{pros.map((item) => <li key={item}>{item}</li>)}</ul>
-      </div>
-      <div className="cons">
-        <strong>Watch</strong>
-        <ul>{cons.map((item) => <li key={item}>{item}</li>)}</ul>
-      </div>
+    <div className={`pros-cons${compact ? " pros-cons-compact" : ""}${single ? " pros-cons-single" : ""}`}>
+      {pros.length > 0 && (
+        <div className="pros">
+          <strong>Good</strong>
+          <ul>{pros.map((item) => <li key={item}>{item}</li>)}</ul>
+        </div>
+      )}
+      {cons.length > 0 && (
+        <div className="cons">
+          <strong>Watch</strong>
+          <ul>{cons.map((item) => <li key={item}>{item}</li>)}</ul>
+        </div>
+      )}
     </div>
   );
 }

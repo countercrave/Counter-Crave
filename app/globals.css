@@ -578,6 +578,10 @@ p {
   margin: 4px 0 16px;
 }
 
+.pros-cons-single {
+  grid-template-columns: 1fr;
+}
+
 .pros-cons > div {
   border-radius: var(--radius-sm);
   padding: 12px 14px;
@@ -1477,14 +1481,11 @@ p {
 .article-jumpbar-inner {
   display: flex;
   min-height: 52px;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 14px;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.article-jumpbar-inner::-webkit-scrollbar {
-  display: none;
+  gap: 4px 14px;
+  overflow: visible;
+  padding-block: 6px;
 }
 
 .article-jumpbar strong {
@@ -1499,8 +1500,9 @@ p {
 
 .article-jumpbar nav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 4px 6px;
 }
 
 .article-jumpbar a {
@@ -1509,7 +1511,7 @@ p {
   align-items: center;
   border: 1px solid transparent;
   border-radius: 999px;
-  padding: 10px 14px;
+  padding: 8px 11px;
   color: rgba(255, 255, 255, 0.88);
   font-size: 0.82rem;
   font-weight: 600;
@@ -1526,6 +1528,15 @@ p {
   font-weight: 700;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   text-decoration: none;
+}
+
+.article-content section,
+.verdict-box,
+.editorial-section,
+.recipe-card,
+.dinner-explorer,
+.dinner-card {
+  scroll-margin-top: 150px;
 }
 
 .article-shell {
@@ -2653,7 +2664,13 @@ table a:hover {
 }
 
 @media (max-width: 800px) {
-  .article-jumpbar { top: 0; }
+  .article-jumpbar { position: static; }
+  .article-content section,
+  .verdict-box,
+  .editorial-section,
+  .recipe-card,
+  .dinner-explorer,
+  .dinner-card { scroll-margin-top: 24px; }
   .hub-hero-grid, .article-hero-grid, .hub-method-grid { grid-template-columns: 1fr; }
   .hub-hero { padding-top: 52px; }
   .hub-hero-grid { gap: 48px; }
