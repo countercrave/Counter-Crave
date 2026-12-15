@@ -123,6 +123,10 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   : `Each one answers a different question in the ${category.shortName.toLowerCase()} guides. Open the guide for the full reasoning and the rest of the field.`}
               </p>
             </div>
+            <p className="affiliate-note">
+              As an Amazon Associate, CounterCrave earns from qualifying purchases. Prices change — check Amazon.{" "}
+              <Link href="/disclosure">Read our disclosure</Link>
+            </p>
             <div className="recommended-grid">
               {recommended.map(({ pick, mentions }, index) => (
                 <article className="recommended-card" key={pick.key}>

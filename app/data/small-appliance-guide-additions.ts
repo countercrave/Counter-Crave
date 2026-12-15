@@ -403,6 +403,8 @@ export const smallApplianceGuideAdditions: Guide[] = [
   }),
   buyingGuide({
     slug: "best-small-coffee-maker",
+    updated: "December 15, 2026",
+    updatedIso: "2026-12-15",
     title: "Best Small Coffee Maker: 58 Compact Brewers Compared",
     category: "coffee-makers",
     eyebrow: "Compact coffee-maker guide",
@@ -415,6 +417,8 @@ export const smallApplianceGuideAdditions: Guide[] = [
       "A small coffee maker is not just a narrow machine. Top-fill lids need cabinet clearance, rear reservoirs need a path to the sink and long carafe handles need room to pour. Measure the complete brewing movement rather than only the body listed on a product page.",
       "Choose capacity by actual mugs. A five-cup coffee maker uses small coffee-industry cups, not five large travel mugs. Single-serve machines minimize batch waste; compact carafe brewers are faster when two people drink together or one person wants a second cup without repeating the setup.",
       "The best small machine also dries easily. Check whether the basket lifts out, whether the carafe opening accepts a cleaning brush and whether a permanent filter is included. A compact body with a difficult reservoir or trapped condensation can create more daily friction than a slightly wider design.",
+      "The best small coffee maker is not simply the narrowest brewer on the shelf. For a small apartment, dorm, RV, or office, what matters is space in use: lid open, reservoir filled, carafe lifted clear, mug beside it. A compact 5-cup drip machine can suit one or two people very well — if its footprint, capacity, and cleaning routine match the corner you have in mind.",
+      "All three picks here are 5-cup drip brewers, so the differences sit in the details. One leans on a simple switch workflow, one adds a reusable filter and pause-and-brew, and one uses a stainless carafe with a removable reservoir and charcoal water filter. Below: measuring your space, translating “5 cups” into mugs, and weighing carafe, filter, and upkeep — verified catalog facts only, with anything not stated flagged.",
     ],
     picksHeading: "Three Amazon compact brewers for value, reusable filtering and a stainless carafe",
     picks: [
@@ -428,13 +432,232 @@ export const smallApplianceGuideAdditions: Guide[] = [
     ownershipTitle: "Compact should also mean easy to refill and dry",
     ownershipIntro: "A machine pushed under a cabinet must still open, vent and be filled without dragging it across the counter every morning.",
     ownershipBullets: ["Measure lid-open height, not only closed height.", "Check mug diameter and spout alignment to limit splashing.", "Choose a removable basket that can be rinsed without spilling grounds.", "Dry the reservoir and lid area if the machine will be stored.", "Confirm cord length and outlet position before choosing the final counter spot."],
+    extraSections: [
+      {
+            "bullets": [
+                  "Measure width, depth, and height of the exact spot.",
+                  "Add clearance for the open lid, your hand, and steam.",
+                  "Check reservoir filling and carafe removal without moving the machine.",
+                  "Leave room for a mug, grounds or filters, and the cord.",
+                  "Per-pick dimensions: not stated in catalog — verify listing/manual."
+            ],
+            "eyebrow": "Measure before you buy",
+            "id": "measuring-operating-footprint",
+            "links": [
+                  {
+                        "href": "/categories/coffee-makers",
+                        "label": "Browse all coffee makers"
+                  },
+                  {
+                        "href": "/methodology",
+                        "label": "How we research and rank"
+                  }
+            ],
+            "paragraphs": [
+                  "Width is what shoppers compare first, because a narrow machine looks like it will tuck into any gap. But depth decides whether the brewer sits safely back from the counter edge, and height decides whether it fits under wall cabinets. A slim machine can still be awkward if deep or tall. Check all three dimensions against the exact spot where it will live.",
+                  "Then measure the operating footprint, which is larger than the base. You need clearance for the lid to open fully, access to pour water into the reservoir without spilling, and room in front to slide the carafe out. In a dorm or RV, also allow for a mug, grounds or filters, and a cord route that avoids sinks and walkways. If you must rotate the brewer to fill it, that daily friction is part of its real size.",
+                  "Cabinet clearance deserves its own check: countertop to cabinet underside, plus room for steam and your hand. Per-pick dimensions for our three choices are not stated in catalog — verify listing/manual before ordering, and compare those figures with your measurements rather than trusting a “compact” label. If the numbers are close, the end of a counter run, where the lid opens freely, often beats a tight slot between appliances."
+            ],
+            "title": "Footprint means more than width: measure the operating space"
+      },
+      {
+            "bullets": [
+                  "General math: 5 coffee cups ≈ 25 ounces, about two generous mugs.",
+                  "Best fit: one person, two mugs; or two people, one each.",
+                  "Dose for the water you brew; adjust strength by grounds.",
+                  "One mug most days? Compare single-serve first.",
+                  "Guests or a family pot? Choose a full-size drip brewer."
+            ],
+            "eyebrow": "Capacity, translated",
+            "id": "real-capacity-mug-math",
+            "links": [
+                  {
+                        "href": "/guides/best-single-serve-coffee-maker",
+                        "label": "Best single-serve coffee makers"
+                  },
+                  {
+                        "href": "/guides/best-drip-coffee-machine",
+                        "label": "Best drip coffee machines"
+                  }
+            ],
+            "paragraphs": [
+                  "Coffee-maker “cups” are not mug-sized. As a general guide, a 5-cup brewer holds roughly 25 ounces, about two generous mugs or a few smaller cups. That suits one person wanting a second mug, or two people taking one each — not a household expecting a pot to carry breakfast or serve guests.",
+                  "Dose scales with the water you actually brew, not the size on the box. As general guidance, many home brewers start around one to two tablespoons of grounds per 6 ounces of water and adjust to taste. Brewing a full batch and drinking it promptly usually beats tiny amounts in a basket designed for more, while brewing far more than you will drink wastes coffee on a warmer.",
+                  "Think rhythm, not just volume. One mug and out the door? A single-serve machine may waste less coffee, though it ties you to its format. Two mugs reliably, or one shared with another person? A 5-cup drip brewer is the simpler, cheaper-to-run pattern. For a bigger household or frequent guests, step up to a full-size drip machine instead of brewing back-to-back small pots."
+            ],
+            "title": "What “5-cup” really means: mugs, dose, and daily rhythm"
+      },
+      {
+            "bullets": [
+                  "Simplest routine: Mr. Coffee switch workflow, glass carafe.",
+                  "Reusable filter and pause-and-brew: KRUPS Simply Brew Compact.",
+                  "Stainless carafe, removable reservoir: Cuisinart DCC-5570NAS.",
+                  "Dorm or office rules may require auto shut-off — verify first.",
+                  "Serving three or more daily? Choose a larger drip machine."
+            ],
+            "eyebrow": "The three picks, side by side",
+            "id": "feature-comparison-who-for",
+            "links": [
+                  {
+                        "href": "/guides/best-drip-coffee-machine",
+                        "label": "Best drip coffee machines for bigger pots"
+                  },
+                  {
+                        "href": "/methodology",
+                        "label": "How we research and rank"
+                  }
+            ],
+            "paragraphs": [
+                  "With all three brewing the same nominal 5 cups, choose on workflow. The Mr. Coffee 5-Cup Mini Brew Switch suits someone wanting the simplest routine — a switch-led brew with a glass carafe — and no extras. Its filter type and auto shut-off are not stated in catalog — verify listing/manual, especially if a dorm or office requires automatic shut-off. Want confirmed conveniences instead? Pick one of the other two.",
+                  "The KRUPS Simply Brew Compact 5-Cup suits drinkers who value daily conveniences: pause-and-brew for a mug mid-cycle, keep warm, a reusable filter that ends paper-filter shopping, and a drip-free glass carafe. The Cuisinart 5-Cup DCC-5570NAS suits someone preferring a stainless carafe, a removable reservoir that is easier to carry to the tap, a charcoal water filter, brew pause, and a stated 30-minute keep warm.",
+                  "Skip this size class if you regularly serve three or more people, or need coffee held for hours — that is not what these compact picks promise in the catalog. Also skip any model whose verified dimensions, once checked, do not fit your space with the lid open. Small only helps when the machine stays out, plugged in, and easy to use daily."
+            ],
+            "table": {
+                  "caption": "Verified catalog features for the three 5-cup picks. “Not stated” items should be checked on the listing or in the manual.",
+                  "columns": [
+                        "Feature",
+                        "Mr. Coffee 5-Cup Mini Brew Switch",
+                        "KRUPS Simply Brew Compact 5-Cup",
+                        "Cuisinart 5-Cup DCC-5570NAS"
+                  ],
+                  "rows": [
+                        [
+                              "Capacity",
+                              "5-cup drip",
+                              "5-cup drip",
+                              "5-cup drip"
+                        ],
+                        [
+                              "Carafe",
+                              "Glass carafe",
+                              "Glass, drip-free carafe",
+                              "Stainless carafe"
+                        ],
+                        [
+                              "Controls / workflow",
+                              "Switch workflow",
+                              "Pause & brew",
+                              "Brew pause"
+                        ],
+                        [
+                              "Filter",
+                              "Not stated in catalog — verify listing/manual",
+                              "Reusable filter",
+                              "Charcoal water filter"
+                        ],
+                        [
+                              "Keep warm",
+                              "Not stated in catalog — verify listing/manual",
+                              "Keep warm; duration not stated in catalog — verify listing/manual",
+                              "30-minute keep warm"
+                        ],
+                        [
+                              "Reservoir",
+                              "Not stated in catalog — verify listing/manual",
+                              "Not stated in catalog — verify listing/manual",
+                              "Removable reservoir"
+                        ],
+                        [
+                              "Design note",
+                              "Mini brew format",
+                              "Stainless design",
+                              "Not stated in catalog — verify listing/manual"
+                        ],
+                        [
+                              "Auto shut-off, dimensions, watts, brew temperature",
+                              "Not stated in catalog — verify listing/manual",
+                              "Not stated in catalog — verify listing/manual",
+                              "Not stated in catalog — verify listing/manual"
+                        ]
+                  ]
+            },
+            "title": "Feature comparison: who each pick is for — and who should skip it"
+      },
+      {
+            "bullets": [
+                  "Glass shows level and cleanliness; stainless resists breakage.",
+                  "A drip-free spout matters on desks and small counters.",
+                  "Reusable filters save paper costs but need rinsing each brew.",
+                  "Paper filters give a cleaner cup; stock the correct size.",
+                  "Removable reservoirs fill and rinse more easily in tight kitchens."
+            ],
+            "eyebrow": "Carafe, filter, water",
+            "id": "carafe-filter-and-water",
+            "links": [
+                  {
+                        "href": "/categories/coffee-makers",
+                        "label": "Browse all coffee makers"
+                  }
+            ],
+            "paragraphs": [
+                  "Carafe material shapes durability and how long coffee stays pleasant. Glass, as on the Mr. Coffee and KRUPS picks, shows exactly how much is left and how clean it is, but can chip or break and generally relies on a warming plate. The KRUPS drip-free carafe matters where drips would land on a desk or cramped counter. Stainless, as on the Cuisinart, is generally harder to break, though the level is not visible.",
+                  "Filter choice affects running cost and taste. A reusable filter, included with the KRUPS, means no paper filters to buy, store, or run out of, but it needs emptying and rinsing after each brew and can let more fine sediment through. Paper generally gives a cleaner cup and lift-and-bin cleanup, if you keep the right size in stock. The Mr. Coffee filter type is not stated in catalog — verify listing/manual so you know what to buy with it.",
+                  "Water is your main ingredient, so reservoir design matters. A removable reservoir, like the Cuisinart's, is easier to fill at the tap and rinse — helpful where pouring into a fixed tank invites spills. Its charcoal water filter aims to improve water before brewing; such filters generally need periodic replacement, so check the manual for schedule and cost. Fresh cold water and a rinsed reservoir beat any feature list."
+            ],
+            "title": "Glass vs stainless carafes, permanent vs paper filters, and water"
+      },
+      {
+            "bullets": [
+                  "General SCA band: roughly 195–205°F; per-pick temperature not stated.",
+                  "Fresh beans, right grind, correct dose beat marketing claims.",
+                  "Very small batches can taste thin — dose carefully.",
+                  "Never overfill past the marked capacity.",
+                  "Drink or decant promptly; long warming dulls flavour."
+            ],
+            "eyebrow": "Taste, honestly",
+            "id": "brew-temperature-small-batch",
+            "links": [
+                  {
+                        "href": "/methodology",
+                        "label": "How we research and rank"
+                  },
+                  {
+                        "href": "/guides/best-single-serve-coffee-maker",
+                        "label": "Best single-serve coffee makers"
+                  }
+            ],
+            "paragraphs": [
+                  "Good extraction generally happens when water meets grounds hot but not boiling; the Specialty Coffee Association's widely cited band is roughly 195–205°F. That is general brewing guidance, not a claim about these machines: per-pick brew temperature is not stated in catalog — verify listing/manual if a manufacturer publishes it. Fresh beans, grind, dose, and clean equipment usually matter more than marketing.",
+                  "Small batches need their own honesty check. A full 5-cup pot gives water enough depth and contact time to extract evenly; a very small amount in the same basket can run through quickly and taste thin. If you regularly brew half a pot or less, dose carefully and consider whether single-serve matches your habit better. Never overfill past the marked capacity to stretch servings — it risks overflow and weak, messy coffee.",
+                  "Keep-warm expectations need managing too. Coffee sitting on heat gradually loses fresh flavour, so a short window can be a feature if it nudges you to drink or decant promptly. The Cuisinart states 30-minute keep warm; the KRUPS lists keep warm with no stated duration, and the Mr. Coffee's is not stated in catalog — verify listing/manual. Pause features grab the first mug early, though it may differ in strength from the rest."
+            ],
+            "title": "Brew temperature and the small-batch honesty check"
+      },
+      {
+            "bullets": [
+                  "Rinse carafe, filter area, and reservoir daily.",
+                  "Dishwasher safety not stated in catalog — verify listing/manual.",
+                  "Descale on the manufacturer's schedule, sooner with hard water.",
+                  "Replace charcoal water filters as the manual directs.",
+                  "Auto shut-off not stated in catalog — verify before dorm, office, or RV use."
+            ],
+            "eyebrow": "Ownership",
+            "id": "cleaning-descaling-storage-safety",
+            "links": [
+                  {
+                        "href": "/categories/coffee-makers",
+                        "label": "Browse all coffee makers"
+                  },
+                  {
+                        "href": "/guides/best-drip-coffee-machine",
+                        "label": "Best drip coffee machines"
+                  }
+            ],
+            "paragraphs": [
+                  "The easiest small coffee maker to live with is the one you will actually clean: empty grounds, rinse carafe and filter area, wipe drips before they bake on. A reusable filter needs rinsing after each use; a removable reservoir rinses more easily than a fixed tank; glass shows residue, while stainless hides it and needs a deliberate wash. Dishwasher safety is not stated in catalog for these picks — verify listing/manual rather than assuming.",
+                  "Descaling is the step small brewers cannot skip. Mineral build-up from hard water can slow brewing, affect temperature, and leave off-flavours, so follow the manufacturer's guidance for your model and water hardness. Replace a charcoal water filter on the manual's schedule; an exhausted one does little for taste. In an RV or dorm, empty the reservoir between uses and let parts dry to prevent stale odours while idle.",
+                  "Safety and storage close the loop. Auto shut-off matters where a brewer may be forgotten — dorms, offices, RVs — and is not stated in catalog for these picks, so verify listing/manual and check building or campsite rules first. Keep the cord dry and away from the sink, give steam a clear path, and store the carafe where it cannot be knocked off an edge. Travelling? Empty all water and pack the carafe separately."
+            ],
+            "title": "Cleaning, descaling, storage, and safety in small spaces"
+      }
+],
     criteria: [
       { title: "Operating footprint", body: "Include lid, carafe and reservoir movement in the measurement." },
       { title: "Real drink capacity", body: "Translate coffee-maker cups into the mugs your household uses." },
       { title: "Fill access", body: "A narrow machine can still be frustrating if the water opening is hidden under cabinets." },
       { title: "Carafe style", body: "Glass and stainless formats change heat, visibility and cleaning." },
       { title: "Storage readiness", body: "Weight, cord control and complete drying matter when the brewer leaves the counter." },
-    ],
+     {"body": "We weigh the space a compact brewer needs in use — lid open, reservoir accessible, carafe removable, mug alongside. A machine dragged out from under cabinets every morning is not truly small, however narrow its base. Where dimensions are not stated in catalog, we say so rather than guessing.", "title": "Operating footprint, not just base size"}, {"body": "With every pick brewing 5 cups, we rank on catalog-verified workflow: carafe material, filter type, reservoir design, pause features, and stated keep-warm behaviour. Temperature, wattage, dimensions, and auto shut-off count only when stated; otherwise they are labelled not stated in catalog — verify listing/manual.", "title": "Verified features over headline claims"},],
     decisionRules: ["Choose single serve for one cup at a time.", "Choose five-cup drip for two mugs or a refill.", "Measure open-lid height.", "Choose a removable reservoir when sink access is easy.", "Prefer simple removable parts over extra presets."],
     mistakes: ["Treating five coffee cups as five large mugs.", "Measuring only the closed machine.", "Ignoring carafe-handle clearance.", "Storing the machine while damp.", "Buying a pod machine when a small shared carafe is cheaper per cup."],
     faqs: [
@@ -443,6 +666,8 @@ export const smallApplianceGuideAdditions: Guide[] = [
       { question: "Which carafe stays hot longer?", answer: "A well-designed thermal or stainless carafe can retain heat without a warming plate; performance varies by exact model." },
       { question: "Can I put a small brewer under cabinets?", answer: "Yes only if there is room to open, fill and vent it safely. Measure operating height." },
       { question: "What is easiest to clean?", answer: "A simple removable basket, accessible reservoir and wide carafe opening generally reduce daily effort." },
+      {"answer": "About two generous mugs. Coffee-maker cups are smaller than drinking mugs: generally, 5 cups is roughly 25 ounces, so one person gets a mug and a refill, or two people get one mug each. Need three or more mugs at once? Choose a full-size drip machine instead of brewing twice.", "question": "How many mugs does a 5-cup small coffee maker actually make?"},
+      {"answer": "It depends on routine and local rules. A 5-cup drip brewer suits two mugs a day using ordinary ground coffee; single-serve suits one quick mug with less leftover. Either way, verify auto shut-off, dimensions, and dorm or campsite appliance rules first — auto shut-off is not stated in catalog for our picks, so check the listing or manual.", "question": "Is a 5-cup drip brewer or a single-serve machine better for a dorm or RV?"},
     ],
   }),
   buyingGuide({
