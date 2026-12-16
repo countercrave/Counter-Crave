@@ -197,7 +197,7 @@ export default function Home() {
                 <span className="eyebrow">Trending now</span>
                 <h2>Most bought today: COSORI TurboBlaze</h2>
                 <p>Amazon&rsquo;s #1 Best Seller in Air Fryers — 10,000+ bought in the past month.</p>
-                <span className="brand-line">Best-seller rank checked 15 December 2026</span>
+                <span className="brand-line">Best-seller rank checked 16 December 2026</span>
               </div>
               <p className="affiliate-note">
                 As an Amazon Associate, CounterCrave earns from qualifying purchases. Prices change — check Amazon.{" "}
