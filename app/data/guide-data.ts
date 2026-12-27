@@ -881,7 +881,6 @@ const coreGuides: Guide[] = [
     image:
       "https://www.costco.com.au/medias/sys_master/images/hbc/h68/383145949298718.jpg",
     imageAlt: "Real Ninja Crispi glass air fryer and containers",
-    updated,
     readTime: "12 min read",
     verdict: "The Ninja Crispi is the most coherent glass system for small meals and visible cooking.",
     verdictReason:
@@ -2171,7 +2170,6 @@ const coreGuides: Guide[] = [
     image:
       "https://m.media-amazon.com/images/I/41J8iw-NxzL._AC_SL1000_.jpg",
     imageAlt: "Real nutribullet Pro 900 small personal blender",
-    updated,
     readTime: "12 min read",
     verdict: "The nutribullet Pro 900 is the best simple small blender for daily smoothies.",
     verdictReason:
@@ -3486,7 +3484,6 @@ const coreGuides: Guide[] = [
     image:
       "https://ak1.ostkcdn.com/images/products/is/images/direct/4ae565e98eac67063dd52acce229cf1cd7ddf651/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     imageAlt: "Real Ninja BN701 smoothie blender",
-    updated,
     readTime: "16 min read",
     verdict: "The Ninja BN701 is the best value for family smoothies; the nutribullet Pro 900 wins for one serving.",
     verdictReason:

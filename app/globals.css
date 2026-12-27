@@ -8,7 +8,7 @@
   --surface-3: #dfe4de;
   --ink: #141a18;
   --ink-2: #4f5a56;
-  --ink-3: #7a847f;
+  --ink-3: #5d6963;
   --line: #d7ddd8;
   --line-strong: #b9c3bc;
   --enamel: #0e4f47;
@@ -368,7 +368,7 @@ p {
 }
 
 .button-small {
-  min-height: 42px;
+  min-height: 44px;
   padding: 9px 16px;
   font-size: 0.9rem;
 }
@@ -424,6 +424,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 7px;
+  padding-block: 6px;
   color: var(--enamel);
   font-family: var(--font-body);
   font-size: 0.95rem;
@@ -535,7 +536,7 @@ p {
   height: 100%;
   object-fit: contain;
   padding: 6%;
-  transform: scale(1.12);
+  transform: scale(1.04);
   transition: transform 260ms ease;
 }
 
@@ -836,19 +837,25 @@ p {
   justify-content: flex-end;
 }
 
+.trending-strip .affiliate-note {
+  margin: 10px 0 0;
+  color: var(--ink-3);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.trending-strip .affiliate-note a {
+  color: var(--enamel);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ------------------------------------------------------------------ cards */
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
   gap: 22px;
-}
-
-.category-card:first-child {
-  grid-column: span 2;
-}
-
-.category-card:first-child .category-card-media {
-  aspect-ratio: 2 / 0.72;
 }
 
 .category-card,
@@ -889,13 +896,13 @@ p {
   height: 100%;
   object-fit: contain;
   padding: 7%;
-  transform: scale(1.1);
+  transform: scale(1.03);
   transition: transform 300ms ease;
 }
 
 .category-card:hover img,
 .guide-card:hover img {
-  transform: scale(1.16);
+  transform: scale(1.07);
 }
 
 .category-card-body,
@@ -1822,7 +1829,7 @@ p {
 
 .pick-card:hover .plate img,
 .product-card:hover .plate img {
-  transform: scale(1.08);
+  transform: scale(1.04);
 }
 
 .pick-number,
@@ -2140,7 +2147,7 @@ p {
 
 .footer-grid a {
   display: block;
-  padding: 5px 0;
+  padding: 7px 0;
   font-size: 0.98rem;
   transition: color 150ms ease;
 }
@@ -2163,13 +2170,20 @@ p {
 
 /* ------------------------------------------------------------------ responsive */
 @media (max-width: 1100px) {
+  .header-cta {
+    display: none;
+  }
+
+  .brand-logo {
+    height: 42px;
+  }
+
   .desktop-nav {
     gap: 16px;
     font-size: 0.9rem;
   }
 
-  .guide-grid,
-  .category-grid {
+  .guide-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -2455,7 +2469,7 @@ p {
 .verdict-box h2 { margin: 10px 0 13px; font-size: clamp(1.75rem, 4vw, 2.65rem); }
 .verdict-box p { color: var(--ink-2); }
 .verdict-links { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 22px; }
-.verdict-links a { display: inline-flex; align-items: center; gap: 7px; color: var(--enamel); font-size: .8rem; font-weight: 700; text-decoration: none; }
+.verdict-links a { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--enamel); font-size: .88rem; font-weight: 700; text-decoration: none; }
 .verdict-links span { display: grid; width: 23px; height: 23px; place-items: center; color: white; background: var(--enamel); border-radius: 50%; font-family: var(--mono); font-size: .62rem; }
 .recipe-glance { margin: 50px 0; padding: 27px 29px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); }
 .recipe-glance h2 { margin: 8px 0 23px; font-size: 2rem; }
@@ -2626,7 +2640,7 @@ table a:hover {
 .dinner-badge-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
 .category-pill { display: inline-flex; align-items: center; padding: 4px 10px; color: white; background: var(--enamel); border-radius: 6px; font-family: var(--mono); font-size: 0.64rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
 .dinner-title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
-.brand-line { color: var(--paprika); font-family: var(--mono); font-size: .62rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
+.dinner-title-row .brand-line { color: var(--paprika); font-family: var(--mono); font-size: .68rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
 .dinner-title-row h3 { margin-top: 3px; font-size: 1.7rem; }
 .time-badge { display: grid; width: 56px; height: 56px; flex: 0 0 56px; place-items: center; align-content: center; color: var(--ink); background: var(--butter); border: 1px solid var(--ink); border-radius: 50%; line-height: 1; }
 .time-badge strong { font-family: var(--display); font-size: 1.2rem; }
@@ -2752,5 +2766,14 @@ table a:hover {
   .article-content .dinner-card,
   .article-wide {
     scroll-margin-top: 24px;
+  }
+}
+
+/* Plain (unwrapped) editorial tables must scroll, never widen the page. */
+@media (max-width: 800px) {
+  .article-content table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 }

@@ -198,11 +198,11 @@ export default function Home() {
                 <h2>Most bought today: COSORI TurboBlaze</h2>
                 <p>Amazon&rsquo;s #1 Best Seller in Air Fryers — 10,000+ bought in the past month.</p>
                 <span className="brand-line">Best-seller rank checked 25 December 2026</span>
+                <p className="affiliate-note">
+                  As an Amazon Associate, CounterCrave earns from qualifying purchases. Prices change — check Amazon.{" "}
+                  <Link href="/disclosure">Read our disclosure</Link>
+                </p>
               </div>
-              <p className="affiliate-note">
-                As an Amazon Associate, CounterCrave earns from qualifying purchases. Prices change — check Amazon.{" "}
-                <Link href="/disclosure">Read our disclosure</Link>
-              </p>
               <div className="button-row trending-actions">
                 <BuyButton href={heroCatalog.amazonUrl} small />
                 <Link href="/guides/best-air-fryers-2026" className="text-link">Read the full verdict <span aria-hidden="true">→</span></Link>
