@@ -1,6 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      { source: "/guides/best-blender-for-fruit-smoothies", destination: "/guides/best-small-blender-for-smoothies", statusCode: 301 },
+      { source: "/guides/best-blender-for-smoothies-and-ice", destination: "/guides/best-blender-for-smoothies", statusCode: 301 },
+      { source: "/guides/best-air-fryer-toaster-ovens", destination: "/guides/best-toaster-oven-air-fryer", statusCode: 301 },
+      { source: "/guides/best-air-fryer-toaster-oven-combo", destination: "/guides/best-toaster-oven-air-fryer", statusCode: 301 },
+      { source: "/guides/best-pod-coffee-maker", destination: "/guides/best-single-serve-coffee-maker", statusCode: 301 },
+      { source: "/guides/best-glass-air-fryer-non-toxic", destination: "/guides/best-glass-air-fryer", statusCode: 301 },
+    ];
+  },
   images: {
     // Free image-transformation quota exhausted (100%, 23 Dec 2026): serve
     // images as-is, bypassing the optimizer, until the allowance resets.

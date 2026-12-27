@@ -871,6 +871,8 @@ const coreGuides: Guide[] = [
   },
   {
     slug: "best-glass-air-fryer",
+    updated: "December 27, 2026",
+    updatedIso: "2026-12-27",
     title: "Best Glass Air Fryer: What You Gain—and What You Trade",
     category: "air-fryers",
     eyebrow: "Glass-format guide",
@@ -966,6 +968,26 @@ const coreGuides: Guide[] = [
         answer:
           "Yes for many foods, especially with an internal light. You may still need to shake or turn food for even browning.",
       },
+    
+      { question: "Is a viewing-window air fryer a glass air fryer?", answer: "No. A window may be glass while food still cooks in a coated metal basket." },
+      { question: "What touches the food in a glass air fryer?", answer: "The glass vessel may hold the food, but many systems add a crisper plate or rack. Verify all contact surfaces." },
+    ],
+  
+    contentSections: [
+  {
+        "id": "non-toxic-angle",
+        "eyebrow": "Merged guide",
+        "title": "The non-toxic angle: materials to verify",
+        "paragraphs": [
+              "Ninja Crispi is the clearest glass-system pick; Cuisinart is the conventional glass-basket comparison."
+        ],
+        "bullets": [
+              "Choose true glass food contact, not merely a window.",
+              "Inspect the crisper insert separately.",
+              "Accept smaller batches if glass handling is the priority.",
+              "Confirm replacement container availability."
+        ]
+  },
     ],
   },
   {
@@ -2139,6 +2161,8 @@ const coreGuides: Guide[] = [
   },
   {
     slug: "best-small-blender-for-smoothies",
+    updated: "December 27, 2026",
+    updatedIso: "2026-12-27",
     title: "Best Small Blender for Smoothies: Personal Cups That Stay Easy",
     category: "blenders",
     eyebrow: "Personal blender guide",
@@ -2234,6 +2258,27 @@ const coreGuides: Guide[] = [
         answer:
           "Only if the routine benefits and the cups are confirmed compatible. One extra cup can reduce morning friction; a cabinet full of proprietary cups often becomes clutter.",
       },
+    
+      { question: "Can I blend fruit with the skin on?", answer: "Many edible skins can be blended after thorough washing and suitable preparation, but texture varies. Remove hard pits, inedible peels and any part the recipe or food-safety guidance excludes." },
+      { question: "Do I need to thaw frozen fruit?", answer: "Not always. A suitable blender can handle frozen fruit, but smaller pieces and enough liquid improve circulation. Brief partial thawing can help a lower-powered model." },
+    ],
+  
+    contentSections: [
+  {
+        "id": "fruit-smoothies",
+        "eyebrow": "Merged guide",
+        "title": "Fruit smoothies in a small blender",
+        "paragraphs": [
+              "The nutribullet Pro 900 is best for one fruit smoothie; the Ninja BN701 is better for family batches.",
+              "Fruit smoothies range from easy banana and yogurt to stubborn mixtures of frozen mango, berry seeds, apple skin and fibrous pineapple. The right blender depends on the hardest regular fruit and the number of people drinking, not on a generic smoothie label."
+        ],
+        "bullets": [
+              "Choose a personal cup for one drink and fast cleanup.",
+              "Choose a full pitcher for three or more servings.",
+              "Choose premium performance when seeds and fiber must become very smooth.",
+              "Cut frozen fruit smaller before freezing to reduce load and shorten blending."
+        ]
+  },
     ],
   },
   {
@@ -3049,204 +3094,6 @@ const coreGuides: Guide[] = [
     ],
   },
   {
-    slug: "best-blender-for-smoothies-and-ice",
-    title: "Best Blender for Smoothies and Ice: Power Needs a Good Jar",
-    category: "blenders",
-    eyebrow: "Frozen blending guide",
-    description:
-      "Ice crushing depends on blade geometry, jar circulation and batch size—not a peak-watt number by itself.",
-    image:
-      "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/17311865_fpx.tif?fit=fit%2C1&hei=855&op_sharpen=1&wid=700",
-    imageAlt: "Real Ninja BN701 blender in a kitchen",
-    updated,
-    readTime: "13 min read",
-    verdict: "The Ninja BN701 is the best value for smoothies and ice; choose the Vitamix VX1 for finer texture and thick blends.",
-    verdictReason:
-      "Ninja's crushing system suits large frozen drinks at a much lower cost. Vitamix provides better manual control and a tamper when the target includes smooth greens, dense frozen mixtures and more than beverages.",
-    intro: [
-      "Ice is a demanding but incomplete blender test. A machine can pulverize cubes dramatically and still leave spinach strands or berry seeds. The best smoothie-and-ice blender must circulate a mixed load: liquid, frozen fruit, fiber, powder and ice without building a pocket above the blade.",
-      "Jar design and batch size determine whether ingredients fall back into the cutting path. Large stacked blades can process a pitcher quickly but may be awkward for small batches. A classic tamper system can manage thick mixtures but costs more and requires active control.",
-    ],
-    picks: [
-      {
-        productId: "ninja-bn701",
-        award: "Best value for ice and frozen drinks",
-        reason:
-          "The large pitcher and Total Crushing blade assembly are purpose-built for family batches of ice and frozen ingredients.",
-        watchout: "The results can be less refined on fibrous greens and seeds than a premium high-performance blender.",
-      },
-      {
-        productId: "vitamix-vx1",
-        award: "Best high-performance pick",
-        reason:
-          "The variable speed dial keeps thick frozen mixtures circulating while preserving control over the final texture.",
-        watchout: "It costs much more and the tall container needs cabinet clearance.",
-      },
-      {
-        productId: "nutribullet-pro",
-        award: "Best single-serve option",
-        reason:
-          "It is a practical choice when the recipe is one smoothie with frozen fruit rather than a full pitcher of ice-heavy drinks.",
-        watchout: "Use smaller frozen pieces and the specified liquid; it is not a family ice crusher.",
-      },
-    ],
-    criteria: [
-      {
-        title: "Peak watts do not describe torque or circulation",
-        body:
-          "Power numbers can help compare within a line but cannot explain jar shape, blade reach, speed control or how the motor behaves under load. Consider the complete blending system.",
-      },
-      {
-        title: "Match ice quantity to the manual",
-        body:
-          "Manufacturers specify ice size, liquid and maximum load for a reason. Repeatedly jamming a full jar of dry cubes can damage even a powerful machine.",
-      },
-      {
-        title: "Frozen fruit is not identical to ice",
-        body:
-          "Fruit contains fiber and sugar and can form a dense mass. A good blender must create a vortex or use a tamper safely, not merely shatter hard cubes.",
-      },
-      {
-        title: "Choose the right minimum batch",
-        body:
-          "A family pitcher may need more ingredients to circulate than one personal drink provides. If most recipes are one serving, a cup system can outperform a larger jar in convenience.",
-      },
-    ],
-    decisionRules: [
-      "Choose Ninja for large frozen beverages and strong value.",
-      "Choose Vitamix for thick recipes, manual control and finer texture.",
-      "Choose nutribullet for one frozen-fruit smoothie at a time.",
-      "Add liquid first unless the exact manual specifies another order.",
-    ],
-    mistakes: [
-      "Using peak wattage as the only performance measure.",
-      "Adding a full load of dry ice without checking the manual.",
-      "Making one small drink in a pitcher that needs a larger minimum batch.",
-      "Continuing to run a stalled blade instead of stopping safely and redistributing.",
-    ],
-    faqs: [
-      {
-        question: "How many watts are good for ice?",
-        answer:
-          "There is no reliable single cutoff. Blade design, jar circulation, motor control and the manufacturer's approved ice load matter alongside wattage.",
-      },
-      {
-        question: "Should ice go in first or last?",
-        answer:
-          "Follow the ingredient-loading order for the exact blender. Many recipes start with liquid near the blades and place frozen items later, but inverted personal cups may use a different order before flipping.",
-      },
-      {
-        question: "Why does my blender leave ice chunks?",
-        answer:
-          "The batch may be too dry, too small, too large or not circulating. Stop the motor, follow the safe redistribution method in the manual and adjust liquid or piece size.",
-      },
-      {
-        question: "Can I make smoothie bowls?",
-        answer:
-          "A high-performance blender with a tamper is best for very thick bowls. Other blenders may need more liquid, smaller frozen pieces and shorter cycles.",
-      },
-    ],
-  },
-  {
-    slug: "best-blender-for-fruit-smoothies",
-    title: "Best Blender for Fruit Smoothies: Fresh, Frozen and Fibrous",
-    category: "blenders",
-    eyebrow: "Fruit smoothie guide",
-    description:
-      "Choose by serving size and fruit texture, then use ingredient order to improve smoothness without overloading the motor.",
-    image:
-      "https://m.media-amazon.com/images/I/41J8iw-NxzL._AC_SL1000_.jpg",
-    imageAlt: "Real nutribullet Pro 900 fruit smoothie blender",
-    updated,
-    readTime: "12 min read",
-    verdict: "The nutribullet Pro 900 is best for one fruit smoothie; the Ninja BN701 is better for family batches.",
-    verdictReason:
-      "The nutribullet keeps the daily routine small and fast. The Ninja's pitcher earns its size when multiple servings, plenty of frozen fruit or shared weekend drinks are normal.",
-    intro: [
-      "Fruit smoothies range from easy banana and yogurt to stubborn mixtures of frozen mango, berry seeds, apple skin and fibrous pineapple. The right blender depends on the hardest regular fruit and the number of people drinking, not on a generic smoothie label.",
-      "Fresh fruit needs less power but can still circulate poorly when packed tightly. Frozen fruit benefits from smaller pieces and enough liquid. Seed texture is the point where premium blenders show an advantage, but many users prefer the convenience and price of a personal cup even if a few seeds remain.",
-    ],
-    picks: [
-      {
-        productId: "nutribullet-pro",
-        award: "Best for one daily fruit smoothie",
-        reason:
-          "It blends in the drinking cup and has enough power for common fresh and frozen fruit when loaded with adequate liquid.",
-        watchout: "Seed-heavy berries and fibrous greens may not become completely silky.",
-      },
-      {
-        productId: "ninja-bn701",
-        award: "Best for family fruit smoothies",
-        reason:
-          "The large pitcher and presets make repeated multi-serving frozen fruit blends straightforward.",
-        watchout: "It is inefficient for one very small serving and takes more sink space.",
-      },
-      {
-        productId: "vitamix-vx1",
-        award: "Best for the smoothest texture",
-        reason:
-          "Strong circulation and manual speed control are valuable for berry seeds, skins and fibrous combinations.",
-        watchout: "The texture improvement must justify a premium purchase and taller storage.",
-      },
-    ],
-    criteria: [
-      {
-        title: "Fresh and frozen fruit create different loads",
-        body:
-          "A blender that handles soft fresh fruit can still stall on a packed frozen mix. Buy for the more demanding recipe you make weekly.",
-      },
-      {
-        title: "Seeds and skins define texture expectations",
-        body:
-          "Raspberry seeds, grape skins and fibrous pineapple are harder to make invisible than banana. Decide whether perfectly silky texture is worth a larger investment.",
-      },
-      {
-        title: "Ingredient order improves consistency",
-        body:
-          "Liquid near the blade usually helps a pitcher establish movement. Personal cups may be loaded in reverse before they are flipped onto the base. Follow the model guide.",
-      },
-      {
-        title: "Oxidation is mostly a timing issue",
-        body:
-          "Any blender introduces air. Blend only as long as needed, drink promptly and refrigerate leftovers in a sealed container rather than chasing unsupported health claims about one blade style.",
-      },
-    ],
-    decisionRules: [
-      "Choose a personal cup for one drink and fast cleanup.",
-      "Choose a full pitcher for three or more servings.",
-      "Choose premium performance when seeds and fiber must become very smooth.",
-      "Cut frozen fruit smaller before freezing to reduce load and shorten blending.",
-    ],
-    mistakes: [
-      "Freezing oversized fruit chunks that bridge above the blades.",
-      "Packing the cup above its maximum line.",
-      "Expecting banana texture and berry-seed texture to be equally easy.",
-      "Blending far longer than needed and warming the drink.",
-    ],
-    faqs: [
-      {
-        question: "Can I blend fruit with the skin on?",
-        answer:
-          "Many edible skins can be blended after thorough washing and suitable preparation, but texture varies. Remove hard pits, inedible peels and any part the recipe or food-safety guidance excludes.",
-      },
-      {
-        question: "Do I need to thaw frozen fruit?",
-        answer:
-          "Not always. A suitable blender can handle frozen fruit, but smaller pieces and enough liquid improve circulation. Brief partial thawing can help a lower-powered model.",
-      },
-      {
-        question: "Why are berry seeds still noticeable?",
-        answer:
-          "Seeds are small and hard. More blending may help, but jar design and blade speed set limits. Straining or using a high-performance blender produces a finer result.",
-      },
-      {
-        question: "How much liquid should I add?",
-        answer:
-          "Use the recipe and model guidance, then add small amounts until ingredients circulate. Too much thins flavor; too little can stall the blend.",
-      },
-    ],
-  },
-  {
     slug: "best-blenders-for-protein-shakes",
     title: "Best Blenders for Protein Shakes: No Powder Pockets, Less Cleanup",
     category: "blenders",
@@ -3629,6 +3476,8 @@ const coreGuides: Guide[] = [
   },
   {
     slug: "best-blender-for-smoothies",
+    updated: "December 27, 2026",
+    updatedIso: "2026-12-27",
     title: "Best Blenders for Smoothies: 22 Models Sorted by Serving Size",
     category: "blenders",
     eyebrow: "Smoothie master guide",
@@ -3724,6 +3573,27 @@ const coreGuides: Guide[] = [
         answer:
           "A tamper is especially useful for very thick recipes with little liquid. Use only the tamper designed for the exact container while the lid is secured.",
       },
+    
+      { question: "How many watts are good for ice?", answer: "There is no reliable single cutoff. Blade design, jar circulation, motor control and the manufacturer's approved ice load matter alongside wattage." },
+      { question: "Should ice go in first or last?", answer: "Follow the ingredient-loading order for the exact blender. Many recipes start with liquid near the blades and place frozen items later, but inverted personal cups may use a different order before flipping." },
+    ],
+  
+    contentSections: [
+  {
+        "id": "smoothies-and-ice",
+        "eyebrow": "Merged guide",
+        "title": "Smoothies with ice: what changes",
+        "paragraphs": [
+              "The Ninja BN701 is the best value for smoothies and ice; choose the Vitamix VX1 for finer texture and thick blends.",
+              "Ice is a demanding but incomplete blender test. A machine can pulverize cubes dramatically and still leave spinach strands or berry seeds. The best smoothie-and-ice blender must circulate a mixed load: liquid, frozen fruit, fiber, powder and ice without building a pocket above the blade."
+        ],
+        "bullets": [
+              "Choose Ninja for large frozen beverages and strong value.",
+              "Choose Vitamix for thick recipes, manual control and finer texture.",
+              "Choose nutribullet for one frozen-fruit smoothie at a time.",
+              "Add liquid first unless the exact manual specifies another order."
+        ]
+  },
     ],
   },
 ];

@@ -162,8 +162,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   }),
   buyingGuide({
     slug: "best-toaster-oven-air-fryer",
-    updated: "December 8, 2026",
-    updatedIso: "2026-12-08",
+    updated: "December 27, 2026",
+    updatedIso: "2026-12-27",
     title: "Best Toaster Oven Air Fryer: 22 Countertop Ovens Compared",
     eyebrow: "Countertop oven buying guide",
     description:
@@ -209,6 +209,36 @@ const sourceBackedBuyingGuides: Guide[] = [
           "Follow the manual's cleaning guidance for the exact model, especially around the heating elements and the fan guard, which should never be scrubbed with abrasive tools unless the manual explicitly permits it. Check that replacement racks, trays and crumb trays are sold for the exact model, because these are the parts that wear out or get dropped — and an oven that cannot be fitted with a new rack is an oven with a shortened life.",
         ],
       },
+    
+  {
+        "id": "toaster-oven-models",
+        "eyebrow": "Merged guide",
+        "title": "Toaster-oven models: the large-cavity angle",
+        "paragraphs": [
+              "Nuwave Bravo XL Pro is the best adjustment-first option; Ninja Foodi XL Pro is the large-batch alternative."
+        ],
+        "bullets": [
+              "Choose large-cavity only for broad foods or several servings.",
+              "Measure your actual pan and counter.",
+              "Prefer clear rack guidance in the manual.",
+              "Use a drawer fryer for the fastest small portion."
+        ]
+  },
+    
+  {
+        "id": "combo-models",
+        "eyebrow": "Merged guide",
+        "title": "Combo models: flexibility versus complexity",
+        "paragraphs": [
+              "The Nuwave Bravo XL Pro offers the broadest combination workflow; Ninja and Cuisinart are the clearest alternatives."
+        ],
+        "bullets": [
+              "Choose a combo only when at least three functions will be used weekly.",
+              "Choose wide access for sheet pans and pizza.",
+              "Choose simpler controls for a shared household appliance.",
+              "Keep a basket model when small-batch crisping dominates."
+        ]
+  },
     ],
     picks: [
       { asin: "B0D7D3CZ1S", award: "Best versatile starting point", reason: "The listing combines a large air-fryer toaster-oven cavity with grill capability and broad adjustment.", watchout: "More modes and accessories create a steeper setup and cleaning routine." },
@@ -230,6 +260,12 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Who should keep a basket air fryer?", answer: "Anyone prioritizing small-batch speed, a removable wash area and the simplest weeknight workflow." },
       { question: "Which rack position should I use for air frying?", answer: "Usually a middle or upper-middle position with space above and below the food for air to circulate. Follow the positions in the exact manual, because element and fan layout differ between models." },
       { question: "Can I use a regular sheet pan in a toaster oven air fryer?", answer: "Only if it fits the usable rack width with clearance and is rated for the temperature you will use. Measure the pan against the rack dimensions in the manual, and leave room for air to move around it." },
+    
+      { question: "Why have a separate air fryer toaster ovens guide?", answer: "This page prioritizes large-cavity oven use\u2014toast, pizza and pans\u2014while the singular comparison focuses on choosing the general combo format." },
+      { question: "Can these replace a wall oven?", answer: "They can handle many small meals, but capacity, insulation and cookware fit remain below a full-size oven." },
+    
+      { question: "What is the difference between an air fryer oven and a toaster oven combo?", answer: "The terms overlap. Compare actual functions, rack layout, fan design and included cookware rather than relying on the label." },
+      { question: "Can it bake a cake?", answer: "Many can bake, but pan dimensions and temperature behavior vary. Follow the exact manual and recipe guidance." },
     ],
   }),
   buyingGuide({
@@ -440,35 +476,6 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "What size is practical?", answer: "Choose by the plates, bowls and racks you actually use, then verify exterior depth and door clearance." },
       { question: "Do I need a dedicated circuit for a microwave air fryer combo?", answer: "It depends on the model and your kitchen wiring. Combination appliances can draw substantial power, so follow the electrical requirements in the exact manual and check the circuit before buying." },
       { question: "Can I use the microwave and air fryer at the same time?", answer: "No — a combo runs one mode at a time, which is the main trade-off against keeping two separate appliances. If two functions often run together during one meal, separate machines may serve better." },
-    ],
-  }),
-  buyingGuide({
-    slug: "best-air-fryer-toaster-oven-combo",
-    title: "Best Air Fryer Toaster Oven Combo: 19 Flexible Countertop Picks",
-    eyebrow: "Multi-function oven guide",
-    description: "Compare 19 air-fryer toaster-oven combos by cavity geometry, rack positions, toast workflow, controls and cleaning access.",
-    verdict: "The Nuwave Bravo XL Pro offers the broadest combination workflow; Ninja and Cuisinart are the clearest alternatives.",
-    verdictReason: "Nuwave leads this comparison with grill and oven functionality. Ninja's French Door Premier favors wide access, while the Cuisinart TOA-70 suits buyers who prefer a familiar toaster-oven layout.",
-    audience: "This guide is for households that want air frying, toast, baking and broiling without maintaining several countertop appliances.",
-    decisionLens: "The best combo is not the one with the most modes; it is the cavity whose racks and pans fit your repeated foods without making every small snack slow to cook and awkward to clean.",
-    picks: [
-      { asin: "B0D7D3CZ1S", award: "Best flexible combination oven", reason: "The leading source result combines toaster-oven, air-fryer and grill workflows in one large system.", watchout: "Accessories and control choices demand more storage and a longer learning curve." },
-      { asin: "B0GWFQKG5J", award: "Best wide-access oven", reason: "French doors make a broad cavity easier to reach while offering multiple cooking functions.", watchout: "Door seams and a large interior create more grease-catching surfaces." },
-      { asin: "B09HSWBTN4", award: "Best classic toaster-oven format", reason: "Cuisinart's 0.6-cubic-foot layout keeps the appliance familiar for toast, convection, broiling and air frying.", watchout: "Manual controls may require more observation to repeat exact results." },
-    ],
-    criteria: [
-      { title: "Repeated meal fit", body: "Choose around toast count, pizza diameter, sheet-pan dimensions and the protein or vegetables you air fry weekly." },
-      { title: "Rack and pan handling", body: "Hot racks need stable stops and safe removal. Confirm which accessories can remain in each mode." },
-      { title: "Control clarity", body: "Shared knobs or layered digital menus should be understandable to every regular user." },
-      { title: "Full-cavity cleaning", body: "Inspect crumb-tray removal, ceiling access, door glass and the path grease takes around the fan." },
-    ],
-    decisionRules: ["Choose a combo only when at least three functions will be used weekly.", "Choose wide access for sheet pans and pizza.", "Choose simpler controls for a shared household appliance.", "Keep a basket model when small-batch crisping dominates."],
-    mistakes: ["Paying for functions that duplicate a full-size oven.", "Ignoring accessory storage.", "Assuming every rack level air fries equally.", "Cleaning only the crumb tray while grease builds above it."],
-    faqs: [
-      { question: "What is the difference between an air fryer oven and a toaster oven combo?", answer: "The terms overlap. Compare actual functions, rack layout, fan design and included cookware rather than relying on the label." },
-      { question: "Can it bake a cake?", answer: "Many can bake, but pan dimensions and temperature behavior vary. Follow the exact manual and recipe guidance." },
-      { question: "Are French doors better?", answer: "They reduce forward door projection and offer wide access, but add seams and two glass panels to clean." },
-      { question: "Which format is easiest to clean?", answer: "A removable basket is usually easier. Among ovens, prioritize a removable crumb tray and reachable flat interior surfaces." },
     ],
   }),
   buyingGuide({
@@ -753,35 +760,6 @@ const sourceBackedBuyingGuides: Guide[] = [
     ],
   }),
   buyingGuide({
-    slug: "best-air-fryer-toaster-ovens",
-    title: "Best Air Fryer Toaster Ovens: 22 Large-Cavity Models Compared",
-    eyebrow: "Large-cavity oven shortlist",
-    description: "A second, cavity-first comparison for shoppers prioritizing toast count, pizza and sheet-pan capacity over compact basket speed.",
-    verdict: "Nuwave Bravo XL Pro is the best adjustment-first option; Ninja Foodi XL Pro is the large-batch alternative.",
-    verdictReason: "Both lead the models compared and target serious countertop-oven use. Nuwave emphasizes adjustment and grill versatility, while Ninja offers a familiar wide oven layout; Cuisinart is the simpler control comparison.",
-    audience: "This guide is for buyers treating the appliance as a small oven first and an air fryer second.",
-    decisionLens: "Focus on actual pan width, rack count, toast area and door clearance. A very large cavity is worthwhile only when broad foods or multiple servings are normal.",
-    picks: [
-      { asin: "B0D7D3CZ1S", award: "Best adjustment-first oven", reason: "The leading Nuwave listing combines XL cavity, air frying, oven control and grill capability.", watchout: "The control depth is unnecessary for buyers who only toast and reheat." },
-      { asin: "B08BXX69K4", award: "Best large-batch oven", reason: "Ninja's XL Pro form is designed around broad oven-style cooking rather than a compact drawer.", watchout: "Its size and door path need careful counter and cabinet measurement." },
-      { asin: "B09HSWBTN4", award: "Best straightforward oven", reason: "The Cuisinart TOA-70 offers a familiar 0.6-cubic-foot toaster-oven format with air frying.", watchout: "Less digital precision means the cook may need more observation." },
-    ],
-    criteria: [
-      { title: "Pan and pizza dimensions", body: "Confirm internal rack width and depth rather than trusting exterior quarts or generic pizza claims." },
-      { title: "Rack-level behavior", body: "Large cavities can brown differently near top and bottom elements. Expect to learn placement and rotation." },
-      { title: "Daily toast workflow", body: "If toast is the most common job, count slices, control steps and warm-up time before comparing specialty modes." },
-      { title: "Cavity maintenance", body: "A large oven needs a removable crumb tray, accessible door glass and a realistic plan for grease above the racks." },
-    ],
-    decisionRules: ["Choose large-cavity only for broad foods or several servings.", "Measure your actual pan and counter.", "Prefer clear rack guidance in the manual.", "Use a drawer fryer for the fastest small portion."],
-    mistakes: ["Buying the largest cavity without a weekly use.", "Ignoring uneven multi-rack browning.", "Assuming toast performance from the air-fry label.", "Forgetting hot-door clearance."],
-    faqs: [
-      { question: "Why have a separate air fryer toaster ovens guide?", answer: "This page prioritizes large-cavity oven use—toast, pizza and pans—while the singular comparison focuses on choosing the general combo format." },
-      { question: "Can these replace a wall oven?", answer: "They can handle many small meals, but capacity, insulation and cookware fit remain below a full-size oven." },
-      { question: "Do they need preheating?", answer: "Requirements vary by model and recipe. Follow the exact manual rather than assuming every air-fry mode is preheat-free." },
-      { question: "Are two racks better?", answer: "Only if airflow and rotation keep both useful. One well-positioned layer may brown more evenly." },
-    ],
-  }),
-  buyingGuide({
     slug: "best-dual-basket-air-fryer",
     updated: "December 7, 2026",
     updatedIso: "2026-12-07",
@@ -849,35 +827,6 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "What is the main downside?", answer: "Counter width and two sets of baskets and plates to wash." },
       { question: "Can I use only one basket in a dual air fryer?", answer: "Yes — most dual models run one zone alone. That is useful for small meals, but remember you are still heating and washing a wide two-zone body for a one-zone job." },
       { question: "Do dual baskets cook slower than one large basket?", answer: "Not necessarily, but each zone is narrower, so a large single layer may need two rounds in a dual machine where one wide drawer would do it in one. Compare per-zone floor area, not total capacity." },
-    ],
-  }),
-  buyingGuide({
-    slug: "best-glass-air-fryer-non-toxic",
-    title: "Best Glass Air Fryer Non-Toxic: 19 PFAS-Aware Models Compared",
-    eyebrow: "Glass food-contact guide",
-    description: "Compare 19 glass and PFAS-aware air fryers by vessel material, crisper insert, usable batch size, visibility and safe handling.",
-    verdict: "Ninja Crispi is the clearest glass-system pick; Cuisinart is the conventional glass-basket comparison.",
-    verdictReason: "Ninja's glass-container ecosystem is purpose-built around visible cooking and storage. The Cuisinart four-quart model keeps a more conventional drawer-like format, while the Kismile listing is a lower-profile comparison that needs closer support verification.",
-    audience: "This guide is for shoppers who specifically want a glass cooking vessel and need to distinguish true glass food contact from a small viewing window.",
-    decisionLens: "A window is not a glass basket. Verify the main vessel, crisper insert, lid or heater interface and any coating separately for the exact model.",
-    picks: [
-      { asin: "B0DJFBDFZK", award: "Best glass cooking system", reason: "The Ninja Crispi listing identifies a dedicated glass air-fryer format with a portable power head.", watchout: "Glass containers are heavier and offer less broad cooking floor than some large drawers." },
-      { asin: "B0GVPBSXXF", award: "Best conventional glass-basket format", reason: "The Cuisinart listing explicitly calls out a glass basket and ClearView design in a compact four-quart size.", watchout: "Confirm the crisper insert material and the practical one-layer capacity." },
-      { asin: "B0H14DGH7M", award: "Best alternative glass comparison", reason: "The listing combines a five-quart glass vessel with an explicit PFAS-free claim.", watchout: "Verify warranty, replacement glass and manufacturer support more carefully than with established product families." },
-    ],
-    criteria: [
-      { title: "Glass vessel, not window", body: "A viewing panel does not change the main food-contact basket. Confirm that the cooking container itself is glass." },
-      { title: "Crisper insert material", body: "Food may rest on a rack or plate inside the glass. Verify that component and any coating separately." },
-      { title: "Thermal and impact handling", body: "Follow the manual for hot glass placement, temperature changes, chips and cracks. Never use damaged glass." },
-      { title: "Replacement glass", body: "Confirm that the exact vessel size and lid remain available, especially in modular systems." },
-    ],
-    decisionRules: ["Choose true glass food contact, not merely a window.", "Inspect the crisper insert separately.", "Accept smaller batches if glass handling is the priority.", "Confirm replacement container availability."],
-    mistakes: ["Calling every ClearView model a glass air fryer.", "Ignoring rack or crisper-plate material.", "Placing hot glass on an unsafe surface.", "Continuing to use chipped or cracked glass."],
-    faqs: [
-      { question: "Is a viewing-window air fryer a glass air fryer?", answer: "No. A window may be glass while food still cooks in a coated metal basket." },
-      { question: "What touches the food in a glass air fryer?", answer: "The glass vessel may hold the food, but many systems add a crisper plate or rack. Verify all contact surfaces." },
-      { question: "Are glass air fryers heavy?", answer: "Usually heavier than thin metal baskets, especially when hot food and a lid or rack are included." },
-      { question: "What should I check before each use?", answer: "Inspect the vessel for chips or cracks and follow the manufacturer's thermal-shock and handling guidance." },
     ],
   }),
 ];

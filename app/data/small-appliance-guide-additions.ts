@@ -157,6 +157,8 @@ export const smallApplianceGuideAdditions: Guide[] = [
   }),
   buyingGuide({
     slug: "best-single-serve-coffee-maker",
+    updated: "December 27, 2026",
+    updatedIso: "2026-12-27",
     title: "Best Single-Serve Coffee Maker: 59 Machines Compared",
     category: "coffee-makers",
     eyebrow: "Single-serve coffee guide",
@@ -191,12 +193,32 @@ export const smallApplianceGuideAdditions: Guide[] = [
     ],
     decisionRules: ["Choose pod-only for maximum speed.", "Choose grounds compatibility for coffee flexibility.", "Choose a large reservoir for repeated daily cups.", "Choose pour-in water for the narrowest footprint.", "Check travel-mug height before comparing presets."],
     mistakes: ["Assuming every pod brand fits every machine.", "Choosing the largest cup and expecting equal strength.", "Ignoring the sink path for a large reservoir.", "Letting reusable pods stay packed with wet grounds.", "Waiting for flow problems before descaling."],
+    extraSections: [
+  {
+        "id": "pod-machines",
+        "eyebrow": "Merged guide",
+        "title": "Pod machines: the convenience-first angle",
+        "paragraphs": [
+              "The Keurig K-Express is the best straightforward pod brewer for most households.",
+              "Pod coffee makers trade control for speed. The best one is not automatically the model with the most sizes; it is the machine that accepts the pod system you buy, fits your mug, holds a practical amount of water and can be cleaned without hidden residue."
+        ],
+        "bullets": [
+              "Choose the pod ecosystem first.",
+              "Use a smaller cup for a stronger result from one pod.",
+              "Choose dual compatibility only if grounds will be used.",
+              "Choose a large reservoir for repeated cups."
+        ]
+  },
+    ],
     faqs: [
       { question: "Which single-serve coffee maker is easiest to use?", answer: "A pod brewer with a removable reservoir and a few clearly labeled cup sizes is usually the simplest repeatable workflow." },
       { question: "Can single-serve machines use ground coffee?", answer: "Some can, either directly or with a reusable filter. Confirm the exact model and accessory in the manual." },
       { question: "Why does a larger cup taste weak?", answer: "The machine pushes more water through roughly the same amount of coffee. Use a stronger setting, a smaller size or a grounds-based method." },
       { question: "How often should I descale?", answer: "Follow the manufacturer schedule and alert because water hardness and usage frequency change the interval." },
       { question: "Are single-serve brewers good for a family?", answer: "They suit different drink preferences, but repeated cups can be slower and more expensive than a carafe brewer." },
+    
+      { question: "Which pod system has the most choice?", answer: "K-Cup-compatible machines generally offer broad brand variety, but confirm current availability and exact machine compatibility." },
+      { question: "Can pod machines make strong coffee?", answer: "Use the strong setting and a smaller cup where available. The fixed coffee dose limits how strong a very large cup can be." },
     ],
   }),
   buyingGuide({
@@ -355,50 +377,6 @@ export const smallApplianceGuideAdditions: Guide[] = [
       { question: "Can I use pre-ground coffee?", answer: "Only when the exact model has a grind-off or bypass mode. Follow the basket and dose instructions." },
       { question: "Why does the grinder chute clog?", answer: "Coffee oils, fine particles and moisture can build up. Use approved beans and clean the dry path as instructed." },
       { question: "Should I choose thermal or glass?", answer: "Choose thermal for passive heat retention and glass for visibility and a hot-plate workflow." },
-    ],
-  }),
-  buyingGuide({
-    slug: "best-pod-coffee-maker",
-    title: "Best Pod Coffee Maker: 55 Convenient Brewers Compared",
-    category: "coffee-makers",
-    eyebrow: "Pod brewer guide",
-    description:
-      "Compare 55 pod coffee makers by capsule compatibility, reservoir size, cup options, grounds flexibility, iced settings, counter footprint and descaling routine.",
-    verdict: "The Keurig K-Express is the best straightforward pod brewer for most households.",
-    verdictReason:
-      "It covers common serving sizes with a removable reservoir and strong setting without demanding premium counter space. The Ninja PB051 is more flexible for pods and grounds; the Cuisinart SS-10 suits repeated brewing and hot-water use.",
-    intro: [
-      "Pod coffee makers trade control for speed. The best one is not automatically the model with the most sizes; it is the machine that accepts the pod system you buy, fits your mug, holds a practical amount of water and can be cleaned without hidden residue.",
-      "Compatibility is the first filter. K-Cup-style pods, Nespresso Original capsules, Vertuo capsules and proprietary systems are not interchangeable. Reusable ground-coffee accessories can widen choice, but they introduce dosing and cleanup that partially changes the pod-first promise.",
-      "Cup size and strength are linked. Sending more water through one pod generally creates a larger but lighter drink. A strong function can change flow or contact time, yet the pod still contains a fixed coffee dose. Buyers who want a genuinely larger strong drink may prefer a grounds brewer or two programmed cycles where the manufacturer permits it.",
-    ],
-    picksHeading: "Three Amazon pod brewers for simple, flexible and frequent use",
-    picks: [
-      { asin: "B09715G57M", award: "Best overall pod coffee maker", reason: "The K-Express combines three practical brew sizes, a strong button and a 42-ounce removable reservoir in a familiar format.", watchout: "It is built primarily around K-Cup convenience rather than fresh-ground control." },
-      { asin: "B0DJFBF3SH", award: "Best for pods and grounds", reason: "The Ninja PB051 adds K-Cup compatibility and grounds brewing for households that want convenience without committing to pods every day.", watchout: "Dual compatibility means more holders and pathways to organize and rinse." },
-      { asin: "B014W1C2VM", award: "Best large-reservoir pod brewer", reason: "The Cuisinart SS-10 offers a 72-ounce reservoir, five cup sizes and a hot-water dispenser for frequent use.", watchout: "Its size and broader water system require more space and regular maintenance." },
-    ],
-    formatTitle: "Pod ecosystem comes before machine features",
-    formatIntro: "Choose the coffee format first because it controls ongoing cost, drink variety and availability. Then compare reservoir and cup workflow inside that ecosystem.",
-    formatBullets: ["K-Cup-compatible machines offer broad mainstream pod choice.", "Original and Vertuo capsule systems use different capsule shapes and extraction methods.", "Reusable filters add grounds flexibility but need correct dosing and rinsing.", "A large reservoir reduces refills but expands the machine and stored water volume.", "Iced modes brew concentrated coffee over ice; they do not chill the water internally."],
-    ownershipTitle: "Keep the needle, holder and water path clean",
-    ownershipIntro: "Pod convenience remains reliable only when grounds, foil fragments and mineral scale do not restrict flow.",
-    ownershipBullets: ["Unplug and follow the manual before cleaning any entrance or exit needle.", "Empty and rinse removable drip trays before they overflow.", "Do not leave water stagnant in a rarely used reservoir.", "Run the approved descale process at the recommended interval.", "Check reusable filters for grounds above the fill line or an insecure lid."],
-    criteria: [
-      { title: "Capsule compatibility", body: "Verify the exact pod family; visual similarity does not guarantee fit." },
-      { title: "Reservoir capacity", body: "Balance refill frequency against counter depth and water freshness." },
-      { title: "Strength control", body: "Understand whether it changes brew behavior and how that interacts with selected cup size." },
-      { title: "Grounds option", body: "A reusable or dedicated grounds basket increases flexibility and cleaning work." },
-      { title: "Service access", body: "Needles, holders, drip trays and descale cycles should be clearly documented." },
-    ],
-    decisionRules: ["Choose the pod ecosystem first.", "Use a smaller cup for a stronger result from one pod.", "Choose dual compatibility only if grounds will be used.", "Choose a large reservoir for repeated cups.", "Prioritize a clear descale routine."],
-    mistakes: ["Buying incompatible capsules.", "Expecting the largest size to taste equally strong.", "Ignoring needle-cleaning instructions.", "Leaving old water in the tank.", "Overfilling a reusable pod."],
-    faqs: [
-      { question: "Which pod system has the most choice?", answer: "K-Cup-compatible machines generally offer broad brand variety, but confirm current availability and exact machine compatibility." },
-      { question: "Can pod machines make strong coffee?", answer: "Use the strong setting and a smaller cup where available. The fixed coffee dose limits how strong a very large cup can be." },
-      { question: "Can I use ground coffee?", answer: "Only with a compatible reusable filter or a machine specifically designed for pods and grounds." },
-      { question: "Why did my pod brewer slow down?", answer: "Scale or grounds near the puncture path can restrict flow. Follow the exact cleaning and descaling procedure." },
-      { question: "Are pod brewers good for iced coffee?", answer: "An iced mode can brew a smaller concentrated drink over ice, but cup size and enough ice still matter." },
     ],
   }),
   buyingGuide({
