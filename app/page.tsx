@@ -133,9 +133,15 @@ const byNeedGuides = byNeedSlugs
   .map((slug) => guides.find((guide) => guide.slug === slug))
   .filter((guide): guide is (typeof guides)[number] => Boolean(guide));
 
-const latestGuides = [...guides]
-  .sort((a, b) => new Date(b.updated).getTime() - new Date(a.updated).getTime())
-  .slice(0, 4);
+const latestGuides = guides
+  .map((guide, index) => ({ guide, index }))
+  .sort(
+    (a, b) =>
+      new Date(b.guide.updated).getTime() - new Date(a.guide.updated).getTime() ||
+      b.index - a.index,
+  )
+  .slice(0, 4)
+  .map(({ guide }) => guide);
 
 const totalFaqs = guides.reduce((sum, guide) => sum + (guide.faqs?.length ?? 0), 0);
 
