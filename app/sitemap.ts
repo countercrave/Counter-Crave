@@ -7,7 +7,8 @@ const origin = process.env.NEXT_PUBLIC_SITE_URL || "https://countercrave.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const updated = new Date("2026-08-26T00:00:00Z");
-  const homeUpdated = new Date("2026-12-16T00:00:00Z");
+  const homeUpdated = new Date("2026-12-27T00:00:00Z");
+  const vsUpdated = new Date("2026-12-27T00:00:00Z");
   const sizingUpdated = new Date("2026-12-16T00:00:00Z");
   const pfasUpdated = new Date("2026-12-09T00:00:00Z");
   const guideDate = (iso?: string) => (iso ? new Date(`${iso}T00:00:00Z`) : updated);
@@ -31,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${origin}/methodology`, lastModified: pfasUpdated, changeFrequency: "monthly", priority: 0.5 },
     { url: `${origin}/pfas-in-air-fryers`, lastModified: pfasUpdated, changeFrequency: "monthly", priority: 0.6 },
     { url: `${origin}/air-fryer-size-guide`, lastModified: sizingUpdated, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${origin}/air-fryer-vs-oven`, lastModified: vsUpdated, changeFrequency: "monthly", priority: 0.6 },
     ...categories.map((category) => ({
       url: `${origin}/categories/${category.slug}`,
       lastModified: newestInCategory(category.slug),

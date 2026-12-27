@@ -2,6 +2,17 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Free image-transformation quota exhausted (100%, 23 Dec 2026): serve
+    // images as-is, bypassing the optimizer, until the allowance resets.
+    // Then remove unoptimized; the sizes + long cache below keep usage low.
+    unoptimized: true,
+    // Fewer widths + a long cache keep Vercel image transformations well
+    // inside the free quota; product and recipe images are stable files.
+    deviceSizes: [640, 828, 1080, 1600],
+    imageSizes: [256, 384],
+    formats: ["image/webp"],
+    qualities: [75],
+    minimumCacheTTL: 2678400, // 31 days
     remotePatterns: [
       { protocol: "https", hostname: "m.media-amazon.com", pathname: "/**" },
       { protocol: "https", hostname: "images-na.ssl-images-amazon.com", pathname: "/**" },
