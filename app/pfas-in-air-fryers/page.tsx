@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "Do air fryers have PFAS? What PTFE, PFOA-free, PFAS-free and ceramic coating claims actually tell you, and how to check a basket before you buy.",
     url: "/pfas-in-air-fryers",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -184,6 +185,7 @@ export default function PfasInAirFryersPage() {
               <Link href="/guides/best-non-toxic-air-fryer" className="button">Non-toxic air fryer guide</Link>
               <Link href="/methodology" className="button button-secondary">How we choose</Link>
             </div>
+            <p>See also <Link href="/air-fryer-size-guide" className="text-link">what size air fryer you need</Link> and <Link href="/air-fryer-vs-oven" className="text-link">air fryer vs convection oven vs toaster oven</Link>.</p>
           </div>
           <figure className="page-hero-media">
             <div className="plate plate-xl">

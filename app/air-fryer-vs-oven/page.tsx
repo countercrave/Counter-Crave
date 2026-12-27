@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "Same hot-air principle, different chamber size. Which one crisps best, feeds a family, uses less energy for a small meal, and earns the counter space?",
     url: "/air-fryer-vs-oven",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
   },
   twitter: {
     card: "summary_large_image",

@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description:
       "The methodology behind CounterCrave buying guides: what we check in every listing, how the three picks are chosen, what we do not test, and how affiliate links work.",
     url: "/methodology",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -241,7 +242,7 @@ export default function MethodologyPage() {
               Every guide starts from the product&apos;s own listing and its manual, plus the manufacturer&apos;s documentation. We also read owner feedback — the reviews written months after purchase, where first-impression enthusiasm has worn off and real patterns show up. A complaint repeated across many owners matters; a single complaint does not.
             </p>
             <p>
-              For coating claims specifically, our <Link href="/pfas-in-air-fryers" className="text-link">PFAS in air fryers explainer</Link> sets out what PTFE, PFOA-free, PFAS-free and ceramic labels do and do not prove, with FDA and EPA sources.
+              For coating claims specifically, our <Link href="/pfas-in-air-fryers" className="text-link">PFAS in air fryers explainer</Link> sets out what PTFE, PFOA-free, PFAS-free and ceramic labels do and do not prove, with FDA and EPA sources. Before choosing a format, see <Link href="/air-fryer-size-guide" className="text-link">what size air fryer you need</Link> and <Link href="/air-fryer-vs-oven" className="text-link">air fryer vs convection oven vs toaster oven</Link>.
             </p>
             <p>
               Where an independent test kitchen has published measurements for a model, we check them against the listing. A measurement that contradicts the listing is a reason to look harder, not something we smooth over.

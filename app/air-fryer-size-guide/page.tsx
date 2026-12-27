@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "A household sizing table, why basket floor area matters more than quarts, and how to check a model before you buy.",
     url: "/air-fryer-size-guide",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -314,7 +315,7 @@ export default function AirFryerSizeGuidePage() {
               Check replacement baskets and crisper plates at the same time. The right size only stays right while its parts are replaceable, and a worn coating is a reason to replace a part, not to keep cooking on it. Material claims deserve the same exact-model check as dimensions.
             </p>
             <p>
-              <Link href="/pfas-in-air-fryers" className="text-link">How to read basket material claims <span aria-hidden="true">→</span></Link>
+              <Link href="/pfas-in-air-fryers" className="text-link">How to read basket material claims <span aria-hidden="true">→</span></Link> Comparing formats first? Read <Link href="/air-fryer-vs-oven" className="text-link">air fryer vs convection oven vs toaster oven</Link>.
             </p>
           </div>
         </div>

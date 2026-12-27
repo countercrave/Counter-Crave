@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "CounterCrave affiliate-link and editorial-independence disclosure for kitchen appliance buying guides.",
     url: "/disclosure",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
   },
   twitter: {
     card: "summary_large_image",

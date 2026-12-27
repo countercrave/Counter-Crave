@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description:
       "Long-form kitchen guides for air fryers, blenders, coffee makers, rice cookers, vacuum sealers, wine coolers and pizza ovens, each with Amazon-backed picks and clear buyer-fit advice.",
     url: "/guides",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
   },
   twitter: {
     card: "summary_large_image",

@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description:
       "The product-fit method, source checks and editorial standards behind CounterCrave kitchen buying guides.",
     url: "/about",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
   },
   twitter: {
     card: "summary_large_image",

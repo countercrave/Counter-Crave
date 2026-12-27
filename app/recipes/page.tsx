@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: "CounterCrave Recipes: Cook by the Cue",
     description: "Exact quantities, original step visuals and useful fixes for the food you actually make.",
     url: "/recipes",
+    images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],
   },
 };
 
