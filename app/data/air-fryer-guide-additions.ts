@@ -933,230 +933,734 @@ const editorialGuides: Guide[] = [
       { question: "What is the best dipping sauce?", answer: "Sweet chili, peanut-lime, buffalo, teriyaki or a simple soy-rice-vinegar dip all work; keep wet sauce separate until serving." },
     ],
   },
-  {
-    slug: "best-way-to-clean-air-fryer",
-    title: "Best Way to Clean an Air Fryer: A Safe 15-Minute Routine",
-    category: "air-fryers",
-    eyebrow: "Safe cleaning guide",
-    description: "A repeatable after-cooking and deep-clean routine for baskets, crisper plates, oven cavities, windows and heating areas—without damaging coatings or electrical parts.",
-    image: "https://airfryers.bg/uploads/images/2025/09/kak-se-pochistva-airfryer-airfryers-bg.jpg",
-    imageAlt: "Air fryer basket being washed carefully in a kitchen sink",
-    updated,
-    readTime: "17 min read",
-    verdict: "Unplug, cool, remove washable parts and use warm soapy water with a non-abrasive tool.",
-    verdictReason: "Frequent gentle cleaning prevents baked-on grease better than aggressive scrubbing later. The exact manual decides what is dishwasher-safe and how the heating area can be accessed; the electrical base should never be immersed.",
-    intro: [
-      "The safest cleaning method is deliberately boring: disconnect power, wait for the appliance to cool, remove only the parts designed to come out, soften residue with warm water and dish soap, and wipe rather than scrape. Harsh oven cleaner, metal pads and direct sprays can damage coatings, finishes or electrical components.",
-      "Air fryers vary. A drawer basket, glass-vessel system, dual-zone model and toaster-oven cavity do not share the same cleaning instructions. Use this guide as a workflow, then follow the exact manual whenever it gives model-specific directions.",
-    ],
-    picks: [
-      { productId: "ninja-crispi", award: "Best removable glass workflow", reason: "Glass containers make residue visible and separate from the powered head for model-approved washing.", watchout: "Hot glass needs careful cooling and handling; inspect it for chips or cracks." },
-      { productId: "cosori-turboblaze", award: "Best conventional drawer workflow", reason: "A removable basket and crisper plate concentrate most daily cleanup in two parts.", watchout: "Coated surfaces need non-abrasive tools and prompt drying." },
-      { productId: "instant-vortex-plus", award: "Best windowed comparison", reason: "The window helps observe grease buildup and food residue without opening the drawer.", watchout: "Window seams and the light area add surfaces that need wiping." },
-    ],
-    picksHeading: "How design changes the cleaning routine",
-    picksIntro: "These are not cleaning-product recommendations. They show how glass, a conventional drawer and a viewing window create different ownership work.",
-    contentType: "cleaning",
-    contentSections: [
-      {
-        id: "after-every-use",
-        eyebrow: "After every cook",
-        title: "The 15-minute reset that prevents hard grease",
-        steps: [
-          { title: "Disconnect power", body: "Unplug the appliance and keep the plug and cord away from water. Never begin while the fan, element or controls are energized." },
-          { title: "Cool completely", body: "Wait until the basket, tray, cavity and heating area are safe to touch. Do not shock hot glass or metal with cold water." },
-          { title: "Remove approved parts", body: "Lift out the basket, crisper plate, rack, tray or glass vessel exactly as the manual describes." },
-          { title: "Soften—not scrape", body: "Use warm water and a small amount of dish soap. Let stubborn residue soften before wiping with a soft sponge or cloth." },
-          { title: "Wipe the body", body: "Use a lightly damp cloth on exterior and approved interior surfaces. Never immerse the powered base or spray liquid into vents." },
-          { title: "Dry before reassembly", body: "Dry parts and seams thoroughly, inspect food-contact surfaces and reassemble only when everything is clean and dry." },
+{
+  "slug": "best-way-to-clean-air-fryer",
+  "title": "How to Clean an Air Fryer: The Safe 15-Minute Routine for 2027",
+  "category": "air-fryers",
+  "eyebrow": "Safe cleaning guide for 2027",
+  "description": "A repeatable after-cooking and deep-clean routine for baskets, crisper plates, glass vessels, windows and heating areas in 2027, without damaging coatings, glass or electrical parts.",
+  "image": "https://m.media-amazon.com/images/I/81NsZOh58WL._AC_SL1500_.jpg",
+  "imageAlt": "Ninja Crispi Pro glass air fryer, whose removable glass vessel separates from the powered head for washing",
+  "updated": "December 27, 2026",
+  "updatedIso": "2026-12-27",
+  "readTime": "24 min read",
+  "verdict": "Unplug, cool, remove washable parts and use warm soapy water with a non-abrasive tool.",
+  "verdictReason": "Frequent gentle cleaning prevents baked-on grease better than aggressive scrubbing later, because grease that is reheated many times polymerises into a sticky varnish that soaking softens and scraping only spreads. The exact manual decides what is dishwasher-safe and how the heating area can be accessed; the electrical base should never be immersed, sprayed into or cleaned while hot or plugged in. This 2027 update expands the original routine with baked-on grease recovery, smell and smoke troubleshooting, glass and window care, and a schedule matched to the food you actually cook.",
+  "intro": [
+    "The safest cleaning method is deliberately boring: disconnect power, wait for the appliance to cool, remove only the parts designed to come out, soften residue with warm water and dish soap, and wipe rather than scrape. Harsh oven cleaner, metal pads and direct sprays can damage coatings, finishes or electrical components, and most air fryer damage blamed on age is actually cleaning damage accumulated one aggressive scrub at a time. Fifteen minutes of gentle routine after cooking beats an hour of rescue work once grease has baked into varnish.",
+    "Air fryers vary more than cleaning advice usually admits. A drawer basket, a glass-vessel system, a dual-zone model with two baskets, a windowed drawer and a toaster-oven cavity do not share the same instructions, dishwasher rules or heating-area access. Use this guide as the workflow, then follow the exact manual whenever it gives model-specific directions. Where the manual and a general internet tip disagree, the manual wins, because the manufacturer knows the coating, seals and electrics in your specific machine.",
+    "Grease ends up in three places, and a complete routine addresses all of them: the basket or vessel that holds the food, the drawer or cavity beneath it where rendered fat collects, and the ceiling around the heating element where splatter bakes on. Cleaning only the visible basket is why machines smoke on preheat and smell stale even when the drawer looks clean. The routine below is ordered so the easy, frequent work stays quick, and the deeper work happens on a schedule before smoke becomes the reminder.",
+    "One boundary before the steps: cleaning cannot repair a compromised appliance. Peeling or flaking coating, chipped or cracked glass, a latch that no longer closes, a damaged cord or a fan that grinds are stop-and-contact-the-manufacturer problems, not scrub-harder problems. Inspecting for those while you clean is part of the routine, and catching them early is a safety outcome, not a cosmetic one."
+  ],
+  "picks": [
+    {
+      "productId": "ninja-crispi",
+      "award": "Best removable glass workflow",
+      "reason": "Glass containers make residue visible and separate from the powered head for model-approved washing, so grease cannot hide under a crisper plate.",
+      "watchout": "Hot glass needs careful cooling and handling; inspect it for chips or cracks before washing."
+    },
+    {
+      "productId": "cosori-turboblaze",
+      "award": "Best conventional drawer workflow",
+      "reason": "A removable basket and crisper plate concentrate most daily cleanup in two parts, which is the routine this guide is built around.",
+      "watchout": "Coated surfaces need non-abrasive tools, soaking instead of scraping, and prompt drying."
+    },
+    {
+      "productId": "instant-vortex-plus",
+      "award": "Best windowed comparison",
+      "reason": "The window helps observe grease buildup and food residue without opening the drawer, which prompts cleaning before residue bakes on.",
+      "watchout": "Window seams and the light area add surfaces that need wiping and drying."
+    }
+  ],
+  "picksHeading": "How design changes the cleaning routine",
+  "picksIntro": "These are not cleaning-product recommendations. They show how glass, a conventional drawer and a viewing window create different ownership work, so the routine below can be matched to the machine you own.",
+  "contentType": "cleaning",
+  "contentSections": [
+    {
+      "id": "quick-answer",
+      "eyebrow": "Quick answer",
+      "title": "The whole method in thirty seconds",
+      "paragraphs": [
+        "Unplug the air fryer and let it cool completely, at least thirty minutes after cooking and longer if the outside still feels warm. Remove the basket, crisper plate, drawer, rack or glass vessel exactly as the manual describes. Soak removable parts in hot water with a small amount of dish soap for ten to thirty minutes depending on residue, wash with a soft sponge or nylon brush, and use a baking soda paste only on stubborn spots and only where the manual permits household remedies. Wipe the cavity, window, rails and exterior with a well-wrung damp cloth, clean the heating area only by the manufacturer's stated method, and dry every part and seam completely before reassembly. Never immerse the powered base, never spray liquid into vents or the fan, and never clean a plugged-in or hot machine."
+      ]
+    },
+    {
+      "id": "supplies",
+      "eyebrow": "Before you start",
+      "title": "What you need, and what to keep away",
+      "paragraphs": [
+        "The supply list is short on purpose: warm water, ordinary dish soap, a soft sponge or microfibre cloth, a soft nylon brush or old toothbrush for corners and perforations, paper towel for wiping out liquid fat, and a plastic scraper used at a low angle for softened residue. Baking soda for a paste and diluted white vinegar for odour in the drawer are optional tools for specific problems, used only where the manual does not forbid them. A container for cooled fat keeps grease out of the sink drain, where it cools, solidifies and causes blockages that cost more than any air fryer."
+      ],
+      "bullets": [
+        "Use: warm water, dish soap, soft sponge, microfibre cloth, soft nylon brush, plastic scraper at a low angle.",
+        "Optional, manual permitting: baking soda paste for baked-on spots, diluted vinegar for drawer odour.",
+        "Never on coated or polished surfaces: steel wool, metal scrapers, abrasive scouring powder.",
+        "Never unless the exact manual permits it: household oven cleaner, disinfectant or perfumed sprays inside the chamber.",
+        "Never anywhere near electrics: direct spray into the fan, vents, controls or heating assembly."
+      ]
+    },
+    {
+      "id": "after-every-use",
+      "eyebrow": "After every cook",
+      "title": "The 15-minute reset that prevents hard grease",
+      "paragraphs": [
+        "The reset works because it happens while residue is still soft. Fat that wipes out tonight becomes, after five more heating cycles, the amber varnish that resists a sponge and smokes on preheat. Fifteen minutes includes cooling time you do not have to stand over: unplug, eat, then wash. Households that build the reset into clearing up rarely need the deep-clean section below; households that skip it meet that section within a month."
+      ],
+      "steps": [
+        {
+          "title": "Disconnect power",
+          "body": "Unplug the appliance and keep the plug and cord away from water. Never begin while the fan, element or controls are energised, and never clean with the machine plugged in just because it feels cool."
+        },
+        {
+          "title": "Cool completely",
+          "body": "Wait until the basket, tray, cavity and heating area are safe to touch, at least thirty minutes after fatty cooking. Do not shock hot glass or coated metal with cold water, which can crack glass and stress coatings."
+        },
+        {
+          "title": "Remove approved parts",
+          "body": "Lift out the basket, crisper plate, rack, tray, divider or glass vessel exactly as the manual describes. Tip cooled liquid fat into a container for the rubbish, not down the sink, and wipe loose crumbs out before wet cleaning so they do not become paste."
+        },
+        {
+          "title": "Soften, not scrape",
+          "body": "Soak removable parts in hot water with a small amount of dish soap, ten minutes for a normal cook and up to thirty after wings or sugary marinades. Wash with a soft sponge, use the nylon brush in corners, perforations, handle joints and silicone feet, and turn the basket over: the underside is where drips collect and burn on."
+        },
+        {
+          "title": "Wipe the body",
+          "body": "Use a lightly damp, well-wrung cloth on the exterior, controls, cavity walls, drawer track and rails. Never immerse the powered base or spray liquid into vents, and do not push moisture into seams around windows, lights or controls."
+        },
+        {
+          "title": "Dry before reassembly",
+          "body": "Dry parts, seams and contacts thoroughly and leave parts upside down on a rack for ten minutes if needed. Trapped moisture causes stale smells and rust on uncoated steel, and reassembling damp is how a clean machine smells dirty next time."
+        }
+      ]
+    },
+    {
+      "id": "deep-clean",
+      "eyebrow": "Weekly or as needed",
+      "title": "A deeper clean for grease, crumbs and window film",
+      "paragraphs": [
+        "Deep-clean when you see amber or brown patches that a sponge will not move, when the drawer drags on its track, when window film survives a wipe, or when the machine smokes or smells on preheat. Put the basket inside the drawer, fill with hot water to just below the rim, add dish soap and, for old build-up, a tablespoon of baking soda where the manual permits, then soak thirty to sixty minutes. Soaking is the active ingredient: polymerised oil softens in hot soapy water far better than it yields to pressure, and every minute of soaking is a minute of scrubbing you do not do to the coating.",
+        "After soaking, lift softened layers from the drawer floor and corners with a plastic scraper held at a low angle, sliding under residue rather than gouging at it. For stubborn spots, a paste of about three tablespoons of baking soda with a tablespoon of water, left fifteen to twenty minutes, helps lift fats gently; rinse thoroughly afterwards so no residue flavours the next cook. Wash each removable part separately so food cannot hide beneath the crisper plate, around silicone bumpers or inside divider slots, and inspect handles, latches and rails for residue that interferes with smooth closing."
+      ],
+      "bullets": [
+        "Remove crumbs from the cold appliance before wet cleaning so they do not become paste.",
+        "Soak basket-in-drawer in hot soapy water for thirty to sixty minutes for baked-on grease.",
+        "Use a plastic scraper at a low angle on softened residue; never gouge coating with metal.",
+        "Baking soda paste on stubborn spots for fifteen to twenty minutes, manual permitting, rinsed fully.",
+        "Wash each removable part separately, including under the crisper plate and around silicone feet.",
+        "Wipe glass and window film, then dry to reveal what remains before deciding you are done.",
+        "Inspect handles, latches and basket rails for residue that can interfere with smooth closing."
+      ]
+    },
+    {
+      "id": "heating-area",
+      "eyebrow": "Heating area",
+      "title": "Clean the element zone only when the manual permits it",
+      "paragraphs": [
+        "Grease reaches the ceiling and guard above a basket, especially after wings, bacon and other fatty foods, and residue there is a leading cause of smoke and burnt smells on the next cook. Access varies by model: some manufacturers describe tilting or inverting the cool, unplugged unit and wiping the guard or nearby surface with a soft, lightly damp sponge or soft-to-medium nylon brush; others restrict cleaning to the removable parts and exterior. Follow the exact procedure for your model, in the position it describes, with the cloth wrung out so nothing drips into electrical openings.",
+        "Never bend the element, push a wet cloth into the fan housing, pour cleaner overhead or spray anything directly at the heating assembly. If food has contacted the element, if smoke persists after a thorough clean of removable parts and cavity, or if anything looks damaged, stop using the appliance, let it cool and inspect according to the manual or contact the manufacturer. Smoke is information, not a normal stage of preheating, and treating it as routine is how small residue problems become safety problems."
+      ]
+    },
+    {
+      "id": "glass-window",
+      "eyebrow": "Glass and windows",
+      "title": "Glass vessels and viewing windows need their own care",
+      "paragraphs": [
+        "Glass formats make residue visible, which is an advantage only if the routine uses it: wash the vessel after fatty cooking rather than letting film bake through several cycles, cool it before washing to avoid thermal shock, and inspect rims and bases for chips or cracks before each use. Chipped glass is retired, not cleaned. Use only the cleaner and method the manual permits for the vessel and any coated lid or base parts, and dry fully so water spots do not masquerade as remaining grease.",
+        "Windowed drawers collect grease at the seam and around the light, and film on the inside of the window is easiest to judge after drying, when water no longer hides it. Wipe with a soft, well-wrung cloth, avoid forcing tools into the seam, and keep moisture away from the light assembly and controls. If film returns within one or two cooks, the cause is usually fatty food cooked too close to the window side or a basket filled high enough to splatter; the fix is load and placement, not stronger chemicals."
+      ]
+    },
+    {
+      "id": "smell-smoke",
+      "eyebrow": "Troubleshooting",
+      "title": "Why it smokes, why it smells, and what fixes each",
+      "paragraphs": [
+        "Smoke during cooking or preheat usually traces to grease near the heating area, an overfilled fat area under the crisper plate, loose food or liner material contacting the element, or a sugary marinade that has carbonised on the basket. The fix sequence is boring and effective: stop, cool, unplug, remove and soak removable parts, wipe the cavity and rails, clean the heating zone only by the manual's method, dry everything, and run the next cook with a smaller, less fatty load to confirm the smoke is gone. Persistent smoke after that sequence means manufacturer advice, not another scrub.",
+        "Stale or rancid smells usually come from old fat trapped under the crisper plate, in drawer corners, around silicone feet or in a damp reassembled machine. A hot soapy soak of removable parts, attention to the underside of the basket, and complete drying solve most cases. Diluted white vinegar wiped through the drawer, where the manual permits, can help with lingering odour, rinsed and dried afterwards. Perfumed cleaners inside the chamber mask smell while adding residue that flavours food; remove the source instead."
+      ],
+      "table": {
+        "caption": "Symptom, likely cause and first fix",
+        "columns": [
+          "Symptom",
+          "Likely cause",
+          "First fix"
         ],
-      },
-      {
-        id: "deep-clean",
-        eyebrow: "Weekly or as needed",
-        title: "A deeper clean for grease, crumbs and window film",
-        bullets: [
-          "Remove crumbs from the cold appliance before wet cleaning so they do not become paste.",
-          "Wash each removable part separately so food cannot hide beneath the crisper plate or around silicone bumpers.",
-          "Use a soft brush for approved seams and perforations; do not force tools into vents or fan openings.",
-          "Wipe glass with the cleaner and method permitted by the manual, then dry it to reveal remaining film.",
-          "Inspect handles, latches and basket rails for residue that can interfere with smooth closing.",
+        "rows": [
+          [
+            "Smoke on preheat",
+            "Grease near heating area or under crisper plate",
+            "Cool, unplug, soak parts, wipe cavity, manual method for element zone"
+          ],
+          [
+            "Stale or rancid smell",
+            "Old fat in corners, feet or damp reassembly",
+            "Hot soapy soak, underside of basket, dry completely"
+          ],
+          [
+            "Drawer drags or sticks",
+            "Baked residue on rails and track",
+            "Soak, plastic scraper at low angle, wipe track, dry"
+          ],
+          [
+            "Window film returns fast",
+            "Fatty splatter reaching the seam",
+            "Wipe seam gently, reduce load height, reposition food"
+          ],
+          [
+            "Food sticks suddenly",
+            "Coating worn or residue layer built up",
+            "Deep soak first; if coating is peeling, contact manufacturer"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "avoid",
+      "eyebrow": "Protect the appliance",
+      "title": "What not to use, and why each shortcut backfires",
+      "paragraphs": [
+        "Every item on the avoid list trades a faster clean today for a worse machine tomorrow. Abrasives strip coating, after which food sticks, residue builds faster and cleaning gets harder in a spiral owners blame on the brand. Oven cleaner attacks finishes and seals it was never tested on. Direct sprays drive liquid and chemicals into fans, vents and controls. Dishwasher cycles on parts not rated for them dull coatings and warp seals. Cold water on hot glass risks cracks that fail later, under heat, with food inside. The gentle method is not precious; it is simply the one that keeps the appliance cooking evenly for years."
+      ],
+      "bullets": [
+        "Steel wool, metal scrapers or abrasive scouring powder on coated or polished surfaces",
+        "Household oven cleaner unless the exact air-fryer manual explicitly permits it",
+        "Direct aerosol spray into the fan, vents, controls or heating assembly",
+        "Submerging the powered base, cord, plug or removable power head",
+        "A dishwasher cycle for any part not identified as dishwasher-safe for the exact model",
+        "Cold water on hot glass or metal parts",
+        "Forcing brushes or tools into vents, fan openings or window seams"
+      ]
+    },
+    {
+      "id": "schedule",
+      "eyebrow": "Simple schedule",
+      "title": "Match cleaning depth to the food you cook",
+      "paragraphs": [
+        "Dry toast crumbs and a greasy wing batch do not create the same mess, so a single rigid schedule either wastes effort or misses residue. Reset food-contact parts after every use, with a soak after fatty, breaded or sugary foods. Inspect the cavity, window, rails and heating zone weekly if you cook fatty foods often, and deep-clean before smoke, odour or sticky build-up becomes the reminder. Households that mostly reheat and roast vegetables can deep-clean monthly; wing-heavy households should expect weekly attention to the drawer and underside of the basket.",
+        "Dishwasher use deserves its own sentence because it is the most common well-meant mistake: many baskets and plates are dishwasher-safe, but frequent machine washing can dull nonstick and ceramic coatings over time, and parts not rated for the dishwasher should never go in regardless of how they fit. Hand washing with soaking is gentler and, for two parts, barely slower. Whatever the method, drying is part of cleaning, not an afterthought."
+      ],
+      "table": {
+        "caption": "Cleaning schedule by cooking pattern",
+        "columns": [
+          "Pattern",
+          "After every cook",
+          "Deeper clean"
         ],
+        "rows": [
+          [
+            "Reheating and vegetables",
+            "Wipe or quick wash of basket and plate",
+            "Monthly inspection of cavity, rails and window"
+          ],
+          [
+            "Breaded and frozen foods",
+            "Wash basket and plate, check under plate",
+            "Deep soak when amber patches appear"
+          ],
+          [
+            "Wings, bacon, fatty meats",
+            "Soak basket and drawer, wipe cavity",
+            "Weekly drawer, underside and heating-zone check"
+          ],
+          [
+            "Sugary marinades and glazes",
+            "Soak promptly before residue carbonises",
+            "Baking soda paste on spots, manual permitting"
+          ]
+        ]
       },
-      {
-        id: "heating-area",
-        eyebrow: "Heating area",
-        title: "Clean the element zone only when the manual permits it",
-        paragraphs: [
-          "Grease can reach the ceiling or guard above a basket, but access varies by model. With the appliance unplugged and fully cool, follow the manufacturer procedure for positioning the unit and wiping the guard or nearby surface. Do not bend the element, push a wet cloth into electrical openings or pour cleaner overhead.",
-          "Smoke during the next cook can come from residue near the heating area, an overfilled fat tray or food contacting the element. Stop the appliance if anything seems unsafe, let it cool and inspect according to the manual before using it again.",
+      "links": [
+        {
+          "label": "Best things to cook in an air fryer",
+          "href": "/guides/best-things-to-cook-in-air-fryer"
+        },
+        {
+          "label": "PFAS in air fryers, explained",
+          "href": "/pfas-in-air-fryers"
+        },
+        {
+          "label": "Top 20 air fryers of 2027",
+          "href": "/guides/top-20-air-fryers"
+        }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "title": "Cool and unplugged",
+      "body": "No cleaning begins while the appliance is powered or hot; thirty minutes of cooling is the minimum after fatty cooking."
+    },
+    {
+      "title": "Model-approved method",
+      "body": "The manual decides which parts detach, enter a dishwasher or permit heating-area access; general tips never override it."
+    },
+    {
+      "title": "Gentle chemistry",
+      "body": "Warm water, dish soap, soaking time and a soft tool should do most of the work; abrasives and oven cleaner damage coatings."
+    },
+    {
+      "title": "All three grease zones",
+      "body": "Basket, drawer or cavity, and the ceiling around the element each need attention on their own schedule."
+    },
+    {
+      "title": "Complete drying",
+      "body": "Dry seams, contacts, rails and removable parts before reassembly; trapped moisture causes smell and rust."
+    },
+    {
+      "title": "Inspect while you clean",
+      "body": "Peeling coating, chipped glass, failing latches and damaged cords are manufacturer problems, not cleaning problems."
+    }
+  ],
+  "decisionRules": [
+    "Clean food-contact parts after every use; soak after fatty, breaded or sugary foods.",
+    "Soak residue soft instead of scraping it off coating.",
+    "Never immerse the powered base or spray liquid into vents, fan or controls.",
+    "Use a dishwasher only when the exact manual rates that part for it.",
+    "Clean the heating area only by the manufacturer's stated method, cool and unplugged.",
+    "Dry everything completely before reassembly.",
+    "Stop using damaged coatings, glass, cords or latches and contact the manufacturer."
+  ],
+  "mistakes": [
+    "Cleaning while hot or plugged in because the outside feels cool.",
+    "Spraying cleaner into the fan, vents or heating assembly.",
+    "Using metal pads or oven cleaner on coatings and finishes.",
+    "Forgetting grease beneath the crisper plate and on the basket underside.",
+    "Pouring liquid fat down the sink drain instead of into a container.",
+    "Reassembling damp parts, then blaming the machine for stale smells.",
+    "Treating smoke as normal instead of inspecting residue and load."
+  ],
+  "faqs": [
+    {
+      "question": "How do I clean an air fryer after every use?",
+      "answer": "Unplug it, let it cool completely, remove the basket, crisper plate and drawer as the manual describes, soak them in hot soapy water, wash with a soft sponge, wipe the cavity and exterior with a well-wrung damp cloth, and dry everything before reassembly. The whole reset takes about fifteen minutes including cooling."
+    },
+    {
+      "question": "Can I put the air fryer basket in the dishwasher?",
+      "answer": "Only if the exact model manual identifies that basket and plate as dishwasher-safe. Even then, frequent machine washing can dull coatings over time, so hand washing with a soak is gentler for parts you use daily."
+    },
+    {
+      "question": "How do I remove baked-on grease from an air fryer basket?",
+      "answer": "Soak the removable part in hot soapy water for thirty to sixty minutes, then lift softened residue with a plastic scraper at a low angle and a soft sponge. A baking soda paste for fifteen to twenty minutes helps stubborn spots where the manual permits. Repeat soaking rather than escalating to metal tools or oven cleaner."
+    },
+    {
+      "question": "Can I clean the heating element?",
+      "answer": "Some manuals provide a method for the cool, unplugged appliance, often tilting or inverting the unit and wiping the guard or nearby surface with a soft, lightly damp sponge or nylon brush. Follow that exact procedure, never bend or soak the element, and never spray cleaner directly at it."
+    },
+    {
+      "question": "Why does my air fryer smoke?",
+      "answer": "Possible causes include grease near the heater, an overfilled fat area under the crisper plate, loose food or liner contacting the element, or carbonised sugary residue. Stop, cool, unplug, soak removable parts, wipe the cavity, and inspect according to the manual before using it again."
+    },
+    {
+      "question": "Why does my air fryer smell stale or rancid?",
+      "answer": "Old fat trapped under the crisper plate, in drawer corners or around silicone feet, or parts reassembled while damp. A hot soapy soak, attention to the basket underside and complete drying solve most cases; diluted vinegar in the drawer, manual permitting, can help lingering odour."
+    },
+    {
+      "question": "How often should I deep-clean my air fryer?",
+      "answer": "Match depth to food: monthly inspection suits reheating and vegetables, while weekly attention to the drawer, basket underside and heating zone suits frequent wings and fatty meats. Deep-clean before smoke, odour or sticky build-up becomes the reminder."
+    },
+    {
+      "question": "Can I use baking soda or vinegar to clean an air fryer?",
+      "answer": "Where the manual does not forbid household remedies, a baking soda paste helps baked-on spots on removable parts and diluted vinegar can help drawer odour. Rinse and dry thoroughly afterwards, and never use either as a spray into the fan, vents or heating assembly."
+    },
+    {
+      "question": "What should I never use to clean an air fryer?",
+      "answer": "Steel wool, metal scrapers and abrasive powders on coated surfaces; household oven cleaner unless the manual explicitly permits it; direct sprays into electrics; immersion of the powered base; and cold water on hot glass."
+    },
+    {
+      "question": "When is cleaning not enough?",
+      "answer": "Peeling or flaking coating, chipped or cracked glass, a latch that will not close, a damaged cord or persistent smoke after a thorough clean all mean stop using the appliance and contact the manufacturer. Cleaning cannot repair a compromised safety component."
+    }
+  ]
+},
+{
+  "slug": "best-things-to-cook-in-air-fryer",
+  "title": "Best Things to Cook in an Air Fryer: 35 Reliable Ideas for 2027",
+  "category": "air-fryers",
+  "eyebrow": "Air fryer cooking playbook for 2027",
+  "description": "Thirty-five foods that genuinely benefit from compact convection in 2027, organized by vegetables, proteins, frozen foods, reheating and small-batch baking, with temperatures, fit rules and food-safety guidance.",
+  "image": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL1500_.jpg",
+  "imageAlt": "COSORI TurboBlaze air fryer, a wide-basket format suited to vegetables, proteins and reheating",
+  "updated": "December 27, 2026",
+  "updatedIso": "2026-12-27",
+  "readTime": "24 min read",
+  "verdict": "The best air-fryer foods are small or portioned, have exposed surface and benefit from dry, fast browning.",
+  "verdictReason": "Frozen fries, roasted vegetables, tofu, wings, chicken thighs, salmon, reheated pizza and breaded foods all match the appliance's strengths, because hot moving air can reach a dry or lightly oiled surface and crisp it before the centre overcooks. Wet batter, loose leafy greens, liquid-heavy dishes and oversized roasts usually belong elsewhere. This 2027 update keeps the original 35 ideas, adds starting temperatures and times, a first-week cooking order for beginners, conversion rules from oven recipes, and the food-safety checks that matter more than any timer.",
+  "intro": [
+    "An air fryer is a compact convection oven, not a magic deep fryer. A heating element and fan move hot air rapidly around a small chamber, so food browns where that air reaches an exposed, dry or lightly oiled surface. Foods that need a crisp edge, a roasted exterior or a revived crust are natural candidates. Foods that require a pot of liquid, a heavy wet batter or gentle steaming are not, and forcing them into the basket is how owners conclude the appliance does not work.",
+    "Use the thirty-five ideas below as categories with starting points, not universal timers. Thickness, starting temperature, basket load, piece size and model strength all change cooking time, sometimes by a third. Package directions and the exact model manual win where they differ from a general guide, and a food thermometer settles doneness for meat, poultry and reheated leftovers in a way colour never can. Check a couple of minutes before the earliest suggested time; you can always add a minute, but you cannot un-brown.",
+    "If your machine is new, cook in the order this guide suggests rather than starting with the most impressive recipe. Frozen foods teach the single-layer and shaking habits with almost no risk. Vegetables teach drying, light oiling and spacing. Proteins teach thermometer use. Baking teaches how fast the top element browns. Each level builds one habit, and by the end of a week the appliance's behaviour in your kitchen is predictable instead of mysterious.",
+    "A note on honesty, because recipe content often skips it: the temperatures and times here are widely used starting ranges for basket air fryers, stated as ranges precisely because models vary. They are not lab results from our kitchen, and we do not present them as tested guarantees. What we can stand behind is the method — dry surface, light oil where appropriate, single layer, turn or shake, verify temperature — because that method is what makes every category below work across brands."
+  ],
+  "picks": [
+    {
+      "productId": "cosori-turboblaze",
+      "award": "Best everyday variety",
+      "reason": "A wide six-quart drawer handles vegetables, frozen foods, proteins and reheating without an oversized body, which covers most categories in this guide in one layer.",
+      "watchout": "One zone cannot run foods that need very different temperatures at the same time."
+    },
+    {
+      "productId": "ninja-dz401",
+      "award": "Best for main-and-side meals",
+      "reason": "Two independent baskets coordinate a protein and a vegetable when their timing and temperatures differ, which is the classic complete-meal pattern in this guide.",
+      "watchout": "Each basket is narrower than a single drawer and the full appliance is wide."
+    },
+    {
+      "productId": "instant-vortex-plus",
+      "award": "Best for visible browning",
+      "reason": "The window and light make it easier to watch delicate reheating and colour development without opening the drawer and losing heat.",
+      "watchout": "Window seams require more cleaning after greasy foods."
+    }
+  ],
+  "picksHeading": "Three formats for different cooking habits",
+  "picksIntro": "Choose one broad basket for most households, two zones for repeated timing conflicts, or a window when visual checks prevent unnecessary opening. Format decides which of the 35 ideas below are easy and which become two batches.",
+  "contentType": "ideas",
+  "contentSections": [
+    {
+      "id": "how-it-cooks",
+      "eyebrow": "Method first",
+      "title": "How an air fryer actually cooks, and the five rules that follow",
+      "paragraphs": [
+        "Compact convection explains both the wins and the failures. Because the chamber is small and the fan is close, surfaces dry and brown faster than in a full-size oven, and rendered fat drips away from food instead of pooling around it. That is why wings crisp, reheated pizza revives and roasted broccoli gets charred edges. It is also why wet batter drips before it sets, why loose greens can blow toward the heater, and why a crowded basket steams: trapped moisture has nowhere to go, so surfaces stay pale and soft no matter what the timer says.",
+        "Five rules cover almost every category in this guide. First, dry the surface: pat proteins and vegetables dry, because surface water must evaporate before browning begins. Second, oil lightly where the food is lean or starchy; a teaspoon or two tossed through vegetables beats both dry cooking and heavy spraying. Third, cook in a single loose layer with air gaps, in batches if needed. Fourth, turn or shake at the halfway point for anything with multiple sides. Fifth, verify doneness with a thermometer for meat, poultry, fish and reheated leftovers, using the safe temperatures in the safety section below."
+      ],
+      "bullets": [
+        "Dry surface first: moisture is the enemy of browning.",
+        "Light oil on lean or starchy foods; fatty foods render their own.",
+        "Single loose layer with gaps; batch rather than pile.",
+        "Shake or turn halfway for even colour on all sides.",
+        "Thermometer for proteins and leftovers; colour is not a safety test."
+      ]
+    },
+    {
+      "id": "first-week",
+      "eyebrow": "Beginners",
+      "title": "Your first week: cook these in this order",
+      "paragraphs": [
+        "Start with frozen fries or reheated pizza. Both are nearly impossible to get wrong, both demonstrate airflow and browning immediately, and both teach the shake-halfway habit. Move next to roasted broccoli or baby potatoes, which teach drying, light oiling and spacing with forgiving timing. Then cook chicken thighs, the most forgiving protein, and practise checking 165°F with a thermometer. Finish the week with salmon or crispy tofu, which teach shorter timing and gentle handling. By then you know how your specific model browns, which no general guide can tell you.",
+        "Hold off on wet-battered foods, delicate leafy greens, large roasts and anything that must sit in liquid. Those are not beginner failures waiting to happen; they are category errors. An air fryer that is brilliant at thirty-five things does not need to be forced into a thirty-sixth it was never designed for."
+      ],
+      "steps": [
+        {
+          "title": "Days 1-2: frozen and reheated",
+          "body": "Frozen fries, nuggets or reheated pizza. Learn single layer, shaking and checking early."
+        },
+        {
+          "title": "Days 3-4: vegetables",
+          "body": "Broccoli, baby potatoes or Brussels sprouts. Learn drying, light oil and spacing."
+        },
+        {
+          "title": "Day 5: chicken thighs",
+          "body": "The forgiving protein. Learn thermometer use and resting before serving."
+        },
+        {
+          "title": "Days 6-7: salmon or tofu",
+          "body": "Shorter timing, gentler handling, sauce after browning rather than before."
+        }
+      ]
+    },
+    {
+      "id": "vegetables",
+      "eyebrow": "Vegetables",
+      "title": "Seven vegetables that reward dry heat",
+      "paragraphs": [
+        "Vegetables are where an air fryer most clearly beats a microwave and rivals a hot oven, because concentrated sugars brown at the edges while interiors stay tender. Cut pieces to a similar size so they finish together, dry them after washing, toss with a small amount of oil and salt, and keep the layer loose. Broccoli at around 375-380°F for 8-12 minutes gets crisped florets that convert sceptics; Brussels sprouts halved at 375-390°F for 12-16 minutes brown on the cut side; baby potatoes halved at 390-400°F for 15-22 minutes turn golden outside and fluffy inside. Add delicate flavourings such as garlic, lemon and parmesan near the end or after cooking, because fine garlic burns in fast-moving hot air.",
+        "Whole baked potatoes deserve a special mention: pierced, oiled and salted, they cook at 400°F for roughly 35-45 minutes depending on size, with crisper skin than an oven and no heating of the whole kitchen. Sweet potato cubes, cauliflower, green beans, zucchini and peppers all follow the same pattern at 375-400°F, checked early and shaken once. Wet vegetables are the common failure: if florets go in dripping, the first minutes steam them soft before browning can start."
+      ],
+      "bullets": [
+        "Broccoli florets with lightly oiled edges, about 375-380°F for 8-12 minutes",
+        "Cauliflower florets or small steaks, about 390°F for 10-14 minutes",
+        "Brussels sprouts, halved for more browned surface, about 375-390°F for 12-16 minutes",
+        "Green beans with garlic and lemon added after cooking, about 390°F for 7-9 minutes",
+        "Zucchini coins or spears in a single layer, checked early because they release water",
+        "Bell peppers and onions for fajita-style sides, about 390°F until edges char",
+        "Baby potatoes or evenly cut potato cubes, about 390-400°F for 15-22 minutes"
+      ]
+    },
+    {
+      "id": "proteins",
+      "eyebrow": "Proteins",
+      "title": "Eight proteins that fit compact convection",
+      "paragraphs": [
+        "Portioned proteins are the air fryer's home ground because rendered fat drips away and skin or breading crisps on all sides. Chicken wings, dried thoroughly and given space, cook at about 380-400°F for 22-28 minutes with turning, and finish at 165°F internal. Bone-in or boneless thighs at about 380°F for 18-25 minutes depending on size are forgiving and stay juicy. Chicken breast needs even thickness, by pounding or butterflying, at about 375°F for 16-22 minutes to 165°F, or the thin end dries before the thick end is safe. Salmon portions at about 390-400°F for 7-12 minutes, skin side down where skin is present, should reach 145°F. Shrimp at 400°F for 6-8 minutes are done when pink and opaque throughout, and meatballs at about 380°F for 10-14 minutes must reach 160°F for ground beef or pork and 165°F for ground poultry.",
+        "Tofu and tempeh reward preparation more than temperature. Press extra-firm tofu, cube it, toss with a thin starch coating and a little oil, and cook at about 390-400°F for 12-15 minutes with shaking; sauce goes on after browning, because sugary sauce in the basket burns and glues. Tempeh strips follow the same logic. Breaded cutlets and tenders need a loose layer and a light oil spray on any dry flour patches, or those patches stay pale. In every case the thermometer, not the clock or the colour, is the finish line."
+      ],
+      "bullets": [
+        "Chicken wings with space for rendered fat and exposed skin, 165°F internal",
+        "Bone-in or boneless chicken thighs verified at 165°F",
+        "Chicken tenders or breaded cutlets in a loose layer, dry patches lightly oiled",
+        "Salmon portions with enough space to lift them safely, 145°F internal",
+        "Shrimp arranged without heavy overlap, pink and opaque throughout",
+        "Meatballs with room for browning around the sides, 160-165°F by meat type",
+        "Extra-firm tofu cubes, pressed, with a thin starch coating; sauce after",
+        "Tempeh strips finished with sauce after browning"
+      ],
+      "links": [
+        {
+          "label": "Best air fryer for chicken wings",
+          "href": "/guides/best-air-fryer-chicken-wings"
+        },
+        {
+          "label": "Best air fryer crispy tofu recipe",
+          "href": "/guides/best-air-fryer-crispy-tofu-recipe"
+        }
+      ]
+    },
+    {
+      "id": "frozen-foods",
+      "eyebrow": "Frozen foods",
+      "title": "Seven freezer staples that become crisp quickly",
+      "paragraphs": [
+        "Frozen foods are the easiest place to start because manufacturers have done the hard part: most are par-cooked or par-fried, so your job is a single layer, a shake halfway, and checking early. Frozen fries at about 380-400°F for 12-20 minutes depending on cut, nuggets and tenders at 380-400°F for 10-15 minutes, fish sticks at about 400°F for 10-14 minutes, hash browns and tots at 400°F for 12-18 minutes, and spring rolls at 380°F for 10-14 minutes all follow the pattern. Mozzarella sticks need watching at about 390°F for 6-9 minutes, because the difference between melted and burst is a minute. Potstickers benefit from a light oil coating where the recipe calls for it.",
+        "When a package gives air fryer directions, follow the package over any general guide, including this one; the manufacturer knows the coating and piece size. When it gives only oven directions, the conversion section below applies. Do not thaw first unless directed: cooking from frozen is what keeps coatings crisp instead of soggy, and salt fries after cooking rather than before for the best texture."
+      ],
+      "bullets": [
+        "French fries or sweet-potato fries, salted after cooking",
+        "Tater tots and hash-brown bites, shaken once or twice",
+        "Chicken nuggets or breaded plant-based nuggets, turned once",
+        "Fish sticks or breaded fish fillets in a loose layer",
+        "Mozzarella sticks cooked cautiously to prevent splitting",
+        "Potstickers with a light oil coating when the recipe calls for it",
+        "Small frozen pastries that fit without touching the heater"
+      ],
+      "links": [
+        {
+          "label": "Best air fryers for french fries",
+          "href": "/guides/best-air-fryers-for-french-fries"
+        }
+      ]
+    },
+    {
+      "id": "reheating",
+      "eyebrow": "Reheating",
+      "title": "Six leftovers that regain texture",
+      "paragraphs": [
+        "Reheating is the quiet superpower that sells second machines to sceptical households. Pizza slices at about 350°F for 3-5 minutes regain a crisp base that a microwave destroys. Roasted potatoes, fries, tots and onion rings revive at 375-400°F in a few minutes. Breaded chicken or fish crisps again instead of steaming in its own coating. Small pastries and rolls warm through with a refreshed crust, and previously crisp tofu bites recover their edges. The rule is lower temperature than fresh cooking, so the centre heats before the exterior burns.",
+        "Safety is not optional here: reheat leftovers to 165°F measured with a food thermometer, especially poultry, rice dishes and anything that has sat in the fridge for days. An air fryer browns exteriors fast, which can make food look ready while the centre is still cool. Thick items may need a lower temperature for longer, or a brief rest so heat equalises, before the final crisping minute."
+      ],
+      "bullets": [
+        "Pizza slices with the crust fully supported, about 350°F for 3-5 minutes",
+        "Roasted potatoes and vegetables, refreshed at 375-400°F",
+        "Breaded chicken or fish, crisped rather than steamed",
+        "Fries, tots and onion rings in a single layer",
+        "Small baked pastries or rolls with a revived crust",
+        "Cooked tofu and other previously crisp bites"
+      ]
+    },
+    {
+      "id": "small-bakes",
+      "eyebrow": "Small-batch baking",
+      "title": "Seven compact bakes and snacks",
+      "paragraphs": [
+        "Small-batch baking works when the food fits with airflow and the top element's speed is respected. Garlic bread and cheese toast need only about four minutes and must be secured so light bread cannot lift toward the heater. Small cookies on approved parchment or in a fitted pan, muffins in heat-safe cups that fit the basket, stuffed mushrooms, and quesadillas held flat all succeed at moderate temperatures, typically 320-350°F, checked early because tops brown faster than centres set. Roasted chickpeas, dried thoroughly before cooking at about 390°F for 12-15 minutes and seasoned after, are the snack that teaches the drying rule better than any lecture.",
+        "Use only cookware, liners and accessories the exact manual approves, sized so air still circulates around them. Loose parchment during preheat, with nothing weighing it down, can blow into the element; that single habit causes a disproportionate share of air fryer scares. Fruit crisps and apple slices belong in an approved dish that contains juices, not loose in the basket."
+      ],
+      "bullets": [
+        "Garlic bread or cheese toast secured below the heater",
+        "Small cookies on approved parchment or a fitted pan",
+        "Muffins in heat-safe cups that fit the basket with airflow",
+        "Stuffed mushrooms in a single layer",
+        "Quesadillas held flat so the tortilla does not lift",
+        "Roasted chickpeas dried thoroughly before cooking, seasoned after",
+        "Apple slices or small fruit crisps in an approved dish"
+      ]
+    },
+    {
+      "id": "conversion",
+      "eyebrow": "Conversion rules",
+      "title": "Converting oven recipes without guesswork",
+      "paragraphs": [
+        "A common starting rule is to reduce the oven temperature by about 25°F and cut the time by roughly a fifth, then check early anyway. The rule works because compact convection transfers heat faster than a large oven cavity, but it is a starting point, not a conversion table: thin foods need proportionally less time, thick foods need the temperature reduction more than the time cut, and anything with a sugary glaze or delicate top needs watching from the halfway point. Package directions, model manuals and a thermometer outrank the rule whenever they disagree with it.",
+        "Keep a simple log for your own machine during the first month: food, thickness, temperature, time, result. Five entries teach you more about your model than any generic chart, because basket size, element strength and fan speed vary enough between brands that another kitchen's perfect timing is your starting estimate. That log is also how a household's repeat meals become reliably hands-off by the second month of 2027."
+      ],
+      "table": {
+        "caption": "Oven-to-air-fryer starting conversions",
+        "columns": [
+          "Oven direction",
+          "Air fryer start",
+          "Check"
         ],
-      },
-      {
-        id: "avoid",
-        eyebrow: "Protect the appliance",
-        title: "What not to use",
-        bullets: [
-          "Steel wool, metal scrapers or abrasive scouring powder on coated or polished surfaces",
-          "Household oven cleaner unless the exact air-fryer manual explicitly permits it",
-          "Direct aerosol spray into the fan, vents, controls or heating assembly",
-          "Submerging the powered base, cord, plug or removable power head",
-          "A dishwasher cycle for any part not identified as dishwasher-safe for the exact model",
-          "Cold water on hot glass or metal parts",
+        "rows": [
+          [
+            "400°F for 20 minutes",
+            "375°F, check at 14-16 minutes",
+            "Colour and centre temperature"
+          ],
+          [
+            "375°F for 30 minutes",
+            "350°F, check at 22-24 minutes",
+            "Thickest point with a thermometer"
+          ],
+          [
+            "350°F baking, 25 minutes",
+            "325°F, check at 18-20 minutes",
+            "Top browning versus centre set"
+          ],
+          [
+            "Frozen package, oven only",
+            "25°F lower, about 20% less time",
+            "Package air-fryer directions win if given"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "safety",
+      "eyebrow": "Food safety",
+      "title": "Safe temperatures: the numbers that outrank timers",
+      "paragraphs": [
+        "Air fryers brown exteriors quickly, which makes colour an unreliable doneness test. Use an instant-read thermometer in the thickest part, away from bone, and follow USDA safe minimum internal temperatures: poultry of all kinds, including ground, 165°F; ground beef, pork and lamb, 160°F; whole cuts of beef, pork and lamb, 145°F with a three-minute rest; fish, 145°F; reheated leftovers, 165°F. Resting meat after cooking lets juices redistribute and temperature equalise, so a short rest is part of the method, not a delay.",
+        "Keep raw poultry and its juices away from foods that will not be cooked further, wash hands and surfaces after handling raw meat, and refrigerate leftovers promptly rather than leaving them in a cooling basket. None of this is air-fryer-specific, but fast browning makes it easier to serve food that looks done before it is safe, which is why this section sits inside a cooking-ideas guide rather than in fine print."
+      ],
+      "table": {
+        "caption": "USDA safe minimum internal temperatures",
+        "columns": [
+          "Food",
+          "Safe temperature",
+          "Note"
         ],
-      },
-      {
-        id: "cleaning-schedule",
-        eyebrow: "Simple schedule",
-        title: "Match cleaning depth to the food",
-        paragraphs: [
-          "Dry toast crumbs and a greasy wing batch do not create the same mess. Reset food-contact parts after every use; inspect the cavity, window, rails and heating zone more often after fatty, breaded or sugary foods. Deep-clean before smoke, odor or sticky buildup becomes the reminder.",
-          "If a coating peels, glass chips, a latch stops closing or a cord is damaged, stop using the appliance and contact the manufacturer. Cleaning cannot repair a compromised safety component.",
-        ],
-      },
-    ],
-    criteria: [
-      { title: "Cool and unplugged", body: "No cleaning begins while the appliance is powered or hot." },
-      { title: "Model-approved method", body: "The manual decides which parts detach, enter a dishwasher or permit heating-area access." },
-      { title: "Gentle chemistry", body: "Warm water, dish soap and time should do most of the work." },
-      { title: "Complete drying", body: "Dry seams, contacts and removable parts before reassembly." },
-    ],
-    decisionRules: ["Clean food-contact parts after every use.", "Soak residue instead of scraping.", "Never immerse the powered base.", "Use a dishwasher only when the manual allows it.", "Stop using damaged coatings, glass, cords or latches."],
-    mistakes: ["Cleaning while hot.", "Spraying cleaner into the fan.", "Using metal pads on coatings.", "Forgetting grease beneath the crisper plate.", "Reassembling damp parts.", "Treating smoke as normal instead of inspecting residue."],
-    faqs: [
-      { question: "Can I put the basket in the dishwasher?", answer: "Only if the exact model manual identifies that basket and plate as dishwasher-safe." },
-      { question: "How do I remove baked-on grease?", answer: "Let the removable part soak in warm soapy water, then use a soft sponge. Repeat rather than escalating to metal tools or oven cleaner." },
-      { question: "Can I clean the heating element?", answer: "Some manuals provide a method for the cool, unplugged appliance. Follow that exact procedure and never bend, soak or directly spray the element." },
-      { question: "Why does my air fryer smoke?", answer: "Possible causes include grease near the heater, an overfilled fat area, loose food or a damaged component. Stop, cool and inspect according to the manual." },
-      { question: "How often should I deep-clean it?", answer: "Inspect frequently and clean based on residue. Fatty wings and sugary marinades require deeper attention sooner than dry foods." },
-    ],
-  },
-  {
-    slug: "best-things-to-cook-in-air-fryer",
-    title: "Best Things to Cook in an Air Fryer: 35 Reliable Ideas",
-    category: "air-fryers",
-    eyebrow: "Air fryer cooking playbook",
-    description: "Thirty-five foods that benefit from compact convection, organized by vegetables, proteins, frozen foods, reheating and small-batch baking—with fit and safety guidance.",
-    image: "https://www.buskando.com.br/images/blog/og-como-usar-air-fryer-guia-completo.png",
-    imageAlt: "Air fryer basket filled with golden chicken pieces and seasoned fries",
-    updated,
-    readTime: "21 min read",
-    verdict: "The best air-fryer foods are small or portioned, have exposed surface and benefit from dry, fast browning.",
-    verdictReason: "Frozen fries, roasted vegetables, tofu, wings, chicken thighs, salmon, reheated pizza and breaded foods all match the appliance's strengths. Wet batter, loose leafy greens and liquid-heavy dishes usually belong elsewhere.",
-    intro: [
-      "An air fryer is a compact convection oven, not a magic deep fryer. It performs best when hot moving air can reach a dry or lightly oiled surface. Foods that need a crisp edge, roasted exterior or revived crust are natural candidates; foods that require a pot of liquid or a heavy wet batter are not.",
-      "Use the ideas below as categories rather than universal timers. Thickness, starting temperature, basket load and model strength change cooking time. Follow the recipe and manual, turn food when needed and use a food thermometer for meat, poultry and reheated leftovers.",
-    ],
-    picks: [
-      { productId: "cosori-turboblaze", award: "Best everyday variety", reason: "A wide six-quart drawer handles vegetables, frozen foods, proteins and reheating without an oversized body.", watchout: "One zone cannot run foods that need very different temperatures." },
-      { productId: "ninja-dz401", award: "Best for main-and-side meals", reason: "Two independent baskets coordinate a protein and vegetable when their timing differs.", watchout: "Each basket is narrower and the full appliance is wide." },
-      { productId: "instant-vortex-plus", award: "Best for visible browning", reason: "The window and light make it easier to watch delicate reheating and color development.", watchout: "Window seams require more cleaning after greasy foods." },
-    ],
-    picksHeading: "Three formats for different cooking habits",
-    picksIntro: "Choose one broad basket for most households, two zones for repeated timing conflicts, or a window when visual checks prevent unnecessary opening.",
-    contentType: "ideas",
-    contentSections: [
-      {
-        id: "vegetables",
-        eyebrow: "Vegetables",
-        title: "Seven vegetables that reward dry heat",
-        bullets: [
-          "Broccoli florets with lightly oiled edges",
-          "Cauliflower florets or small steaks",
-          "Brussels sprouts, halved for more browned surface",
-          "Green beans with garlic and lemon added after cooking",
-          "Zucchini coins or spears in a single layer",
-          "Bell peppers and onions for fajita-style sides",
-          "Baby potatoes or evenly cut potato cubes",
-        ],
-      },
-      {
-        id: "proteins",
-        eyebrow: "Proteins",
-        title: "Eight proteins that fit compact convection",
-        bullets: [
-          "Chicken wings with space for rendered fat and exposed skin",
-          "Bone-in or boneless chicken thighs verified at 165°F",
-          "Chicken tenders or breaded cutlets in a loose layer",
-          "Salmon portions with enough space to lift them safely",
-          "Shrimp arranged without heavy overlap",
-          "Meatballs with room for browning around the sides",
-          "Extra-firm tofu cubes with a thin starch coating",
-          "Tempeh strips finished with sauce after browning",
-        ],
-      },
-      {
-        id: "frozen-foods",
-        eyebrow: "Frozen foods",
-        title: "Seven freezer staples that become crisp quickly",
-        bullets: [
-          "French fries or sweet-potato fries",
-          "Tater tots and hash-brown bites",
-          "Chicken nuggets or breaded plant-based nuggets",
-          "Fish sticks or breaded fish fillets",
-          "Mozzarella sticks cooked cautiously to prevent splitting",
-          "Potstickers with a light oil coating when the recipe calls for it",
-          "Small frozen pastries that fit without touching the heater",
-        ],
-      },
-      {
-        id: "reheating",
-        eyebrow: "Reheating",
-        title: "Six leftovers that regain texture",
-        bullets: [
-          "Pizza slices with the crust fully supported",
-          "Roasted potatoes and vegetables",
-          "Breaded chicken or fish",
-          "Fries, tots and onion rings",
-          "Small baked pastries or rolls",
-          "Cooked tofu and other previously crisp bites",
-        ],
-        paragraphs: ["Reheat leftovers until they reach 165°F as measured with a food thermometer. Use a lower starting temperature than fresh cooking when the outside could burn before the center becomes hot."],
-      },
-      {
-        id: "small-bakes",
-        eyebrow: "Small-batch baking",
-        title: "Seven compact bakes and snacks",
-        bullets: [
-          "Garlic bread or cheese toast secured below the heater",
-          "Small cookies on approved parchment or a fitted pan",
-          "Muffins in heat-safe cups that fit the basket",
-          "Stuffed mushrooms",
-          "Quesadillas held flat so the tortilla does not lift",
-          "Roasted chickpeas dried thoroughly before cooking",
-          "Apple slices or small fruit crisps in an approved dish",
-        ],
-      },
-      {
-        id: "poor-fits",
-        eyebrow: "Use another appliance",
-        title: "Foods that are usually a poor air-fryer fit",
-        bullets: [
-          "Loose wet batter that can drip before setting",
-          "Soups, stews, rice and dishes that need a large volume of liquid",
-          "Very light leafy greens that can blow toward the heater",
-          "Loose cheese without a stable base or contained dish",
-          "Oversized roasts that block airflow or sit too close to the element",
-          "Any cookware, liner or accessory the exact manual does not approve",
-        ],
-      },
-    ],
-    criteria: [
-      { title: "Exposed surface", body: "Browning improves when hot air reaches the food rather than a dense pile." },
-      { title: "Even piece size", body: "Similar thickness helps pieces finish together." },
-      { title: "Secure light foods", body: "Very light ingredients or liners can move toward the heater." },
-      { title: "Temperature verification", body: "Use a thermometer for meat, poultry and leftovers rather than relying on time or color." },
-    ],
-    decisionRules: ["Choose foods that benefit from dry browning.", "Cut pieces evenly.", "Leave air gaps.", "Turn or shake when the recipe calls for it.", "Verify poultry and reheated leftovers at 165°F.", "Use only model-approved cookware and liners."],
-    mistakes: ["Treating every oven recipe as a direct air-fryer conversion.", "Using loose parchment during preheat.", "Filling the basket to its volume limit for a crisp food.", "Cooking wet batter without a contained recipe.", "Relying on color for poultry doneness.", "Letting light food contact the heating element."],
-    faqs: [
-      { question: "What is the easiest first food to try?", answer: "Frozen fries, roasted broccoli or reheated pizza clearly demonstrate airflow and browning without a complicated recipe." },
-      { question: "Can I cook raw chicken?", answer: "Yes when the model and recipe support the cut. Cook all poultry to 165°F measured with a food thermometer." },
-      { question: "Can I put a bowl in an air fryer?", answer: "Use only heat-safe cookware that fits with airflow and is permitted by the exact model manual." },
-      { question: "Why does food cook unevenly?", answer: "Crowding, inconsistent piece size and failure to turn or shake are common causes." },
-      { question: "Can I reheat leftovers?", answer: "Yes. Reheat leftovers to 165°F measured with a food thermometer and avoid burning the exterior before the center is hot." },
-    ],
-  },
+        "rows": [
+          [
+            "Chicken and turkey, all cuts including ground",
+            "165°F",
+            "Thickest part, away from bone"
+          ],
+          [
+            "Ground beef, pork or lamb",
+            "160°F",
+            "Burgers and meatballs included"
+          ],
+          [
+            "Whole cuts of beef, pork, lamb",
+            "145°F",
+            "Plus a three-minute rest"
+          ],
+          [
+            "Fish and shellfish",
+            "145°F",
+            "Flesh opaque and flaking"
+          ],
+          [
+            "Reheated leftovers",
+            "165°F",
+            "Centre, not just the crisped surface"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poor-fits",
+      "eyebrow": "Use another appliance",
+      "title": "Foods that are usually a poor air-fryer fit",
+      "paragraphs": [
+        "Knowing what to cook elsewhere protects both the meal and the machine. Loose wet batter drips through the basket before it sets, leaving a mess and a pale coating; breaded foods with a dry crumb are the correct format. Soups, stews, rice and liquid-heavy dishes need volume and gentle heat a basket cannot provide. Very light leafy greens and loose cheese can blow toward the heater. Oversized roasts block airflow and sit too close to the element, browning on top while staying raw in the middle. Popcorn kernels and anything that expands unpredictably belong in appliances designed for them, unless the exact manual says otherwise.",
+        "None of these limits diminish the thirty-five ideas above. They define the appliance honestly: a compact convection oven that is excellent at portioned, exposed-surface foods and the wrong tool for pots of liquid. Households that cook inside that definition use their air fryer daily; households that fight it conclude, unfairly, that air fryers do not work."
+      ],
+      "bullets": [
+        "Loose wet batter that can drip before setting",
+        "Soups, stews, rice and dishes that need a large volume of liquid",
+        "Very light leafy greens that can blow toward the heater",
+        "Loose cheese without a stable base or contained dish",
+        "Oversized roasts that block airflow or sit too close to the element",
+        "Any cookware, liner or accessory the exact manual does not approve"
+      ],
+      "links": [
+        {
+          "label": "Air fryer vs oven: which should you use?",
+          "href": "/air-fryer-vs-oven"
+        },
+        {
+          "label": "Top 20 air fryers of 2027",
+          "href": "/guides/top-20-air-fryers"
+        }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "title": "Exposed surface",
+      "body": "Browning improves when hot air reaches the food rather than a dense pile; a loose single layer is the core technique in every category."
+    },
+    {
+      "title": "Even piece size",
+      "body": "Similar thickness helps pieces finish together; mixed sizes guarantee some pieces overcook while others lag."
+    },
+    {
+      "title": "Dry, then lightly oiled",
+      "body": "Surface moisture must evaporate before browning; a little oil on lean or starchy foods speeds colour and crisping."
+    },
+    {
+      "title": "Secure light foods",
+      "body": "Very light ingredients or liners can move toward the heater; weigh them down or choose another method."
+    },
+    {
+      "title": "Temperature verification",
+      "body": "Use a thermometer for meat, poultry, fish and leftovers rather than relying on time or colour."
+    },
+    {
+      "title": "Approved accessories only",
+      "body": "Cookware, liners and pans must fit with airflow and be permitted by the exact model manual."
+    }
+  ],
+  "decisionRules": [
+    "Choose foods that benefit from dry browning and exposed surface.",
+    "Cut pieces evenly and dry them before cooking.",
+    "Leave air gaps; cook in batches rather than piling.",
+    "Turn or shake at the halfway point for multi-sided foods.",
+    "Start from package or manual directions where they exist, then check early.",
+    "Verify poultry and reheated leftovers at 165°F with a thermometer.",
+    "Use only model-approved cookware and liners, never loose parchment in preheat."
+  ],
+  "mistakes": [
+    "Treating every oven recipe as a direct air-fryer conversion without reducing temperature and time.",
+    "Using loose parchment during preheat, where it can blow into the heating element.",
+    "Filling the basket to its volume limit for a food that needs to crisp.",
+    "Cooking wet batter without a contained, model-approved recipe.",
+    "Relying on colour for poultry doneness instead of a thermometer.",
+    "Adding sugary sauces before browning, so they burn and glue to the basket.",
+    "Letting light food or liners contact the heating element."
+  ],
+  "faqs": [
+    {
+      "question": "What is the easiest first food to try in an air fryer?",
+      "answer": "Frozen fries, roasted broccoli or reheated pizza. Each demonstrates airflow and browning with almost no risk, and each teaches the single-layer and shake-halfway habits that every later recipe depends on."
+    },
+    {
+      "question": "What can you cook in an air fryer?",
+      "answer": "Portioned foods with exposed surface: roasted vegetables, wings, thighs, salmon, tofu, frozen fries and nuggets, reheated pizza and leftovers, and small bakes that fit with airflow. Soups, wet batter and liquid-heavy dishes belong in other appliances."
+    },
+    {
+      "question": "Can I cook raw chicken in an air fryer?",
+      "answer": "Yes, when the model and recipe support the cut and it fits without blocking airflow. Cook all poultry to 165°F measured with a food thermometer in the thickest part, and let it rest briefly before serving."
+    },
+    {
+      "question": "Can I put a bowl or pan in an air fryer?",
+      "answer": "Use only heat-safe cookware that fits with airflow around it and is permitted by the exact model manual. Never use loose parchment during preheat, and keep light items secured so they cannot lift toward the heater."
+    },
+    {
+      "question": "Why does food cook unevenly or stay pale?",
+      "answer": "Crowding, wet surfaces, inconsistent piece size and failure to turn or shake are the usual causes. Dry the food, oil lightly where appropriate, cook in a loose single layer, and check a couple of minutes before the earliest suggested time."
+    },
+    {
+      "question": "How do I convert an oven recipe for an air fryer?",
+      "answer": "Start about 25°F lower and roughly 20% shorter than the oven direction, then check early. Package air-fryer directions and the model manual outrank the rule, and a thermometer settles doneness for proteins and leftovers."
+    },
+    {
+      "question": "Can I reheat leftovers in an air fryer?",
+      "answer": "Yes, and texture revival is one of its strengths: pizza, fries, roasted potatoes and breaded foods crisp again. Reheat leftovers to 165°F measured with a thermometer, using a lower temperature than fresh cooking so the centre heats before the outside burns."
+    },
+    {
+      "question": "Do I need oil in an air fryer?",
+      "answer": "Fatty foods render their own. Lean proteins, vegetables and starchy foods brown better with a light coating of oil tossed through or sprayed on dry patches. Heavy oil is unnecessary and can smoke; the goal is a thin film, not frying."
+    },
+    {
+      "question": "What should I not cook in an air fryer?",
+      "answer": "Loose wet batter, soups and stews, rice and liquid-heavy dishes, very light leafy greens, loose cheese without a base, and oversized roasts that block airflow or sit too close to the element."
+    },
+    {
+      "question": "How often should I clean the basket between these foods?",
+      "answer": "Wash food-contact parts after fatty or breaded cooking, and always after raw poultry. Grease left under the crisper plate is what causes smoke and stale smells; our cleaning guide gives the safe routine."
+    }
+  ]
+},
 ];
 
 export const airFryerGuideAdditions: Guide[] = [

@@ -945,5 +945,424 @@ export const listicleGuides: Guide[] = [
         "answer": "No, and we say so plainly. The ranking is research-based from catalog-stated temperature, size and format facts, as explained in our methodology."
       }
     ]
-  }
+  },
+{
+  "slug": "top-20-air-fryers",
+  "title": "Top 20 Air Fryers of 2027, Ranked by Household Fit",
+  "category": "air-fryers",
+  "eyebrow": "Ranked air fryer list for 2027",
+  "description": "Twenty air fryers ranked for 2027 by household fit — one person to large families, basket, dual-zone, glass and oven formats — with honest trade-offs and no invented test claims.",
+  "image": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL1500_.jpg",
+  "imageAlt": "COSORI TurboBlaze 6-quart air fryer, our number one pick for most households in 2027",
+  "updated": "December 27, 2026",
+  "updatedIso": "2026-12-27",
+  "readTime": "24 min read",
+  "verdict": "The COSORI TurboBlaze 6-Qt is our #1 air fryer for most households heading into 2027.",
+  "verdictReason": "Its wide six-quart square basket fits weeknight portions for two to four people in a loose layer, the cooking surface is stated as PFAS-free ceramic, and it avoids the width of a dual-drawer machine. The Ninja AF141 at #2 is the simpler five-quart answer for one or two people, and the Ninja DZ401 at #3 earns its place only when two foods at different temperatures is a weekly habit. Ranks 4 to 20 then cover window, glass, stainless, stacked dual-zone, oven-style, mini and extra-large formats, so the right rank for you depends on household size, counter space and how much cleaning you will actually do.",
+  "intro": [
+    "A top-20 air fryer list for 2027 is only useful if the ranking means something. Ours is ranked by household fit: how many people you cook for, whether your food fits in one loose layer, how much counter the machine really occupies, and whether the cleaning routine matches your patience. We have not lab-tested every model, and we will not pretend otherwise. The order comes from catalog-verified format and capacity facts, manufacturer positioning and the ownership trade-offs explained in our methodology, and every pick below names who should skip it as clearly as who should buy it.",
+    "The twenty machines were screened from the 134 air fryer listings in our catalog. Generic no-name listings with no stated specs were cut, even though keeping them would have made a longer list easier, and near-duplicate colour variants of the same model were counted once. What remains is a ladder: a wide single basket at the top for most kitchens, a compact five-quart basket for couples, dual-zone machines for main-and-side cooking, glass and window models for people who want to watch browning, oven-style formats for households replacing a second oven, and honest mini models for one person at the end of the list.",
+    "Do not rank these machines by their preset count. A 9-in-1 or 15-in-1 label describes menu buttons, not cooking quality. Basket floor area, usable capacity, temperature range where stated, and how easily the parts wash decide whether an air fryer stays in daily rotation or becomes an expensive storage problem by February. That is why several picks below carry the same honest watch-outs: one zone means a main and a side share a temperature, and no window means you open the drawer to check colour. If either sentence describes your cooking, start further down the list instead of at the top.",
+    "Prices are deliberately left off. They change weekly, and a stale dollar figure helps nobody plan a 2027 purchase. Compare the complete cost on the day you buy: the machine, a food thermometer if you do not own one, model-approved liners or a fitted pan if you bake, and replacement basket availability. Where our catalog does not state a specification such as wattage, dimensions or warranty, the pick card and the notes below say so plainly, and you should verify it on the exact listing or manual before ordering.",
+    "One more honesty note before the ranking. Air fryer marketing in 2027 will keep pushing bigger quarts, smarter apps and longer preset lists. None of those fix the two failures that actually disappoint owners: food crowded into a deep pile so it steams instead of browning, and grease left under the crisper plate until the machine smokes and smells. Every rank below was judged against those two failures first, which is why smaller, simpler machines outrank larger, smarter ones for the households they fit."
+  ],
+  "picksHeading": "The top 20, ranked",
+  "picksIntro": "Ranked by household fit for 2027, from the best all-round basket to honest minis and oven-style formats. Each card names who the machine suits and who should skip it.",
+  "picks": [
+    {
+      "sourceAsin": "B0C33CHG99",
+      "award": "#1 Best overall for most households",
+      "reason": "The TurboBlaze pairs a wide six-quart square basket with a stated PFAS-free ceramic cooking surface and nine cooking modes, which is the combination most two-to-four-person kitchens actually use every week. It is also the model our daily best-seller check keeps finding at the top of Amazon's air fryer category, which supports parts and accessory availability.",
+      "watchout": "you regularly cook two foods at different temperatures, or you want a window to watch browning without opening the drawer."
+    },
+    {
+      "sourceAsin": "B0CSZ7WBYW",
+      "award": "#2 Best for one or two people",
+      "reason": "The Ninja AF141 keeps the format simple: a five-quart basket and four cooking modes, sized for one or two people without the storage bulk of a family machine. For couples who cook sides, reheats and small mains, that simplicity is the feature.",
+      "watchout": "you cook for three or more people most nights, when a six-quart or larger basket will save you a second batch."
+    },
+    {
+      "sourceAsin": "B096X9LGJ1",
+      "award": "#3 Best dual-zone for main and side",
+      "reason": "The DZ401's two independent baskets, with Match Cook and Smart Finish stated in the listing, solve the one problem a single basket cannot: a protein and a vegetable that need different temperatures but must finish together. Ten quarts total is family capacity, divided on purpose.",
+      "watchout": "your counter is narrow, or you mostly cook one wide food such as a whole chicken or a flatbread that wants an undivided basket."
+    },
+    {
+      "sourceAsin": "B096N3FTZP",
+      "award": "#4 Best with a viewing window",
+      "reason": "The Vortex Plus ClearCook adds a clear window and light to a six-quart, six-mode basket, so you can judge colour without dumping heat by opening the drawer. That matters most for reheating, breaded foods and anything that goes from golden to dark in a minute.",
+      "watchout": "you hate wiping window seams, because the seal collects grease and needs attention after fatty foods."
+    },
+    {
+      "sourceAsin": "B0FJYK886N",
+      "award": "#5 Best stainless and PFAS-aware",
+      "reason": "COSORI's Iconic combines a 6.5-quart basket with a stainless-steel finish that wipes down easily and a stated PFAS-free ceramic coating. It is the pick for buyers who want the family basket size and care about cooking-surface materials, a question our PFAS explainer covers in depth.",
+      "watchout": "you want a viewing window or two zones; this is one wide basket and you check colour by opening it."
+    },
+    {
+      "sourceAsin": "B0FLG6D6Z3",
+      "award": "#6 Best glass air fryer",
+      "reason": "The Crispi Pro cooks in a glass vessel you can see through, with six stated modes, which removes the coated-basket question entirely and makes residue visible before it bakes on. Glass also stores and reheats in the same container in this format, which suits small households.",
+      "watchout": "you want maximum flat cooking area per quart, because a glass vessel's open surface is smaller than a square drawer's, and hot glass needs careful handling."
+    },
+    {
+      "sourceAsin": "B0CZS6SS3Y",
+      "award": "#7 Best stacked dual-zone for narrow counters",
+      "reason": "The DoubleStack XL SL401 stacks its two zones vertically to reach ten quarts total without the side-by-side width of a conventional dual basket. If main-and-side cooking is weekly but counter width is the constraint, this is the format answer.",
+      "watchout": "you need to see both baskets at once or cook one wide item; stacked drawers trade visibility and width for footprint."
+    },
+    {
+      "sourceAsin": "B0FJSDQRR8",
+      "award": "#8 Best Philips dual basket",
+      "reason": "Philips' 3000 Series dual basket states 9.5 quarts across two zones and eight ways to cook, giving family main-and-side capacity from a brand with a long air fryer history. It is the alternative dual-zone pick if you prefer Philips' control layout; verify zone sizes on the listing.",
+      "watchout": "counter width is tight, because any side-by-side dual basket is a wide appliance that must live somewhere permanent."
+    },
+    {
+      "sourceAsin": "B08DKYBTPH",
+      "award": "#9 Best large single basket value",
+      "reason": "Chefman's eight-quart TurboFry states a 450°F Hi-Fry option, a stainless finish and dishwasher-safe removable parts. A single wide eight-quart basket suits families who cook one big batch of wings, fries or vegetables rather than two different foods.",
+      "watchout": "you cook for one or two people, when eight quarts is bulky overkill that takes longer to wash than the meal took to eat."
+    },
+    {
+      "sourceAsin": "B0936FGLQS",
+      "award": "#10 Best ceramic five-quart",
+      "reason": "The COSORI Pro LE is a five-quart, nine-mode basket with a ceramic-coated surface and a shake reminder stated in the listing. It is the couples' alternative to the AF141 for buyers who prefer a ceramic surface and more presets.",
+      "watchout": "you want the simplest possible controls; nine modes is more menu than a two-person household strictly needs."
+    },
+    {
+      "sourceAsin": "B0CS3V8M9H",
+      "award": "#11 Best Ninja XL single basket",
+      "reason": "The Ninja AF181 stretches the single basket to 6.5 quarts with six modes and MaxCrisp stated in the listing, for households that like Ninja's format but outgrew five quarts. It competes directly with the TurboBlaze and Iconic on basket size.",
+      "watchout": "coating material matters to you, because our catalog does not state a PFAS-free ceramic surface for this model; verify on the listing."
+    },
+    {
+      "sourceAsin": "B09K6MK5VN",
+      "award": "#12 Best large window model",
+      "reason": "The Vortex Plus XL ClearCook scales the window idea to eight quarts and eight modes, for larger households that still want to watch browning without opening. Batch cooking for four or more is its home ground.",
+      "watchout": "your kitchen is small; an eight-quart windowed basket is a permanent counter resident, not a cupboard appliance."
+    },
+    {
+      "sourceAsin": "B09HSWBTN4",
+      "award": "#13 Best toaster-oven hybrid",
+      "reason": "Cuisinart's TOA-70NAS is an 1800-watt, eight-mode countertop oven with air fry, convection, broil and warm stated, in a 0.6-cubic-foot cavity. It suits households that toast, bake and broil as often as they air fry and want one appliance to do all of it.",
+      "watchout": "you mainly cook small portions fast, because an oven cavity preheats slower than a basket for a single serving."
+    },
+    {
+      "sourceAsin": "B0DDDD8WD6",
+      "award": "#14 Best compact glass",
+      "reason": "The original Ninja Crispi FN101GY keeps the glass-vessel idea in a smaller, four-mode format for one or two people who want to see the food and skip coated baskets. It is the glass pick for small kitchens and dorm-style cooking.",
+      "watchout": "you cook family batches; glass vessels in this class are portion-sized, and a square drawer gives more flat area."
+    },
+    {
+      "sourceAsin": "B0BDFRZX3F",
+      "award": "#15 Best mini for one person",
+      "reason": "COSORI's Lite is a 2.1-quart, four-mode mini with a stated 400°F maximum, sized honestly for snacks, sides and single portions. For one person it heats fast, washes in a minute and stores without a negotiation.",
+      "watchout": "you ever cook for two, because two portions in a 2.1-quart basket usually means two batches."
+    },
+    {
+      "sourceAsin": "B0DC11YH4J",
+      "award": "#16 Best smallest footprint",
+      "reason": "Chefman's two-quart mini states dishwasher-safe removable parts in a digital, space-saving body. It is the pick when counter or cupboard space is the whole decision and portions are genuinely single.",
+      "watchout": "you want presets or capacity headroom; this is a deliberately minimal machine for one person's food."
+    },
+    {
+      "sourceAsin": "B0GFBGV4GN",
+      "award": "#17 Best preset-led large basket",
+      "reason": "Gourmia's eight-quart model states eight presets, a digital display and an easy-view window with interior light. It suits families who want one-touch programmes and a window in a single wide basket rather than two zones.",
+      "watchout": "you prefer manual control over presets, or your household is small enough that eight quarts is mostly empty air."
+    },
+    {
+      "sourceAsin": "B0CKP6Y6KB",
+      "award": "#18 Best premium smart format",
+      "reason": "Typhur's Dome 2 states fifteen modes, dual heating and a self-cleaning cycle, with app or smart controls in our catalog data. It is the premium pick for buyers who value a wide, flat cooking format and cleaning assistance; verify capacity and dimensions on the listing, as our catalog does not state quarts.",
+      "watchout": "you want a simple, inexpensive basket; smart features add cost, app dependence and more to learn."
+    },
+    {
+      "sourceAsin": "B09B7SB46R",
+      "award": "#19 Best oven replacement for large families",
+      "reason": "Emeril Lagasse's 26-quart French-door oven is a second-oven format: doors that open without swinging into the counter, and cavity space for batch cooking and baking that no basket matches. Large families and holiday cooking are its reason to exist.",
+      "watchout": "you cook small portions daily, because heating a 26-quart cavity for one portion wastes time and the interior is more to wipe."
+    },
+    {
+      "sourceAsin": "B089TQWJKK",
+      "award": "#20 Best classic dual-zone value",
+      "reason": "The Ninja DZ201 is the long-running eight-quart DualZone with two independent baskets and Match Cook and Smart Finish stated. It remains the sensible dual-zone entry point for couples and small families who want main-and-side cooking without ten-quart width.",
+      "watchout": "each basket is narrower than a single drawer, so wide foods and big single batches feel crowded."
+    }
+  ],
+  "contentSections": [
+    {
+      "id": "how-we-ranked",
+      "eyebrow": "Method",
+      "title": "How this top 20 was ranked for 2027",
+      "paragraphs": [
+        "The ranking starts from household fit, not from a spec sheet. A machine that is perfect for a family of five is a bad purchase for one person if it never gets washed, and a mini that delights a single cook will frustrate a family into two batches every night. So each rank answers a specific household question first — how many people, what foods, how much counter, how much cleaning — and only then compares modes and materials inside that answer.",
+        "Screening was deliberately strict. From 134 air fryer listings in our catalog we kept named-brand models with stated capacity or format facts and enough catalog detail to describe honestly, counted colour variants once, and cut generic listings whose specs could not be verified. Where a specification is missing from our catalog — the Typhur Dome 2's quarts, several models' wattage and dimensions — this guide says verify on the listing instead of filling the gap with a plausible number. That restraint is the difference between a ranking and an advertisement.",
+        "We also weighed ownership evidence that does not show up in launch marketing: whether removable parts are stated dishwasher-safe, whether the cooking surface material is stated at all, whether a window seam or oven cavity adds cleaning surfaces, and whether the model family is widely sold enough that replacement baskets and accessories stay available. The TurboBlaze's repeated appearance at the top of Amazon's air fryer best-seller category in our daily checks is one such signal, and it is reported as a sales signal, not dressed up as a lab result."
+      ],
+      "links": [
+        {
+          "label": "How CounterCrave ranks products",
+          "href": "/methodology"
+        },
+        {
+          "label": "Affiliate disclosure",
+          "href": "/disclosure"
+        }
+      ]
+    },
+    {
+      "id": "lanes",
+      "eyebrow": "Formats",
+      "title": "Find your lane before you compare models",
+      "paragraphs": [
+        "Use this table to find your lane first, then read the pick cards inside it. Format decides your daily routine more than any single specification: a dual-zone owner cooks differently from a glass-vessel owner, and both cook differently from someone with a countertop oven. Most disappointed purchases happen when a buyer compares models across lanes by price or presets and discovers the routine afterwards.",
+        "Notice what the table does not contain: a lane for app control or preset count. Those are preferences inside a format, not formats themselves. Choose basket, dual-zone, glass, oven or mini based on food and household, then let presets and smart features break ties between models in the same lane."
+      ],
+      "table": {
+        "caption": "Top 20 air fryers of 2027 by format lane",
+        "columns": [
+          "Format lane",
+          "Ranks",
+          "Best for",
+          "Main trade-off"
+        ],
+        "rows": [
+          [
+            "Wide single basket",
+            "1, 4, 5, 9, 11, 12, 17",
+            "Most households, one big batch at a time",
+            "Main and side share one temperature"
+          ],
+          [
+            "Compact basket",
+            "2, 10",
+            "One or two people, everyday portions",
+            "Family batches need two rounds"
+          ],
+          [
+            "Dual-zone",
+            "3, 7, 8, 20",
+            "Main and side at different temperatures",
+            "Wide or tall body, narrower baskets"
+          ],
+          [
+            "Glass vessel",
+            "6, 14",
+            "Watching browning, no coated basket",
+            "Heavier, less flat area per quart"
+          ],
+          [
+            "Oven-style",
+            "13, 19",
+            "Toast, bake, broil and air fry in one",
+            "Slower preheat, more interior to wipe"
+          ],
+          [
+            "Mini",
+            "15, 16",
+            "One person, snacks and reheats",
+            "Two portions means two batches"
+          ],
+          [
+            "Premium smart",
+            "18",
+            "Wide flat format, self-cleaning help",
+            "Cost and app dependence"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "size",
+      "eyebrow": "Sizing",
+      "title": "What size air fryer fits your household in 2027?",
+      "paragraphs": [
+        "Capacity in quarts describes volume, but meals cook on a surface. Fries, wings, vegetables and breaded foods brown evenly only when hot air moves around them in a loose layer, so a basket that holds food shallowly can outperform a nominally larger basket that invites piling. For one person, a two-quart mini or a compact basket is easier to store, wash and preheat for a single portion, and it will be used more often than a family machine that feels like a project. For two people, five quarts is the practical baseline: shared sides, two chicken portions and reheats fit without crowding, which is why ranks 2 and 10 sit where they do.",
+        "For three to four people, a wide six to 6.5-quart square basket is the sweet spot this list is built around. It handles a main dish or a generous side in one layer, but be honest about what it does not guarantee: protein, potatoes and vegetables for four finishing together, uncrowded, in one basket. If that complete-meal pattern is your weeknight reality, dual-zone ranks 3, 7, 8 and 20 exist for you, accepting narrower baskets as the price of two temperatures. For five or more people, or regular batch cooking, eight-quart single baskets and oven-style formats earn their counter space, and anything smaller becomes a two-batch appliance.",
+        "Measure before you order, in all three dimensions. Counter depth decides whether the drawer opens fully without hitting a wall, cabinet height decides whether a stacked or oven model fits under uppers, and ventilation clearance in the manual is not optional decoration. A compact body can still need a deep working area once the drawer is pulled out and a hot basket needs somewhere to land. Our sizing explainer works through usable capacity versus advertised quarts in detail."
+      ],
+      "bullets": [
+        "One person: 2 to 4 quarts, or a compact glass vessel; washing size matters more than headroom.",
+        "Two people: about 5 quarts is the baseline for shared sides and many mains.",
+        "Three to four people: a wide 6 to 6.5-quart basket, judged by one-layer surface, not quarts alone.",
+        "Main-and-side households: dual-zone, accepting narrower baskets and a wider or taller body.",
+        "Five or more, or batch cooking: 8-quart basket or oven-style cavity, if the counter can host it permanently."
+      ],
+      "links": [
+        {
+          "label": "Air fryer size guide",
+          "href": "/air-fryer-size-guide"
+        },
+        {
+          "label": "Best air fryer for one person",
+          "href": "/guides/best-air-fryer-for-one-person"
+        },
+        {
+          "label": "Best large air fryer",
+          "href": "/guides/best-large-air-fryer"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "eyebrow": "Materials and PFAS",
+      "title": "Coatings, glass and the PFAS question",
+      "paragraphs": [
+        "Cooking-surface material became a mainstream buying question in 2026 and will stay one through 2027, with state-level PFAS cookware rules taking effect in places such as Rhode Island and New Mexico from January 2027. In this list, the TurboBlaze and Iconic state PFAS-free ceramic coatings, the Pro LE states a ceramic-coated surface, and the two Ninja Crispi models remove the coated basket entirely by cooking in glass. For other ranks, our catalog does not state the surface material, and this guide does not guess: check the exact listing and the manufacturer's materials page if coatings decide your purchase.",
+        "Two cautions keep this honest. First, PFAS-free is a claim about a coating, not a guarantee about every part of an appliance, and wording varies by brand; our PFAS explainer separates what is stated, what is implied and what is unknown. Second, ceramic and glass do not remove the need for gentle cleaning. Abrasive pads and metal tools damage ceramic coatings just as they damage traditional nonstick, and glass needs cooling before washing to avoid thermal shock. Material choice changes what you cook on, not whether you maintain it."
+      ],
+      "links": [
+        {
+          "label": "PFAS in air fryers, explained",
+          "href": "/pfas-in-air-fryers"
+        },
+        {
+          "label": "Best glass air fryer",
+          "href": "/guides/best-glass-air-fryer"
+        },
+        {
+          "label": "Best non-toxic air fryer",
+          "href": "/guides/best-non-toxic-air-fryer"
+        }
+      ]
+    },
+    {
+      "id": "ownership",
+      "eyebrow": "Ownership",
+      "title": "What owning each format really involves",
+      "paragraphs": [
+        "Basket models concentrate cleanup in a drawer and crisper plate, which is why they dominate this list: two parts in the sink, wiped cavity, done. The grease that matters hides under the crisper plate and around the heating area, and the routine that prevents smoke and stale smells is a gentle wash after fatty foods, not an aggressive scrub once a month. Window models add a seam that collects grease; dual-zone models double the baskets; oven-style models multiply interior surfaces, racks and door glass. None of that is a reason to avoid a format, but it should be priced into the decision before the box arrives.",
+        "Budget the whole station, not just the machine. A food thermometer is the difference between guessing and knowing for chicken and reheated leftovers. Model-approved liners or a fitted pan help with baking and sticky marinades, while unapproved parchment during preheat is a fire risk the manual will warn about. Replacement basket availability matters more in year two than any preset: widely sold model families, including several on this list, are simply easier to keep running. Finally, leave the ventilation clearance the manual asks for, and never run any of these machines pushed tight under low cabinets without checking heat clearance."
+      ],
+      "steps": [
+        {
+          "title": "Pick your lane",
+          "body": "Decide basket, dual-zone, glass, oven or mini from household and foods before comparing models."
+        },
+        {
+          "title": "Measure the counter",
+          "body": "Check depth, cabinet height, drawer swing and ventilation clearance against the exact model."
+        },
+        {
+          "title": "Check the surface",
+          "body": "If coatings matter, confirm the stated material on the listing; do not assume from the brand."
+        },
+        {
+          "title": "Read the cleaning routine",
+          "body": "Basket, window seam, glass cooling and oven cavity each add different weekly work."
+        },
+        {
+          "title": "Budget the station",
+          "body": "Add a thermometer, approved liners or pan, and check replacement basket availability."
+        }
+      ],
+      "links": [
+        {
+          "label": "Best way to clean an air fryer",
+          "href": "/guides/best-way-to-clean-air-fryer"
+        },
+        {
+          "label": "Best things to cook in an air fryer",
+          "href": "/guides/best-things-to-cook-in-air-fryer"
+        }
+      ]
+    },
+    {
+      "id": "what-changed",
+      "eyebrow": "2027 context",
+      "title": "What actually changed for 2027, and what did not",
+      "paragraphs": [
+        "Heading into 2027, the honest summary is evolution, not revolution. Glass vessels moved from novelty to a real lane, stacked dual-zone designs answered the width complaint, stainless and ceramic surfaces answered the coating question, and windows spread from premium models into mid-range baskets. What did not change is the physics: hot air, a heating element, and food that browns where air reaches a dry surface. Any 2027 claim that a preset, app or AI label repeals crowding should be read as marketing.",
+        "That is why this ranking rewards fit over novelty. A 2027 buyer is better served by the right-sized basket with a stated surface and washable parts than by the longest mode list in the wrong format. If you already own a machine from a previous year that fits your household and cleans easily, this list is not an argument to replace it; it is a map for when replacement or a first purchase is genuinely due. Spend the difference on a thermometer and better ingredients."
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "title": "Household fit",
+      "body": "Rank follows how many people you cook for and whether food fits in one loose layer, not advertised quarts alone."
+    },
+    {
+      "title": "Format lane",
+      "body": "Basket, dual-zone, glass, oven and mini routines differ daily; choose the lane before the model."
+    },
+    {
+      "title": "Stated surface material",
+      "body": "PFAS-free ceramic or glass is credited only where the catalog or listing states it; silence is reported, not filled."
+    },
+    {
+      "title": "Cleaning burden",
+      "body": "Removable parts, window seams, glass cooling and oven cavities are weighed as weekly work, not footnotes."
+    },
+    {
+      "title": "Counter reality",
+      "body": "Depth, cabinet height, drawer swing and ventilation clearance must fit the kitchen the machine will live in."
+    },
+    {
+      "title": "Verified specifications",
+      "body": "Capacity, modes and temperature are used only where stated; missing wattage, dimensions or warranty must be verified on the listing."
+    }
+  ],
+  "decisionRules": [
+    "Choose a wide six-quart basket if two to four people eat one main batch at a time.",
+    "Choose five quarts if one or two people cook most nights and storage matters.",
+    "Choose dual-zone only if two temperatures in one meal is a weekly pattern.",
+    "Choose glass if watching browning and avoiding coated baskets matter more than flat area.",
+    "Choose oven-style if toast, bake and broil share the appliance with air frying.",
+    "Choose a mini only for genuinely single portions, snacks and reheats.",
+    "Verify surface material, dimensions and warranty on the exact listing before ordering."
+  ],
+  "mistakes": [
+    "Buying by preset count or app features instead of basket fit.",
+    "Crowding food into a deep pile and blaming the machine for steaming.",
+    "Choosing dual-zone width without measuring the counter it must live on.",
+    "Assuming a coating is PFAS-free because the brand sells other PFAS-free models.",
+    "Skipping the wash under the crisper plate until the machine smokes.",
+    "Using unapproved liners during preheat or blocking ventilation clearance.",
+    "Replacing a well-fitting older machine only because a new model year exists."
+  ],
+  "faqs": [
+    {
+      "question": "Which air fryer is #1 for 2027?",
+      "answer": "Our #1 is the COSORI TurboBlaze 6-Qt, because its wide square basket fits two to four people in a loose layer, its cooking surface is stated as PFAS-free ceramic, and it avoids dual-drawer width. The Ninja AF141 at #2 is the better answer for one or two people."
+    },
+    {
+      "question": "What size air fryer do I need for a family of four?",
+      "answer": "Start with a wide six to 6.5-quart basket for one main batch, or a dual-zone model if a main and a side must cook at different temperatures and finish together. Judge one-layer surface and likely batch count, not quarts alone, and measure counter depth and cabinet height before ordering."
+    },
+    {
+      "question": "Is a dual-basket air fryer worth it?",
+      "answer": "Only if two foods at different temperatures is a weekly habit. Dual baskets divide capacity, so each side is narrower than a single drawer and wide foods feel crowded. Occasional main-and-side cooking is usually handled better by one wide basket and a short rest."
+    },
+    {
+      "question": "Are glass air fryers better than coated baskets?",
+      "answer": "Glass removes the coated-basket question and lets you watch browning, which is why the Crispi Pro and Crispi rank here. The trade-offs are weight, careful cooling before washing, and less flat cooking area than a square drawer of similar quarts."
+    },
+    {
+      "question": "Which air fryers here state a PFAS-free surface?",
+      "answer": "The COSORI TurboBlaze and COSORI Iconic state PFAS-free ceramic coatings in our catalog, and the COSORI Pro LE states a ceramic-coated surface. For other ranks the surface is not stated in our catalog, so verify on the exact listing and read our PFAS explainer for what the wording does and does not cover."
+    },
+    {
+      "question": "Do I need an air fryer with a window?",
+      "answer": "A window helps when colour changes fast, such as reheating pizza, breaded foods and pastries, because you check without losing heat. The cost is a seam that collects grease and needs wiping. Ranks 4, 12 and 17 are the window options in this list."
+    },
+    {
+      "question": "What is the best air fryer for one person?",
+      "answer": "The COSORI Lite 2.1-Qt at #15 and the Chefman 2-Qt mini at #16 are sized honestly for single portions, snacks and reheats. If you sometimes cook for two, step up to the five-quart Ninja AF141 at #2 instead of running two batches."
+    },
+    {
+      "question": "How do I stop my air fryer smoking or smelling?",
+      "answer": "Wash the basket and crisper plate after fatty foods, clean under the plate where grease hides, and wipe the cavity and heating area only as the manual permits, unplugged and cool. Smoke usually means residue near the heater or an overfilled fat area, not a defective machine."
+    },
+    {
+      "question": "Are oven-style air fryers better than baskets?",
+      "answer": "Oven-style models such as ranks 13 and 19 toast, bake and broil as well as air fry, and suit batch cooking. Baskets preheat faster for small portions and concentrate cleanup in two parts. Choose by the meals you cook weekly, not by cavity quarts."
+    },
+    {
+      "question": "Did you lab-test these twenty air fryers?",
+      "answer": "No, and we say so plainly. This ranking is research-based from catalog-stated capacity, format and surface facts, screened from 134 catalog listings, as explained in our methodology. Prices, ratings and test scores are not invented here."
+    }
+  ]
+}
 ];
