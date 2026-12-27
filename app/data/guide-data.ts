@@ -1,6 +1,7 @@
 import { airFryerGuideAdditions } from "./air-fryer-guide-additions";
 import { smallApplianceGuideAdditions } from "./small-appliance-guide-additions";
 import { kitchenGuideAdditions } from "./kitchen-guide-additions";
+import { listicleGuides } from "./listicle-guides";
 import { getListingCounts } from "./catalog";
 import { guideLeadImage } from "./guide-helpers";
 import type { CategorySlug } from "./site-data";
@@ -3623,6 +3624,7 @@ export const guides: Guide[] = [
   ...airFryerGuideAdditions,
   ...smallApplianceGuideAdditions,
   ...kitchenGuideAdditions,
+  ...listicleGuides,
 ].map(withPublishedCounts).map(withAmazonImage);
 
 export const getGuide = (slug: string) =>
