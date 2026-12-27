@@ -52,6 +52,7 @@ export default function AboutPage() {
       name: "Saahil",
       jobTitle: "Founder of CounterCrave",
       url: "https://countercrave.com/about",
+      image: "https://countercrave.com/author-saahil.jpg",
       sameAs: ["https://www.linkedin.com/in/sahildigitalmarketing"],
       description:
         "Saahil is the founder of CounterCrave. He researches and compares kitchen appliances — air fryers, blenders, coffee makers and more — so buyers can pick the model that fits their cooking, space and budget.",
@@ -61,6 +62,7 @@ export default function AboutPage() {
       "@type": "Person",
       name: "Navjeet Kamboj",
       url: "https://countercrave.com/about",
+      image: "https://countercrave.com/author-navjeet-kamboj.jpg",
       sameAs: ["https://in.linkedin.com/in/navjeet-kamboj", "https://www.instagram.com/jeet_7.7/"],
       description: "Navjeet Kamboj is an author at CounterCrave.",
     },
@@ -103,21 +105,29 @@ export default function AboutPage() {
               <h2>The people behind CounterCrave.</h2>
             </div>
           </div>
-          <div className="page-prose">
-            <div>
-              <h3>Saahil</h3>
-              <p>Saahil is the founder of CounterCrave. He researches and compares kitchen appliances — air fryers, blenders, coffee makers and more — so buyers can pick the model that fits their cooking, space and budget.</p>
-              <p>
-                <a href="https://www.linkedin.com/in/sahildigitalmarketing" target="_blank" rel="noopener">Saahil on LinkedIn</a>
-              </p>
-            </div>
-            <div>
-              <h3>Navjeet Kamboj</h3>
-              <p>Navjeet Kamboj is an author at CounterCrave.</p>
-              <p>
-                <a href="https://in.linkedin.com/in/navjeet-kamboj" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/jeet_7.7/" target="_blank" rel="noopener">Instagram</a>
-              </p>
-            </div>
+          <div className="author-cards">
+            <article className="author-card">
+              <img className="author-card-photo" src="/author-saahil.jpg" alt="Saahil, founder of CounterCrave" width={112} height={112} loading="lazy" decoding="async" />
+              <div>
+                <h3>Saahil</h3>
+                <p className="author-card-role">Founder of CounterCrave</p>
+                <p>Saahil is the founder of CounterCrave. He researches and compares kitchen appliances — air fryers, blenders, coffee makers and more — so buyers can pick the model that fits their cooking, space and budget.</p>
+                <p className="author-card-links">
+                  <a className="author-verified" href="https://www.linkedin.com/in/sahildigitalmarketing" target="_blank" rel="noopener" aria-label="Saahil on LinkedIn — author profile verified via LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 1.8 14.5 4l3.3-.3.9 3.2 3 1.4-1.2 3.1 1.2 3.1-3 1.4-.9 3.2-3.3-.3L12 21.2 9.5 19l-3.3.3-.9-3.2-3-1.4L3.5 11.6 2.3 8.5l3-1.4.9-3.2 3.3.3z"/><path fill="#fff" d="m10.6 15.6-2.7-2.7 1.3-1.3 1.4 1.4 4.2-4.2 1.3 1.3z"/></svg>Profile verified via LinkedIn</a> · <a href="https://www.linkedin.com/in/sahildigitalmarketing" target="_blank" rel="noopener">LinkedIn</a> · <Link href="/methodology">How we research</Link>
+                </p>
+              </div>
+            </article>
+            <article className="author-card">
+              <img className="author-card-photo" src="/author-navjeet-kamboj.jpg" alt="Navjeet Kamboj, author at CounterCrave" width={112} height={112} loading="lazy" decoding="async" />
+              <div>
+                <h3>Navjeet Kamboj</h3>
+                <p className="author-card-role">Author at CounterCrave</p>
+                <p>Navjeet Kamboj is an author at CounterCrave.</p>
+                <p className="author-card-links">
+                  <a className="author-verified" href="https://in.linkedin.com/in/navjeet-kamboj" target="_blank" rel="noopener" aria-label="Navjeet Kamboj on LinkedIn — author profile verified via LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 1.8 14.5 4l3.3-.3.9 3.2 3 1.4-1.2 3.1 1.2 3.1-3 1.4-.9 3.2-3.3-.3L12 21.2 9.5 19l-3.3.3-.9-3.2-3-1.4L3.5 11.6 2.3 8.5l3-1.4.9-3.2 3.3.3z"/><path fill="#fff" d="m10.6 15.6-2.7-2.7 1.3-1.3 1.4 1.4 4.2-4.2 1.3 1.3z"/></svg>Profile verified via LinkedIn</a> · <a href="https://in.linkedin.com/in/navjeet-kamboj" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/jeet_7.7/" target="_blank" rel="noopener">Instagram</a>
+                </p>
+              </div>
+            </article>
           </div>
         </div>
       </section>

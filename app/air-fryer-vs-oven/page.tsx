@@ -144,7 +144,7 @@ export default function AirFryerVsOvenPage() {
     image: [lead.image],
     dateModified: "2026-12-27",
     datePublished: "2026-12-27",
-    author: { "@type": "Person", name: "Saahil", jobTitle: "Founder of CounterCrave", url: "https://countercrave.com/about", sameAs: ["https://www.linkedin.com/in/sahildigitalmarketing"] },
+    author: { "@type": "Person", name: "Saahil", jobTitle: "Founder of CounterCrave", url: "https://countercrave.com/about", image: "https://countercrave.com/author-saahil.jpg", sameAs: ["https://www.linkedin.com/in/sahildigitalmarketing"] },
     publisher: { "@type": "Organization", name: "CounterCrave" },
     mainEntityOfPage: "https://countercrave.com/air-fryer-vs-oven",
   };
@@ -178,8 +178,8 @@ export default function AirFryerVsOvenPage() {
               An air fryer is a small, fast convection oven — the difference is chamber size and fan speed, not a different kind of heat. That one fact settles most of the argument: the basket crisps small batches hardest, the toaster oven handles flat foods and toast, and the full oven wins the moment the meal gets big. Here is how to choose by the meals you actually cook.
             </p>
             <div className="author-line">
-              <span className="author-avatar" aria-hidden="true">S</span>
-              <span><strong>Saahil</strong><br />Founder of CounterCrave — researches and compares kitchen appliances to help buyers choose</span>
+              <img className="author-avatar author-avatar-photo" src="/author-saahil.jpg" alt="Saahil, founder of CounterCrave" width={44} height={44} loading="lazy" decoding="async" />
+              <span><strong>Saahil</strong><br />Founder of CounterCrave — researches and compares kitchen appliances to help buyers choose · <a className="author-verified" href="https://www.linkedin.com/in/sahildigitalmarketing" target="_blank" rel="noopener" aria-label="Saahil on LinkedIn — author profile verified via LinkedIn"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 1.8 14.5 4l3.3-.3.9 3.2 3 1.4-1.2 3.1 1.2 3.1-3 1.4-.9 3.2-3.3-.3L12 21.2 9.5 19l-3.3.3-.9-3.2-3-1.4L3.5 11.6 2.3 8.5l3-1.4.9-3.2 3.3.3z"/><path fill="#fff" d="m10.6 15.6-2.7-2.7 1.3-1.3 1.4 1.4 4.2-4.2 1.3 1.3z"/></svg>Profile verified via LinkedIn</a></span>
             </div>
             <div className="button-row">
               <Link href="/guides/best-air-fryers-2026" className="button">Best air fryers overall</Link>
