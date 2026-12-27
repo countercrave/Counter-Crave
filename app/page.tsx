@@ -133,6 +133,10 @@ const byNeedGuides = byNeedSlugs
   .map((slug) => guides.find((guide) => guide.slug === slug))
   .filter((guide): guide is (typeof guides)[number] => Boolean(guide));
 
+const latestGuides = [...guides]
+  .sort((a, b) => new Date(b.updated).getTime() - new Date(a.updated).getTime())
+  .slice(0, 4);
+
 const totalFaqs = guides.reduce((sum, guide) => sum + (guide.faqs?.length ?? 0), 0);
 
 export default function Home() {
@@ -349,6 +353,21 @@ export default function Home() {
             <Link href="#finder" className="button">Find my match</Link>
             <Link href="/guides" className="button button-secondary">Browse all guides</Link>
             <Link href="/recipes" className="text-link">Dinner ideas <span aria-hidden="true">→</span></Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-tint" id="latest">
+        <div className="shell">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow">Latest articles</span>
+              <h2>Fresh from the CounterCrave desk.</h2>
+            </div>
+            <p>Our newest and most recently updated guides, so you always start with the current picks.</p>
+          </div>
+          <div className="guide-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))" }}>
+            {latestGuides.map((guide) => <GuideCard guide={guide} showDate key={guide.slug} />)}
           </div>
         </div>
       </section>

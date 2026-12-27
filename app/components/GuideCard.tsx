@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Guide } from "../data/guide-data";
 import { guideLabel, guideLeadImage } from "../data/guide-helpers";
 
-export function GuideCard({ guide, compact = false }: { guide: Guide; compact?: boolean }) {
+export function GuideCard({ guide, compact = false, showDate = false }: { guide: Guide; compact?: boolean; showDate?: boolean }) {
   const lead = guideLeadImage(guide);
   return (
     <article className={`guide-card${compact ? " guide-card-compact" : ""}`}>
@@ -16,7 +16,7 @@ export function GuideCard({ guide, compact = false }: { guide: Guide; compact?: 
         <h3><Link href={`/guides/${guide.slug}`}>{guide.title}</Link></h3>
         {!compact && <p>{guide.description}</p>}
         <div className="guide-card-meta">
-          <span>{lead.count ? `${lead.count} models compared` : guide.readTime}</span>
+          <span>{showDate ? `Updated ${guide.updated}` : lead.count ? `${lead.count} models compared` : guide.readTime}</span>
           <Link href={`/guides/${guide.slug}`} className="text-link">Read the guide <span aria-hidden="true">→</span></Link>
         </div>
       </div>
