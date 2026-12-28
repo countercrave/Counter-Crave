@@ -87,7 +87,7 @@ export function KitchenFinder({ products }: { products: Record<string, FinderPro
       if (household === "1") {
         return {
           label: "Best personal smoothie fit",
-          productKey: "nutribullet-pro",
+          productKey: "nutribullet-ultra",
           reason: "One cup handles blending, drinking and quick cleanup without a family-size pitcher.",
           guide: "/guides/best-small-blender-for-smoothies",
         };

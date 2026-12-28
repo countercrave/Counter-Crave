@@ -104,7 +104,7 @@ const finderAsins: Record<string, string> = {
   "cosori-turboblaze": "B0C33CHG99",
   "ninja-af141": "B0CSZ7WBYW",
   "ninja-dz401": "B096X9LGJ1",
-  "nutribullet-pro": "B0GS4Z9QXP",
+  "nutribullet-ultra": "B0CBWD3PN7",
   "ninja-bn701": "B0855B5Z6F",
   "braun-multiquick-7": "B085FRKBMF",
   "ninja-bn801": "B08559K7CN",

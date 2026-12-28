@@ -1909,12 +1909,12 @@ const coreGuides: Guide[] = [
     image:
       "https://m.media-amazon.com/images/I/71k1RTjfAhL._AC_SL1500_.jpg",
     imageAlt: "Real Hamilton Beach Power Elite inexpensive blender",
-    updated: "December 11, 2026",
-    updatedIso: "2026-12-11",
+    updated: "December 28, 2026",
+    updatedIso: "2026-12-28",
     readTime: "18 min read",
     verdict: "The Hamilton Beach Power Elite is the sensible budget floor for occasional basic blending.",
     verdictReason:
-      "Its glass jar and Wave~Action system suit shakes, sauces and smoothies with enough liquid. Spend more on the Ninja BN701 when hard frozen ingredients are a frequent job rather than an occasional exception.",
+      "Its glass jar and Wave~Action system suit shakes, sauces and smoothies with enough liquid. Spend more on the Ninja BN701 when hard frozen ingredients are a frequent job rather than an occasional exception. Safety update (28 December 2026): we have removed the nutribullet Pro 900 and the older nutribullet 600 series from our recommendations. On 10 December 2026 the U.S. Consumer Product Safety Commission announced recall 27-122 covering Nutribullet 600 and 900 series personal blenders: when a cup rim is damaged, the blender can over-pressurize and forcibly separate, posing burn and laceration hazards. If you own one, inspect every cup rim for indentations or notches, stop using any damaged cup, and register for a free replacement cup through the recall program (source: CPSC recall 27-122, cpsc.gov). The Pro 900 was also discontinued by nutribullet in autumn 2026, so we no longer recommend buying it new.",
     intro: [
       "The best inexpensive blender is not a premium machine at a miracle price. It is a modest blender whose limitations are predictable. Soft fruit, yogurt, protein powder, milkshakes and loose sauces are reasonable jobs. Daily frozen smoothie bowls, nut butter and perfectly pulverized berry seeds are not.",
       "Budget shoppers get better results by changing technique before chasing a larger wattage claim: add liquid first, cut frozen fruit smaller, avoid overfilling and pause to redistribute ingredients safely. The goal of this guide is a machine that does useful work without pretending it can replace a high-performance blender.",
@@ -1941,7 +1941,7 @@ const coreGuides: Guide[] = [
       {
         "bullets": [
           "Peak watts are short bursts; continuous watts are the useful comparison, and they are often not stated.",
-          "Power Elite: 700 peak watts. Oster Pro 1200: 1,200 peak watts. BN701: 1,400 peak watts. magic bullet: 250 watts. nutribullet Pro: 900 watts.",
+          "Power Elite: 700 peak watts. Oster Pro 1200: 1,200 peak watts. BN701: 1,400 peak watts. magic bullet: 250 watts. nutribullet Turbo: 1000 watts.",
           "A jar that circulates ingredients beats a stronger motor in a jar that does not.",
           "Check the drive coupling and replacement-part availability in the listing before buying."
         ],
@@ -1964,7 +1964,7 @@ const coreGuides: Guide[] = [
         "id": "glass-vs-plastic",
         "paragraphs": [
           "Glass is the budget buyer's friend for one reason: it resists odors, staining, and scratching, so a jar that blends tomato sauce on Monday does not smell of it on Friday. The Power Elite's 40-ounce glass jar and the Oster Pro 1200's 6-cup glass jar both offer that advantage, and a glass jar pours two glasses without clouding. The cost is weight and breakage risk: a full glass jar is heavy, the handle and pouring angle matter more when the jar is full, and a dropped jar is a broken jar. Households with small children or slippery counters should weigh that honestly.",
-          "Plastic is lighter, shatter-resistant, and easier to lift when full, but it can scratch, cloud, and hold odors over time. Food-contact plastic should be labeled BPA-free, and the listing should say so — if it does not, verify before buying. In the end, jar geometry, fit, and replacement availability matter more than a universal material winner. A glass jar whose lid or gasket cannot be replaced is a worse bargain than a plastic jar whose parts are stocked for years, and a personal cup system such as the nutribullet Pro suits a solo routine better than any full-size jar, glass or plastic."
+          "Plastic is lighter, shatter-resistant, and easier to lift when full, but it can scratch, cloud, and hold odors over time. Food-contact plastic should be labeled BPA-free, and the listing should say so — if it does not, verify before buying. In the end, jar geometry, fit, and replacement availability matter more than a universal material winner. A glass jar whose lid or gasket cannot be replaced is a worse bargain than a plastic jar whose parts are stocked for years, and a personal cup system such as the nutribullet Turbo suits a solo routine better than any full-size jar, glass or plastic."
         ],
         "title": "Glass or plastic at the budget end"
       },
@@ -2061,7 +2061,7 @@ const coreGuides: Guide[] = [
         "eyebrow": "Who it fits",
         "id": "who-for",
         "paragraphs": [
-          "Buy budget when the job list is soft and occasional: morning shakes, protein powder, milkshakes, sauces, and dressings, a few times a week. The Power Elite is the sensible floor for that household — a proper 40-ounce glass jar at the lowest sensible spend. The Oster Pro 1200 suits the value seeker who also wants a personal cup for the commute or the gym, and who accepts more parts to store. A personal system such as the nutribullet Pro, at 900 watts with a twist-to-blend cup workflow, suits a solo drinker who blends one serving and wants fewer transfers; the magic bullet suits the smallest jobs in the smallest footprint.",
+          "Buy budget when the job list is soft and occasional: morning shakes, protein powder, milkshakes, sauces, and dressings, a few times a week. The Power Elite is the sensible floor for that household — a proper 40-ounce glass jar at the lowest sensible spend. The Oster Pro 1200 suits the value seeker who also wants a personal cup for the commute or the gym, and who accepts more parts to store. A personal system such as the nutribullet Turbo, at 1000 watts with a blend-in-the-cup workflow, suits a solo drinker who blends one serving and wants fewer transfers; the magic bullet suits the smallest jobs in the smallest footprint.",
           "Stretch when hard frozen ingredients, fibrous greens, or thick mixtures are regular tasks, or when dependable texture several times a week is the point. The BN701 is the stretch that makes sense: a stronger full-size system is better value than a budget machine replaced after a year of stalling. Stretch further, to a premium variable-speed machine such as the Vitamix E310, only when silky textures, manual control, and frequent use justify the spend — and only after checking that its 48-ounce container and height fit your cabinets. A bargain that stalls every morning is the most expensive blender you can buy."
         ],
         "title": "Who should buy budget — and who should stretch"
@@ -2162,34 +2162,34 @@ const coreGuides: Guide[] = [
         "question": "Can an inexpensive blender make nut butter?"
       },
       {
-        "answer": "For one daily serving of soft-fruit shakes, a personal system such as the nutribullet Pro can suit better, with fewer transfers and less washing. For family batches, sauces, or soups, a full-size jar is the better buy. The magic bullet, at 250 watts, suits very small jobs only — frozen fruit and ice are beyond its honest range.",
+        "answer": "For one daily serving of soft-fruit shakes, a personal system such as the nutribullet Turbo can suit better, with fewer transfers and less washing. For family batches, sauces, or soups, a full-size jar is the better buy. The magic bullet, at 250 watts, suits very small jobs only — frozen fruit and ice are beyond its honest range.",
         "question": "Should I buy a personal blender instead of a full-size budget blender?"
       }
     ],
   },
   {
     slug: "best-small-blender-for-smoothies",
-    updated: "December 27, 2026",
-    updatedIso: "2026-12-27",
+    updated: "December 28, 2026",
+    updatedIso: "2026-12-28",
     title: "Best Small Blender for Smoothies: Personal Cups That Stay Easy",
     category: "blenders",
     eyebrow: "Personal blender guide",
     description:
       "A small smoothie blender should reduce steps from ingredients to drinking cup—not create a tiny jar that stalls on every frozen berry.",
     image:
-      "https://m.media-amazon.com/images/I/41J8iw-NxzL._AC_SL1000_.jpg",
-    imageAlt: "Real nutribullet Pro 900 small personal blender",
+      "https://m.media-amazon.com/images/I/51C0+LNgbpL._AC_SL1500_.jpg",
+    imageAlt: "Real nutribullet Ultra small personal blender",
     readTime: "12 min read",
-    verdict: "The nutribullet Pro 900 is the best simple small blender for daily smoothies.",
+    verdict: "The nutribullet Ultra is the best simple small blender for daily smoothies.",
     verdictReason:
-      "Its twist-to-blend cup workflow is fast, compact and easy to understand. Choose a portable cordless model only when blending away from an outlet is a genuine need; countertop personal blenders are usually stronger and simpler at home.",
+      "Its 1200-watt personal-cup workflow is fast, compact and easy to understand. Choose a portable cordless model only when blending away from an outlet is a genuine need; countertop personal blenders are usually stronger and simpler at home. Safety update (28 December 2026): we have removed the nutribullet Pro 900 and the older nutribullet 600 series from our recommendations. On 10 December 2026 the U.S. Consumer Product Safety Commission announced recall 27-122 covering Nutribullet 600 and 900 series personal blenders: when a cup rim is damaged, the blender can over-pressurize and forcibly separate, posing burn and laceration hazards. If you own one, inspect every cup rim for indentations or notches, stop using any damaged cup, and register for a free replacement cup through the recall program (source: CPSC recall 27-122, cpsc.gov). The Pro 900 was also discontinued by nutribullet in autumn 2026, so we no longer recommend buying it new.",
     intro: [
       "Small blenders are valuable because they remove friction. You blend in the cup, swap the blade for a lid and wash fewer parts. The tradeoff is a narrower vessel that depends heavily on correct ingredient order and enough liquid to keep the mixture circulating.",
       "For a daily smoothie, simplicity matters more than a collection of modes. A secure cup, available replacement blades and a motor strong enough for your normal frozen fruit create a better routine than a fashionable cordless design that spends most of its life charging beside the sink.",
     ],
     picks: [
       {
-        productId: "nutribullet-pro",
+        productId: "nutribullet-ultra",
         award: "Best small smoothie blender",
         reason:
           "It gives a single-serve routine enough power for common frozen fruit and greens while staying compact and mechanically simple.",
@@ -2246,9 +2246,9 @@ const coreGuides: Guide[] = [
     ],
     faqs: [
       {
-        question: "Is 900 watts enough for smoothies?",
+        question: "Is 1200 watts enough for smoothies?",
         answer:
-          "For common single-serve smoothies with liquid and reasonably sized frozen fruit, 900 watts can be a practical level. Ingredient order, cup loading and blade condition still matter.",
+          "For common single-serve smoothies with liquid and reasonably sized frozen fruit, 1200 watts is a practical level with headroom to spare. Ingredient order, cup loading and blade condition still matter.",
       },
       {
         question: "Can a small blender handle leafy greens?",
@@ -2276,7 +2276,7 @@ const coreGuides: Guide[] = [
         "eyebrow": "Merged guide",
         "title": "Fruit smoothies in a small blender",
         "paragraphs": [
-              "The nutribullet Pro 900 is best for one fruit smoothie; the Ninja BN701 is better for family batches.",
+              "The nutribullet Ultra is best for one fruit smoothie; the Ninja BN701 is better for family batches.",
               "Fruit smoothies range from easy banana and yogurt to stubborn mixtures of frozen mango, berry seeds, apple skin and fibrous pineapple. The right blender depends on the hardest regular fruit and the number of people drinking, not on a generic smoothie label."
         ],
         "bullets": [
@@ -2296,11 +2296,11 @@ const coreGuides: Guide[] = [
     "description": "The best portable blenders for smoothies in 2027, compared on vessel size, detachable cups, charging and realistic frozen-fruit ability for the gym, office and travel.",
     "image": "https://m.media-amazon.com/images/I/71mq2bihOPL._AC_SL1500_.jpg",
     "imageAlt": "Ninja Blast BC151 portable blender with 18-oz vessel, our lightweight cordless smoothie pick",
-    "updated": "December 27, 2026",
-    "updatedIso": "2026-12-27",
+    "updated": "December 28, 2026",
+    "updatedIso": "2026-12-28",
     "readTime": "15 min read",
     "verdict": "Choose the Ninja Blast Max for the most capable cordless cup, or the smaller Ninja Blast when weight and simplicity matter more.",
-    "verdictReason": "The Blast Max adds a larger 22-oz detachable vessel and three Auto-iQ programs for a full-size smoothie on the move. The original 18-oz Blast is the lighter, simpler carry. If every smoothie starts at home, skip cordless entirely: a corded personal blender plus a bottle blends stronger and never needs charging.",
+    "verdictReason": "The Blast Max adds a larger 22-oz detachable vessel and three Auto-iQ programs for a full-size smoothie on the move. The original 18-oz Blast is the lighter, simpler carry. If every smoothie starts at home, skip cordless entirely: a corded personal blender plus a bottle blends stronger and never needs charging. Safety update (28 December 2026): we have removed the nutribullet Pro 900 and the older nutribullet 600 series from our recommendations. On 10 December 2026 the U.S. Consumer Product Safety Commission announced recall 27-122 covering Nutribullet 600 and 900 series personal blenders: when a cup rim is damaged, the blender can over-pressurize and forcibly separate, posing burn and laceration hazards. If you own one, inspect every cup rim for indentations or notches, stop using any damaged cup, and register for a free replacement cup through the recall program (source: CPSC recall 27-122, cpsc.gov). The Pro 900 was also discontinued by nutribullet in autumn 2026, so we no longer recommend buying it new.",
     "intro": [
       "A portable blender is a compromise appliance: part blender, part bottle and part rechargeable device. The best model is the one whose compromise matches the trip. A detachable vessel helps when the finished drink must be lighter than the machine that made it; a simple USB-rechargeable base matters when you travel with one cable; and an 18-oz cup that fits a bag or cup holder can beat a bigger vessel you leave at home.",
       "Battery marketing should not distract from loading technique. Cordless blenders need enough liquid, smaller frozen pieces and space for ingredients to move, because a battery motor cannot brute-force a packed cup the way a countertop machine can. Most disappointing portable-blender smoothies are loading failures, not product failures, and this guide spends as much time on technique as on the picks for that reason.",
@@ -2321,9 +2321,9 @@ const coreGuides: Guide[] = [
         "watchout": "You still need to transport or store the motor if blending happens away from home, dense frozen blends need smaller pieces and more liquid, and battery state is one more thing to manage."
       },
       {
-        "productId": "nutribullet-pro",
+        "productId": "nutribullet-ultra",
         "award": "Best non-cordless reality check",
-        "reason": "For smoothies blended before leaving home, a 900-watt corded personal blender is usually faster, stronger and easier to keep ready, because it never needs charging. Blend, swap to a drinking lid or pour into an insulated bottle, rinse the cup, and the routine is done. Most readers who think they want portable actually want this.",
+        "reason": "For smoothies blended before leaving home, a 1200-watt corded personal blender is usually faster, stronger and easier to keep ready, because it never needs charging. Blend, swap to a drinking lid or pour into an insulated bottle, rinse the cup, and the routine is done. Most readers who think they want portable actually want this.",
         "watchout": "It cannot blend at the office, trail or car without an outlet, so it only works when the finished drink travels, not the ingredients."
       }
     ],
@@ -2349,7 +2349,7 @@ const coreGuides: Guide[] = [
         "eyebrow": "Compare",
         "title": "Blast vs Blast Max vs corded, on catalog-stated specs",
         "paragraphs": [
-          "The two cordless picks differ in vessel size and what you carry after blending. The 18-oz Blast blends and travels as one unit, which keeps it compact and simple. The 22-oz Blast Max detaches, so the carried cup is lighter and the serving is bigger, at the cost of storing or transporting the motor base separately. The corded pick removes the battery question entirely and brings 900 watts to frozen ingredients.",
+          "The two cordless picks differ in vessel size and what you carry after blending. The 18-oz Blast blends and travels as one unit, which keeps it compact and simple. The 22-oz Blast Max detaches, so the carried cup is lighter and the serving is bigger, at the cost of storing or transporting the motor base separately. The corded pick removes the battery question entirely and brings 1200 watts to frozen ingredients.",
           "Notice what the table does not claim: blends per charge, exact weight and ice-crushing ratings. Those figures vary by recipe, bundle and listing, and our catalog record does not fix them, so verify them on the live listing and in the manual rather than trusting a round number in any guide, including this one."
         ],
         "table": {
@@ -2377,9 +2377,9 @@ const coreGuides: Guide[] = [
               "Full-size smoothie blended away from home"
             ],
             [
-              "nutribullet Pro 900",
+              "nutribullet Ultra",
               "Personal cups",
-              "900 watts, corded",
+              "1200 watts, corded",
               "Cup or separate bottle",
               "Blend at home, carry the finished drink"
             ]
@@ -2447,7 +2447,7 @@ const coreGuides: Guide[] = [
         "paragraphs": [
           "Choose the Ninja Blast if carry weight and simplicity lead: one 18-oz serving, blended and drunk from the same vessel, charged over USB, with nothing to detach or store separately. It is the commuter and gym-bag pick. Skip it if your smoothies are large, very thick or packed with ice, because its smaller motor will make you work for every blend.",
           "Choose the Ninja Blast Max if you want the fullest cordless serving and the lightest carry after blending. The 22-oz detachable vessel and Auto-iQ programs make it the most capable portable system here, suited to office fridges and post-training shakes blended on site. Skip it if storing the motor separately annoys you, or if most blending actually happens at home.",
-          "Choose the nutribullet Pro 900, and skip cordless entirely, if smoothies start in your kitchen. Nine hundred corded watts, no charging, one cup to rinse and a separate bottle for the commute is the stronger, simpler system for that routine, and it handles frozen fruit and nut butter with headroom no battery cup matches.",
+          "Choose the nutribullet Ultra, and skip cordless entirely, if smoothies start in your kitchen. Twelve hundred corded watts, no charging, one cup to rinse and a separate bottle for the commute is the stronger, simpler system for that routine, and it handles frozen fruit and nut butter with headroom no battery cup matches.",
           "In 2027, portable blenders are good enough that the decision is about routine, not capability. Match the vessel to where blending truly happens, load it with enough liquid and small frozen pieces, rinse it promptly, and any of these three will make the habit easy to keep."
         ],
         "links": [
@@ -2744,16 +2744,16 @@ const coreGuides: Guide[] = [
     image:
       "https://images-na.ssl-images-amazon.com/images/P/B00XHXN54K.01.LZZZZZZZ.jpg",
     imageAlt: "Real Oster Pro 1200 affordable blender",
-    updated: "December 10, 2026",
-    updatedIso: "2026-12-10",
+    updated: "December 28, 2026",
+    updatedIso: "2026-12-28",
     readTime: "18 min read",
     verdict: "The Oster Pro 1200 is the best affordable all-round package; choose the Ninja BN701 for frequent frozen blending.",
     verdictReason:
-      "Oster combines a glass pitcher, personal cup and useful controls at a value-oriented level. The Ninja costs more but makes sense when large frozen batches are the reason you are buying a blender.",
+      "Oster combines a glass pitcher, personal cup and useful controls at a value-oriented level. The Ninja costs more but makes sense when large frozen batches are the reason you are buying a blender. Safety update (28 December 2026): we have removed the nutribullet Pro 900 and the older nutribullet 600 series from our recommendations. On 10 December 2026 the U.S. Consumer Product Safety Commission announced recall 27-122 covering Nutribullet 600 and 900 series personal blenders: when a cup rim is damaged, the blender can over-pressurize and forcibly separate, posing burn and laceration hazards. If you own one, inspect every cup rim for indentations or notches, stop using any damaged cup, and register for a free replacement cup through the recall program (source: CPSC recall 27-122, cpsc.gov). The Pro 900 was also discontinued by nutribullet in autumn 2026, so we no longer recommend buying it new.",
     intro: [
       "Affordable should describe the cost per useful job, not only the checkout total. A slightly more expensive blender can be cheaper over time when it handles frozen fruit without repeated stops, includes the cup you would otherwise buy separately and has replacement parts that keep the system usable.",
       "This guide sits above the absolute budget floor. It is for households that blend several times a week and want credible frozen-drink performance, useful controls or a hybrid jar system without moving into premium high-performance pricing.",
-      "An affordable blender earns its place by handling the jobs you repeat, not by imitating a premium machine. For most households that means smoothies with frozen fruit, sauces, shakes, and occasional batches for more than one person. The picks take different routes to value: the Oster Pro 1200 combines a 6-cup glass jar with a personal cup, the Ninja Professional Plus BN701 uses a large 72-ounce pitcher, and the nutribullet Pro keeps everything in a compact personal cup. Matching container, controls, and cleaning habits matters more than chasing wattage.",
+      "An affordable blender earns its place by handling the jobs you repeat, not by imitating a premium machine. For most households that means smoothies with frozen fruit, sauces, shakes, and occasional batches for more than one person. The picks take different routes to value: the Oster Pro 1200 combines a 6-cup glass jar with a personal cup, the Ninja Professional Plus BN701 uses a large 72-ounce pitcher, and the nutribullet Turbo keeps everything in a compact personal cup. Matching container, controls, and cleaning habits matters more than chasing wattage.",
       "An inexpensive blender that is awkward to wash, too small for your recipe, or too large for one serving quickly stops being a bargain. A pitcher is efficient for a family but wasteful for one small smoothie; a personal blender is fast for a drink to go, but wrong for hot soup or a shared batch. The guidance below compares sizing, materials, controls, care, safety, and replacement parts so you can judge total usefulness, not a headline specification. Price alone also says little about whether the blender will still suit your routine after the first month of breakfasts, sauces, and washing up."
     ],
     contentSections: [
@@ -2763,7 +2763,7 @@ const coreGuides: Guide[] = [
         "title": "Start with the container, not the motor",
         "paragraphs": [
           "Container capacity decides how a blender fits daily routines. The Oster Pro 1200 is a hybrid: its 6-cup glass jar suits shared smoothies, while its personal cup covers a single drink without dirtying the pitcher. That helps if you alternate solo breakfasts and weekend batches, but more parts mean more washing and storage. Exact dimensions and full cup count are not stated — verify listing/manual before assuming cabinet or counter fit.",
-          "The Ninja Professional Plus BN701 uses a 72-ounce pitcher with a 64-ounce maximum liquid capacity, making it the clearest choice for family smoothies or several servings at once. That size works against small batches, which may circulate less efficiently and still leave a large pitcher to wash. The nutribullet Pro uses personal cups — a 32-ounce cup is shown in the catalog card — with a compact base, so judge it by your usual single serving, not family needs."
+          "The Ninja Professional Plus BN701 uses a 72-ounce pitcher with a 64-ounce maximum liquid capacity, making it the clearest choice for family smoothies or several servings at once. That size works against small batches, which may circulate less efficiently and still leave a large pitcher to wash. The nutribullet Turbo uses personal cups — 32-ounce and 24-ounce cups are shown in the catalog card — with a compact base, so judge it by your usual single serving, not family needs."
         ],
         "bullets": [
           "Choose a pitcher if you regularly make drinks or sauces for two or more people.",
@@ -2784,7 +2784,7 @@ const coreGuides: Guide[] = [
         "title": "Glass jar versus personal-cup convenience",
         "paragraphs": [
           "Jar material affects handling and cleaning. The Oster Pro 1200 glass pitcher suits buyers who want a traditional, substantial countertop container, and it makes the hybrid feel like a full kitchen appliance. The compromise is two container systems — glass jar plus to-go cup — to wash and store. Replacement jar or cup availability for the exact configuration is not stated — verify listing/manual.",
-          "Personal cups take the opposite approach: with the nutribullet Pro, you drink from the cup you blend in, reducing transfers and washing, without turning it into a general-purpose pitcher blender. The Ninja BN701 uses a full-size Total Crushing pitcher with dishwasher-safe removable parts for larger recipes. Confirm container material, lid style, and replacement availability in the current listing rather than assuming every version is identical. That check is especially important for affordable models, where a familiar product name may cover different cups, lids, or included accessories across listings."
+          "Personal cups take the opposite approach: with the nutribullet Turbo, you drink from the cup you blend in, reducing transfers and washing, without turning it into a general-purpose pitcher blender. The Ninja BN701 uses a full-size Total Crushing pitcher with dishwasher-safe removable parts for larger recipes. Confirm container material, lid style, and replacement availability in the current listing rather than assuming every version is identical. That check is especially important for affordable models, where a familiar product name may cover different cups, lids, or included accessories across listings."
         ],
         "table": {
           "caption": "Feature comparison for the three affordable blender picks, using verified catalog facts only",
@@ -2792,26 +2792,26 @@ const coreGuides: Guide[] = [
             "Feature",
             "Oster Pro 1200",
             "Ninja Professional Plus BN701",
-            "nutribullet Pro"
+            "nutribullet Turbo"
           ],
           "rows": [
             [
               "Container format",
               "6-cup glass jar plus personal cup",
               "72-oz pitcher (64-oz max liquid)",
-              "Personal cups; catalog card shows 32 oz"
+              "Personal cups; catalog card shows 32 oz and 24 oz cups"
             ],
             [
               "Power figure",
               "1200 peak watts",
               "1400 peak watts",
-              "900 watts"
+              "1000 watts"
             ],
             [
               "Controls",
               "Preset and manual controls; catalog card says 7 speeds",
               "3 Auto-iQ programs",
-              "Twist-to-blend; no variable-speed dial"
+              "Hands-free auto cycle; no variable-speed dial"
             ],
             [
               "Best fit",
@@ -2851,8 +2851,8 @@ const coreGuides: Guide[] = [
         "eyebrow": "Controls",
         "title": "Peak watts, presets, and manual control",
         "paragraphs": [
-          "Wattage needs careful reading. The Oster is listed at 1200 peak watts, the Ninja BN701 at 1400 peak watts, and the nutribullet Pro at 900 watts. Peak watts are a maximum figure, not a texture guarantee; frozen fruit, liquid level, and container shape also shape results. For smoothies and frozen fruit, headroom matters, but value comes from a container and controls you use correctly daily.",
-          "Controls differ sharply. The Oster combines preset and manual controls, with 7 speeds on the catalog card, for gentler starts and adjustment. The Ninja BN701 uses 3 Auto-iQ programs to simplify repeatable pitcher recipes. The nutribullet Pro is twist-to-blend with no variable-speed dial. If you want fine adjustment, that matters; if you want a quick personal smoothie, simplicity may be the right trade-off. Think about whether you prefer to supervise texture manually, press a program and walk away, or twist a cup and drink."
+          "Wattage needs careful reading. The Oster is listed at 1200 peak watts, the Ninja BN701 at 1400 peak watts, and the nutribullet Turbo at 1000 watts. Peak watts are a maximum figure, not a texture guarantee; frozen fruit, liquid level, and container shape also shape results. For smoothies and frozen fruit, headroom matters, but value comes from a container and controls you use correctly daily.",
+          "Controls differ sharply. The Oster combines preset and manual controls, with 7 speeds on the catalog card, for gentler starts and adjustment. The Ninja BN701 uses 3 Auto-iQ programs to simplify repeatable pitcher recipes. The nutribullet Turbo uses a hands-free auto cycle with no variable-speed dial. If you want fine adjustment, that matters; if you want a quick personal smoothie, simplicity may be the right trade-off. Think about whether you prefer to supervise texture manually, press a program and walk away, or twist a cup and drink."
         ],
         "links": [
           {
@@ -2870,8 +2870,8 @@ const coreGuides: Guide[] = [
         "eyebrow": "Care and safety",
         "title": "Cleaning, care, and hot-liquid safety",
         "paragraphs": [
-          "Cleaning is part of affordability: a blender that is unpleasant to wash gets used less. The Ninja BN701 has dishwasher-safe removable parts, though its 72-ounce pitcher needs sink and storage space. The Oster hybrid lets the right container reduce washing, but the full set has more parts. The nutribullet Pro minimizes transfers, yet its blade assembly and cup still need prompt rinsing.",
-          "Hot liquids need separate attention. A sealed personal cup is not a venting pitcher, and the nutribullet Pro is not for venting hot liquids or hot soup. Do not assume frozen-fruit ability implies hot-recipe safety. Check temperature limits, fill levels, and lid instructions; those details are not stated for every pick — verify listing/manual before blending hot soups or sauces."
+          "Cleaning is part of affordability: a blender that is unpleasant to wash gets used less. The Ninja BN701 has dishwasher-safe removable parts, though its 72-ounce pitcher needs sink and storage space. The Oster hybrid lets the right container reduce washing, but the full set has more parts. The nutribullet Turbo minimizes transfers, yet its blade assembly and cup still need prompt rinsing.",
+          "Hot liquids need separate attention. A sealed personal cup is not a venting pitcher, and the nutribullet Turbo is not for venting hot liquids or hot soup. Do not assume frozen-fruit ability implies hot-recipe safety. Check temperature limits, fill levels, and lid instructions; those details are not stated for every pick — verify listing/manual before blending hot soups or sauces."
         ],
         "steps": [
           {
@@ -2894,7 +2894,7 @@ const coreGuides: Guide[] = [
         "title": "Replacement parts and who each pick suits",
         "paragraphs": [
           "Long-term value depends on replacing cups, lids, jars, and blade assemblies when they wear or break. That information is not stated in the verified facts here — verify listing/manual for replacement parts and warranty before buying. This matters most for personal and hybrid designs, where one lost cup or damaged blade assembly can sideline the routine. Keep the model number from the listing so you can match any future cup, jar, lid, or blade assembly to the exact base you own.",
-          "Choose the Oster if you want a glass-jar pitcher plus to-go cup and accept more parts and texture not as fine as premium models. Choose the Ninja BN701 for family batches if noise is acceptable. Choose the nutribullet Pro for compact single servings without variable speed, family capacity, or hot-soup blending. For food-processing tasks, a combo may fit better."
+          "Choose the Oster if you want a glass-jar pitcher plus to-go cup and accept more parts and texture not as fine as premium models. Choose the Ninja BN701 for family batches if noise is acceptable. Choose the nutribullet Turbo for compact single servings without variable speed, family capacity, or hot-soup blending. For food-processing tasks, a combo may fit better."
         ],
         "links": [
           {
@@ -2920,7 +2920,7 @@ const coreGuides: Guide[] = [
         watchout: "The tall pitcher, noise and large minimum batch may not suit a small kitchen.",
       },
       {
-        productId: "nutribullet-pro",
+        sourceAsin: "B0GZJ28GWJ",
         award: "Best affordable personal blender",
         reason:
           "A single-serve user avoids paying for pitcher capacity and gets a faster drink-from-the-cup routine.",
@@ -2996,11 +2996,11 @@ const coreGuides: Guide[] = [
       },
       {
         "question": "How many peak watts does an affordable blender need for frozen fruit?",
-        "answer": "There is no single wattage threshold that guarantees a smooth result. These picks range from 900 watts for the nutribullet Pro to 1200 peak watts for the Oster and 1400 peak watts for the Ninja BN701. Container design, liquid level, ingredient size, and controls also affect how frozen fruit blends."
+        "answer": "There is no single wattage threshold that guarantees a smooth result. These picks range from 1000 watts for the nutribullet Turbo to 1200 peak watts for the Oster and 1400 peak watts for the Ninja BN701. Container design, liquid level, ingredient size, and controls also affect how frozen fruit blends."
       },
       {
         "question": "Can I blend hot soup in a personal blender cup?",
-        "answer": "Do not assume so. The nutribullet Pro is not for venting hot liquids, and a sealed cup can trap steam. Only blend hot ingredients in a container and lid configuration the manufacturer explicitly approves, and check the manual for temperature and fill limits before trying a hot recipe."
+        "answer": "Do not assume so. The nutribullet Turbo is not for venting hot liquids, and a sealed cup can trap steam. Only blend hot ingredients in a container and lid configuration the manufacturer explicitly approves, and check the manual for temperature and fill limits before trying a hot recipe."
       }
     ],
   },
@@ -3277,13 +3277,13 @@ const coreGuides: Guide[] = [
     "category": "blenders",
     "eyebrow": "Protein shake guide",
     "description": "The best blender for protein shakes in 2027 depends on what joins the powder: compare personal cups, a cordless gym option and a family pitcher for frozen fruit, oats and nut butter.",
-    "image": "https://m.media-amazon.com/images/I/41J8iw-NxzL._AC_SL1000_.jpg",
-    "imageAlt": "nutribullet Pro 900 personal blender with cup, our best overall pick for daily protein shakes",
-    "updated": "December 27, 2026",
-    "updatedIso": "2026-12-27",
+    "image": "https://m.media-amazon.com/images/I/51C0+LNgbpL._AC_SL1500_.jpg",
+    "imageAlt": "nutribullet Ultra personal blender with cup, our best overall pick for daily protein shakes",
+    "updated": "December 28, 2026",
+    "updatedIso": "2026-12-28",
     "readTime": "15 min read",
-    "verdict": "The nutribullet Pro 900 is the best everyday protein-shake blender for most people in 2027.",
-    "verdictReason": "It is quick, compact and strong enough for shakes that include frozen fruit, oats or nut butter, and you drink from the cup you blended in. Choose the cordless Ninja Blast Max only when the shake must be blended at the gym or office, and the Ninja BN701 pitcher when several shakes are made at once.",
+    "verdict": "The nutribullet Ultra is the best everyday protein-shake blender for most people in 2027.",
+    "verdictReason": "It is quick, compact and strong enough for shakes that include frozen fruit, oats or nut butter, and you drink from the cup you blended in. Choose the cordless Ninja Blast Max only when the shake must be blended at the gym or office, and the Ninja BN701 pitcher when several shakes are made at once. Safety update (28 December 2026): we have removed the nutribullet Pro 900 and the older nutribullet 600 series from our recommendations. On 10 December 2026 the U.S. Consumer Product Safety Commission announced recall 27-122 covering Nutribullet 600 and 900 series personal blenders: when a cup rim is damaged, the blender can over-pressurize and forcibly separate, posing burn and laceration hazards. If you own one, inspect every cup rim for indentations or notches, stop using any damaged cup, and register for a free replacement cup through the recall program (source: CPSC recall 27-122, cpsc.gov). The Pro 900 was also discontinued by nutribullet in autumn 2026, so we no longer recommend buying it new.",
     "intro": [
       "Protein powder alone is easy to mix, and it is worth saying plainly at the start: if your shake is only powder and water or milk, a shaker bottle does the job and a blender adds washing-up. The blender decision becomes interesting when the shake includes frozen banana, oats, peanut butter, seeds, greens or ice. Those ingredients benefit from a real personal blender, but they still do not require a family pitcher for one serving.",
       "That is why this guide ranks by routine, not by headline wattage. A shake made five days a week succeeds or fails on small frictions: whether powder pockets hide in the cup corners, whether the lid seals in a gym bag, whether the gasket can be rinsed in thirty seconds, and whether yesterday's residue is still in the threads this morning. Motor power matters once frozen and dense ingredients arrive, but cup design and cleaning speed matter every single day.",
@@ -3292,9 +3292,9 @@ const coreGuides: Guide[] = [
     ],
     "picks": [
       {
-        "productId": "nutribullet-pro",
+        "productId": "nutribullet-ultra",
         "award": "Best overall for protein shakes",
-        "reason": "The personal cup keeps the workflow fast while 900 watts provides useful headroom for frozen fruit, oats and nut butter in a single serving. Twist-to-blend operation means there is no program menu to learn, and drinking from the blending cup removes one vessel from the sink entirely. For a daily shake made at home, that combination of adequate power and minimal cleanup is exactly the right trade.",
+        "reason": "The personal cup keeps the workflow fast while 1200 watts provides useful headroom for frozen fruit, oats and nut butter in a single serving. The automatic cycle means there is no program menu to learn, and drinking from the blending cup removes one vessel from the sink entirely. For a daily shake made at home, that combination of adequate power and minimal cleanup is exactly the right trade.",
         "watchout": "Powder can compact if ingredient order is wrong, there is no variable-speed dial for gentle mixes, and hot liquids are not appropriate in a sealed personal cup."
       },
       {
@@ -3369,9 +3369,9 @@ const coreGuides: Guide[] = [
           ],
           "rows": [
             [
-              "nutribullet Pro 900",
-              "Twist-to-blend personal cup",
-              "900 watts",
+              "nutribullet Ultra",
+              "Personal cup with automatic cycle",
+              "1200 watts",
               "Personal cups",
               "One daily shake at home with add-ins"
             ],
@@ -3441,7 +3441,7 @@ const coreGuides: Guide[] = [
         "eyebrow": "Decision",
         "title": "Who each pick is for, and who should skip it",
         "paragraphs": [
-          "Choose the nutribullet Pro 900 if one person drinks one shake a day at home and the recipe regularly includes frozen fruit, oats or nut butter. Its 900 watts and personal-cup workflow are matched to exactly that load, and the absence of charging, programs and a big pitcher keeps the routine short. Skip it if you need variable-speed control for delicate mixes, blend hot soups, or regularly make drinks for several people.",
+          "Choose the nutribullet Ultra if one person drinks one shake a day at home and the recipe regularly includes frozen fruit, oats or nut butter. Its 1200 watts and personal-cup workflow are matched to exactly that load, and the absence of charging, programs and a big pitcher keeps the routine short. Skip it if you need variable-speed control for delicate mixes, blend hot soups, or regularly make drinks for several people.",
           "Choose the Ninja Blast Max if the shake genuinely has to be blended away from home and drunk soon after. The 22-oz detachable vessel is a full-size serving, and carrying the cup without the motor is a real advantage at a desk or in a gym bag. Skip it if you mostly blend at home, because a corded cup blends harder, never needs charging, and leaves the battery management out of your week entirely.",
           "Choose the Ninja BN701 if shakes are a household or meal-prep activity: two people after training, a big breakfast blend split into portions, or frequent frozen drinks beyond protein shakes. The pitcher circulates large, thick loads more forgivingly than any cup. Skip it for a single small shake, where the jar is oversized, louder and slower to wash than the drink justifies.",
           "Whichever lane you choose, buy for the shake you make on an ordinary Tuesday, not the most ambitious recipe you can imagine. A blender matched to your real routine, cleaned in thirty seconds and ready tomorrow, beats a more powerful machine that makes the habit feel like work."
@@ -3473,7 +3473,7 @@ const coreGuides: Guide[] = [
       },
       {
         "title": "Dense add-ins raise the requirement",
-        "body": "Oats, nut butter, seeds and frozen banana turn a simple drink into a thicker blend. More headroom and good circulation matter once the recipe moves beyond powder and water, which is where 900-watt personal cups separate from weak travel blenders."
+        "body": "Oats, nut butter, seeds and frozen banana turn a simple drink into a thicker blend. More headroom and good circulation matter once the recipe moves beyond powder and water, which is where a 1200-watt personal cups separate from weak travel blenders."
       },
       {
         "title": "Immediate rinsing beats difficult cleaning",
@@ -3489,7 +3489,7 @@ const coreGuides: Guide[] = [
       }
     ],
     "decisionRules": [
-      "Choose the nutribullet Pro 900 for one daily shake with add-ins, made at home.",
+      "Choose the nutribullet Ultra for one daily shake with add-ins, made at home.",
       "Choose cordless only when blending must happen away from home, near drinking time.",
       "Choose a pitcher for several servings or high-volume meal-prep blends.",
       "If the recipe is powder and liquid only, keep the shaker bottle and buy nothing.",
@@ -3525,7 +3525,7 @@ const coreGuides: Guide[] = [
       },
       {
         "question": "Can a personal blender handle frozen fruit, oats and peanut butter?",
-        "answer": "A 900-watt personal cup like our top pick is built for that single-serving load, provided pieces are small and there is enough liquid. Very dense or oversized frozen loads still belong in a full-size pitcher, and ice should only be used as your manual allows."
+        "answer": "A 1200-watt personal cup like our top pick is built for that single-serving load, provided pieces are small and there is enough liquid. Very dense or oversized frozen loads still belong in a full-size pitcher, and ice should only be used as your manual allows."
       },
       {
         "question": "Is a portable blender better than a shaker bottle?",
@@ -3540,8 +3540,8 @@ const coreGuides: Guide[] = [
         "answer": "You can blend ahead and refrigerate it promptly in a sealed cup, then shake or briefly re-blend before drinking. Expect thickening if it contains oats or chia, separation with some powders, and a less fresh taste than a shake blended to order; follow normal food-safety practice for milk-based drinks."
       },
       {
-        "question": "Is 900 watts enough for a protein shake blender?",
-        "answer": "For a single serving with frozen fruit, oats or nut butter, 900 watts in a well-designed personal cup is a sensible level of headroom. Batch size and cup circulation matter as much as watts, which is why the pitcher pick uses 1,400 peak watts for much larger loads."
+        "question": "Is 1200 watts enough for a protein shake blender?",
+        "answer": "For a single serving with frozen fruit, oats or nut butter, 1200 watts in a well-designed personal cup is a sensible level of headroom. Batch size and cup circulation matter as much as watts, which is why the pitcher pick uses 1,400 peak watts for much larger loads."
       },
       {
         "question": "What should I check on the listing before buying?",
@@ -3844,13 +3844,13 @@ const coreGuides: Guide[] = [
       "https://ak1.ostkcdn.com/images/products/is/images/direct/4ae565e98eac67063dd52acce229cf1cd7ddf651/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     imageAlt: "Real Ninja BN701 smoothie blender",
     readTime: "16 min read",
-    verdict: "The Ninja BN701 is the best value for family smoothies; the nutribullet Pro 900 wins for one serving.",
+    verdict: "The Ninja BN701 is the best value for family smoothies; the nutribullet Turbo wins for one serving.",
     verdictReason:
-      "There is no honest universal winner across batch sizes, so this guide ranks twenty models by serving size. Ninja handles large frozen blends; nutribullet removes the most daily friction for a single drink; Vitamix is the texture upgrade for frequent demanding recipes. The rest of the twenty then covers kitchen systems, mid-size pitchers and personal cups, because the right container beats the biggest motor.",
+      "There is no honest universal winner across batch sizes, so this guide ranks twenty models by serving size. Ninja handles large frozen blends; the nutribullet Turbo removes the most daily friction for a single drink; Vitamix is the texture upgrade for frequent demanding recipes. The rest of the twenty then covers kitchen systems, mid-size pitchers and personal cups, because the right container beats the biggest motor.",
     intro: [
       "Smoothie blender lists often mix personal cups, family pitchers and premium restaurant-style machines as if they answer the same question. They do not. The first decision is how much you blend at once. The second is the hardest regular ingredient. Only then do price, presets and accessories become useful comparisons.",
       "A banana protein shake is easy. A dense green smoothie with frozen mango, dates, seeds and little liquid is not. Buy for the latter only if it is truly part of the routine; otherwise the bigger motor, taller jar and harder cleanup can make the supposedly better blender worse for everyday use.",
-      "This updated ranking expands the shortlist to twenty named models so every common smoothie routine has a clear lane: one drink before work, two drinks for a couple, a family pitcher on weekends, green smoothies with fibrous leaves, protein shakes after training, and frozen-fruit blends that behave more like soft ice cream than juice. Each pick card states the catalog-verified capacity or wattage behind the recommendation and names who should skip the model, because a blender that is perfect for a family of four is often the wrong purchase for one person with a small sink.",
+      "This updated ranking expands the shortlist to twenty named models so every common smoothie routine has a clear lane: one drink before work, two drinks for a couple, a family pitcher on weekends, green smoothies with fibrous leaves, protein shakes after training, and frozen-fruit blends that behave more like soft ice cream than juice. Each pick card states the catalog-verified capacity or wattage behind the recommendation and names who should skip the model, because a blender that is perfect for a family of four is often the wrong purchase for one person with a small sink. Safety update (28 December 2026): we have removed the nutribullet Pro 900 and the older nutribullet 600 series from our recommendations. On 10 December 2026 the U.S. Consumer Product Safety Commission announced recall 27-122 covering Nutribullet 600 and 900 series personal blenders: when a cup rim is damaged, the blender can over-pressurize and forcibly separate, posing burn and laceration hazards. If you own one, inspect every cup rim for indentations or notches, stop using any damaged cup, and register for a free replacement cup through the recall program (source: CPSC recall 27-122, cpsc.gov). The Pro 900 was also discontinued by nutribullet in autumn 2026, so we no longer recommend buying it new.",
       "We have not lab-tested every model, and this guide does not pretend otherwise. The ranking is research-based, built from catalog-stated format facts and the ownership trade-offs in our methodology: circulation in the jar, cleanup burden, storage footprint, cup count, and whether extra bowls and lids will actually be used. Prices are left off on purpose because they change weekly; compare the current listing price against the format you need on the day you buy. Where a detail such as warranty, program count or bundle contents is not stated in our catalog, the card says to verify it on the exact listing rather than guessing.",
     ],
     picks: [
@@ -3862,7 +3862,7 @@ const coreGuides: Guide[] = [
         watchout: "The pitcher is loud, tall and inefficient for one tiny drink, so solo users should start with a personal cup instead.",
       },
       {
-        productId: "nutribullet-pro",
+        sourceAsin: "B0GZJ28GWJ",
         award: "Best personal smoothie blender",
         reason:
           "One cup moves from blending to drinking with minimal setup, which is why a single daily smoothie habit survives busy mornings better here than with a full pitcher.",
@@ -4033,7 +4033,7 @@ const coreGuides: Guide[] = [
       {
         question: "What is the best blender for one smoothie a day?",
         answer:
-          "A strong personal blender such as the nutribullet Pro 900 is usually the best workflow: one cup, compact storage and minimal cleanup.",
+          "A strong personal blender such as the nutribullet Turbo is usually the best workflow: one cup, compact storage and minimal cleanup.",
       },
       {
         question: "What is best for family smoothies?",

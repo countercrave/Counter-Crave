@@ -31,6 +31,10 @@ const catalog = catalogData as CatalogPayload;
  * Coffee pod packs are not brewers, so they never belong in a comparison.
  */
 const EXCLUDED_ASINS = new Set([
+  // CPSC recall 27-122 (10 Dec 2026): Nutribullet 600/900 series cup-rim
+  // hazard. Recalled models are never recommended or listed (28 Dec 2026).
+  "B0GS4Z9QXP", // nutribullet Pro 900 personal blender (recalled, discontinued)
+  "B07CTBHQZK", // Nutribullet 600W personal blender NBR-060 (recalled)
   "B00N0JIACS", // Two Rivers flavored coffee pods (40 count)
   "B00QJ912XU", // Crazy Cups flavored coffee pods (20 count)
   "B0CFDRDH6C", // Original Donut Shop K-Cup pods (24 count)
@@ -43,6 +47,7 @@ export function getListing(slug: string): CatalogProduct[] {
 
 /** Look a product up by ASIN across every guide. */
 export function getCatalogProduct(asin: string): CatalogProduct | undefined {
+  if (EXCLUDED_ASINS.has(asin)) return undefined;
   return catalog.index[asin];
 }
 
