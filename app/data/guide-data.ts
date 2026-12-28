@@ -3829,45 +3829,166 @@ const coreGuides: Guide[] = [
   },
   {
     slug: "best-blender-for-smoothies",
-    updated: "December 27, 2026",
-    updatedIso: "2026-12-27",
-    title: "Best Blenders for Smoothies: 22 Models Sorted by Serving Size",
+    updated: "December 28, 2026",
+    updatedIso: "2026-12-28",
+    title: "Best Blenders for Smoothies: 20 Picks Sorted by Serving Size",
     category: "blenders",
     eyebrow: "Smoothie master guide",
     description:
-      "A practical shortlist spanning personal cups, value pitchers, frozen-drink machines and premium texture specialists.",
+      "Twenty smoothie blenders ranked by serving size: personal cups, value pitchers, kitchen systems and premium texture specialists, with honest who-should-skip notes.",
     image:
       "https://ak1.ostkcdn.com/images/products/is/images/direct/4ae565e98eac67063dd52acce229cf1cd7ddf651/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     imageAlt: "Real Ninja BN701 smoothie blender",
     readTime: "16 min read",
     verdict: "The Ninja BN701 is the best value for family smoothies; the nutribullet Pro 900 wins for one serving.",
     verdictReason:
-      "There is no honest universal winner across batch sizes. Ninja handles large frozen blends; nutribullet removes the most daily friction for a single drink; Vitamix is the texture upgrade for frequent demanding recipes.",
+      "There is no honest universal winner across batch sizes, so this guide ranks twenty models by serving size. Ninja handles large frozen blends; nutribullet removes the most daily friction for a single drink; Vitamix is the texture upgrade for frequent demanding recipes. The rest of the twenty then covers kitchen systems, mid-size pitchers and personal cups, because the right container beats the biggest motor.",
     intro: [
       "Smoothie blender lists often mix personal cups, family pitchers and premium restaurant-style machines as if they answer the same question. They do not. The first decision is how much you blend at once. The second is the hardest regular ingredient. Only then do price, presets and accessories become useful comparisons.",
       "A banana protein shake is easy. A dense green smoothie with frozen mango, dates, seeds and little liquid is not. Buy for the latter only if it is truly part of the routine; otherwise the bigger motor, taller jar and harder cleanup can make the supposedly better blender worse for everyday use.",
+      "This updated ranking expands the shortlist to twenty named models so every common smoothie routine has a clear lane: one drink before work, two drinks for a couple, a family pitcher on weekends, green smoothies with fibrous leaves, protein shakes after training, and frozen-fruit blends that behave more like soft ice cream than juice. Each pick card states the catalog-verified capacity or wattage behind the recommendation and names who should skip the model, because a blender that is perfect for a family of four is often the wrong purchase for one person with a small sink.",
+      "We have not lab-tested every model, and this guide does not pretend otherwise. The ranking is research-based, built from catalog-stated format facts and the ownership trade-offs in our methodology: circulation in the jar, cleanup burden, storage footprint, cup count, and whether extra bowls and lids will actually be used. Prices are left off on purpose because they change weekly; compare the current listing price against the format you need on the day you buy. Where a detail such as warranty, program count or bundle contents is not stated in our catalog, the card says to verify it on the exact listing rather than guessing.",
     ],
     picks: [
       {
         productId: "ninja-bn701",
         award: "Best smoothie blender for families",
         reason:
-          "It balances price, frozen performance and a large pitcher for shared or meal-prep batches.",
-        watchout: "The pitcher is loud, tall and inefficient for one tiny drink.",
+          "The catalog states a 72-ounce pitcher and 1400 watts, the combination that covers family smoothies, frozen fruit and ice in one shared batch instead of repeated personal cups.",
+        watchout: "The pitcher is loud, tall and inefficient for one tiny drink, so solo users should start with a personal cup instead.",
       },
       {
         productId: "nutribullet-pro",
         award: "Best personal smoothie blender",
         reason:
-          "One cup moves from blending to drinking with minimal setup, making consistency in the routine more likely.",
-        watchout: "It lacks variable control and cannot cover family or hot-liquid tasks.",
+          "One cup moves from blending to drinking with minimal setup, which is why a single daily smoothie habit survives busy mornings better here than with a full pitcher.",
+        watchout: "It lacks variable control and cannot cover family batches or hot-liquid tasks.",
       },
       {
-        productId: "vitamix-vx1",
+        sourceAsin: "B0G6FR8V9Y",
         award: "Best premium smoothie texture",
         reason:
-          "Variable speed and a powerful motor handle thick blends, fibrous greens and smooth texture across a broad recipe range.",
-        watchout: "The premium cost and tall container are justified only by frequent use.",
+          "The Vitamix VX1 states a 64-ounce pitcher in the premium full-size class; verify program, container and warranty details on the exact listing before ordering.",
+        watchout: "The premium cost and tall container are justified only by frequent, demanding blends.",
+      },
+      {
+        sourceAsin: "B0D9ZHXDZ3",
+        award: "Best program-led premium",
+        reason:
+          "The Vitamix Ascent X5 states 10 programs, suiting households that want repeatable smoothie cycles without standing over the jar adjusting speed.",
+        watchout: "Skip it if you prefer simple manual control over program menus, and verify capacity on the listing.",
+      },
+      {
+        sourceAsin: "B0758JHZM3",
+        award: "Best compact premium",
+        reason:
+          "The Vitamix E310 Explorian states a 48-ounce pitcher, keeping the premium class in a smaller footprint for couples and smaller households.",
+        watchout: "A 48-ounce jar is tight for regular family-of-four batches.",
+      },
+      {
+        sourceAsin: "B08559K7CN",
+        award: "Best kitchen system for smoothies plus prep",
+        reason:
+          "The Ninja BN801 states 1400 watts with a kitchen-system format, so the same base can cover smoothies and processor-bowl prep; verify bowl contents on the listing.",
+        watchout: "Extra bowls, blades and lids only earn their storage space if they come out weekly.",
+      },
+      {
+        sourceAsin: "B00NGV4506",
+        award: "Best full-size value pitcher",
+        reason:
+          "The Ninja BL610 states a 72-ounce pitcher and 1000 watts, the straightforward family-batch formula without program complexity to learn.",
+        watchout: "Choose a stronger stated motor if dense frozen loads are a daily routine.",
+      },
+      {
+        sourceAsin: "B0CCPRK5G1",
+        award: "Best high-power pitcher",
+        reason:
+          "The Ninja Detect TB301 states 1800 watts and a 72-ounce pitcher, aimed at households that blend frozen fruit and ice every day.",
+        watchout: "Small single servings will not circulate as well in a jar this large.",
+      },
+      {
+        sourceAsin: "B00939I7EK",
+        award: "Best large kitchen system",
+        reason:
+          "The Ninja Mega Kitchen System BL770 states 1500 watts, a 72-ounce pitcher and an 8-cup processor bowl for drinks, chopping and dough in one system.",
+        watchout: "It is a storage commitment; measure cabinet space before ordering.",
+      },
+      {
+        sourceAsin: "B0BMGSZMW9",
+        award: "Best duo-format family blender",
+        reason:
+          "The Ninja BN751 Professional Plus DUO states a 72-ounce pitcher and 1400 watts in a duo format; verify the exact cup and lid contents on the listing.",
+        watchout: "Duo accessories help only if both formats match your weekly routine.",
+      },
+      {
+        sourceAsin: "B00939FV8K",
+        award: "Best compact smoothie and processing combo",
+        reason:
+          "The Ninja BL660 states 1100 watts, a 72-ounce pitcher and 3 functions, bridging smoothie batches and light food processing in one base.",
+        watchout: "Verify which cups and blades are included, because bundles vary.",
+      },
+      {
+        sourceAsin: "B0GH8PVFHS",
+        award: "Best simple speed-control pitcher",
+        reason:
+          "The Ninja UltraCrush BP201 states 1000 watts, a 72-ounce pitcher and 3 speeds, giving manual texture control without a program menu.",
+        watchout: "Manual control means you watch the blend instead of walking away.",
+      },
+      {
+        sourceAsin: "B0FLMSS7GD",
+        award: "Best mid-size countertop",
+        reason:
+          "Chefman Obliterator states 1380 watts in a 48-ounce countertop format, a useful middle size between personal cups and 72-ounce family pitchers.",
+        watchout: "It will not cover large shared batches in one run.",
+      },
+      {
+        sourceAsin: "B0BS76NRG3",
+        award: "Best powerful personal cup",
+        reason:
+          "The nutribullet Pro+ states 1200 watts and a 32-ounce cup, a larger single serving with headroom for frozen fruit and greens.",
+        watchout: "A sealed personal cup is the wrong tool for hot soups or family batches.",
+      },
+      {
+        sourceAsin: "B0CBWD3PN7",
+        award: "Best personal upgrade",
+        reason:
+          "The nutribullet Ultra states 1200 watts and a 32-ounce cup; verify cup count, lids and control details on the exact listing.",
+        watchout: "If you already own a working personal blender, the upgrade case depends on those verified details.",
+      },
+      {
+        sourceAsin: "B08QXJ31WR",
+        award: "Best personal value",
+        reason:
+          "Ninja Nutri-Blender Pro BN401 states 1100 watts in a 24-ounce personal format, sized for one soft or frozen fruit smoothie with fast cleanup.",
+        watchout: "A 24-ounce cup limits greens volume, so bulky recipes need packing care.",
+      },
+      {
+        sourceAsin: "B00XHXN54K",
+        award: "Best personal with speed control",
+        reason:
+          "Oster Pro 1200 states 1200 watts, 7 speeds and a 24-ounce cup, giving texture control most personal blenders skip.",
+        watchout: "Sealed-cup limits on hot liquids still apply; follow the manual.",
+      },
+      {
+        sourceAsin: "B09SBRGSFH",
+        award: "Best high-watt personal duo",
+        reason:
+          "Ninja SS151 TWISTi DUO states 1600 watts, 5 functions and a 34-ounce format for larger personal blends and back-to-back drinks.",
+        watchout: "High stated wattage does not replace correct liquid ratios in thick recipes.",
+      },
+      {
+        sourceAsin: "B0BZQNYJQT",
+        award: "Best pitcher-and-cup combo",
+        reason:
+          "The nutribullet Full-Size Blender Combo states 1200 watts and a 64-ounce pitcher, bridging personal-cup habits and family batches; verify cup contents on the listing.",
+        watchout: "Combo bundles vary, so confirm exactly what is in the box.",
+      },
+      {
+        sourceAsin: "B08QZWDLP4",
+        award: "Best compact starter personal",
+        reason:
+          "Ninja Nutri-Plus BN301 states 900 watts and a 20-ounce cup, the compact starter format for one modest smoothie at a time.",
+        watchout: "The smallest cup here suits soft fruit better than dense frozen loads.",
       },
     ],
     criteria: [
@@ -3928,9 +4049,125 @@ const coreGuides: Guide[] = [
     
       { question: "How many watts are good for ice?", answer: "There is no reliable single cutoff. Blade design, jar circulation, motor control and the manufacturer's approved ice load matter alongside wattage." },
       { question: "Should ice go in first or last?", answer: "Follow the ingredient-loading order for the exact blender. Many recipes start with liquid near the blades and place frozen items later, but inverted personal cups may use a different order before flipping." },
+      { question: "What size blender do I need for smoothies?", answer: "One drink fits a 20- to 32-ounce personal cup. Two drinks suit a 48-ounce pitcher or a larger personal format. Three or four servings need a 64- to 72-ounce pitcher with headroom above the maximum liquid line, because frozen ingredients expand the working volume while they circulate." },
+      { question: "Is a personal blender enough for frozen fruit?", answer: "Yes, if the stated wattage and cup design match the load and you add enough liquid. Personal cups struggle when frozen fruit is packed dry above the blade line. Use smaller frozen pieces, add liquid first unless the manual says otherwise, and stop to shake or stir only with the motor off and the cup handled as the manual directs." },
+      { question: "Why does my smoothie stay chunky?", answer: "Usually the load is not circulating: too little liquid, pieces that are too large, or a jar that is too big for a small batch. Blend in stages, use the tamper only if your exact model includes one, and let frozen fruit soften for a few minutes before blending very thick recipes." },
+      { question: "Can I put hot liquid in a smoothie blender?", answer: "Only if the manufacturer explicitly allows it for your exact container. Sealed personal cups are generally not for hot liquids because pressure can build. For soups, use a vented pitcher rated for hot blending or an immersion blender in the pot, and follow the manual temperature limits." },
     ],
-  
     contentSections: [
+      {
+        id: "serving-size",
+        eyebrow: "Sizing",
+        title: "Serving size decides the container",
+        paragraphs: [
+          "The most common smoothie blender mistake is buying capacity for a household you do not have. A 72-ounce pitcher is excellent when three or four people drink the same blend, and frustrating when one person makes a 12-ounce shake that barely reaches the blades. Small loads in a big jar splash up the walls instead of folding back into the vortex, so texture gets worse even though the motor is strong. The reverse mistake is just as common: repeating three personal-cup batches for a family breakfast, washing the blade assembly between each one, until the routine collapses.",
+          "Use your normal weekday serving as the sizing anchor, not the biggest brunch of the year. One drink a day belongs in a 20- to 32-ounce personal cup. Two drinks, or one large meal-replacement smoothie with room for greens, suits a 48-ounce pitcher or a 32- to 34-ounce personal format. Regular shared batches justify 64- to 72-ounce pitchers. Remember that stated pitcher capacity is the container size, not the maximum liquid line; frozen fruit, ice and foam need headroom, so plan to fill below the stated maximum.",
+        ],
+        bullets: [
+          "One serving: 20- to 32-ounce personal cup, fastest cleanup.",
+          "Two servings: 48-ounce pitcher or large personal format.",
+          "Family batches: 64- to 72-ounce pitcher with headroom.",
+          "Check the maximum liquid line, not only the headline capacity.",
+        ],
+        table: {
+          caption: "Smoothie blender size by serving pattern",
+          columns: ["Routine", "Useful format", "Watch out"],
+          rows: [
+            ["One daily smoothie", "20-32 oz personal cup", "Greens volume and frozen load limits"],
+            ["Couple or large single shake", "48 oz pitcher / 32-34 oz personal", "Two-cup cleanup if blending separately"],
+            ["Family of three or four", "64-72 oz pitcher", "Small batches will not circulate well"],
+            ["Smoothies plus food prep", "Kitchen system with processor bowl", "Storage for bowls, blades and lids"],
+          ],
+        },
+      },
+      {
+        id: "frozen-fruit-and-ice",
+        eyebrow: "Performance",
+        title: "Frozen fruit and ice: what actually matters",
+        paragraphs: [
+          "Frozen fruit is the real smoothie test, and it is a circulation test before it is a wattage test. The blade has to pull pieces down into the liquid repeatedly; if a frozen arch forms above the blades, the motor can sound powerful while the top half of the jar never moves. Stated wattage helps compare models inside the same format, but jar shape, blade design, speed control and program cycles decide whether a thick load keeps folding. That is why this ranking treats wattage as a supporting fact and format fit as the deciding one.",
+          "Technique matters as much as hardware. Add liquid first unless your manual specifies another order, use frozen pieces rather than one solid block, and give very thick recipes a few minutes for the fruit to soften at the edges. Start at a lower speed to establish circulation, then increase. If the blend stalls, stop the motor before stirring or shaking, and only use a tamper that was designed for your exact container with the lid secured. These habits protect both texture and the motor, whichever of the twenty models you choose.",
+        ],
+        bullets: [
+          "Liquid first, frozen items later, unless the manual says otherwise.",
+          "Smaller frozen pieces circulate better than one solid block.",
+          "Start low to build the vortex, then raise speed.",
+          "Never stir or reach in while the motor is running.",
+        ],
+      },
+      {
+        id: "texture-greens-seeds",
+        eyebrow: "Texture",
+        title: "Greens, seeds and protein powder texture",
+        paragraphs: [
+          "Green smoothies expose the gap between adequate and excellent blending. Spinach usually disappears in most of these twenty models, but kale stems, celery strings, berry seeds, flax and chia can survive as flecks or grit in weaker circulation. Premium full-size machines earn their place here: longer, controlled blending at variable speed reduces fibrous texture further. Personal cups can still make excellent green smoothies when the greens are packed near the blades with enough liquid, but they ask for better loading technique and smaller batches.",
+          "Protein powder creates a different problem: foam and clumps. Powder added on top of ice can form dry pockets, while very long high-speed blending whips in air and makes the drink foamy. Add powder with the liquid layer, blend only as long as the texture needs, and let the finished smoothie rest briefly if foam bothers you. If seeds and fiber texture genuinely ruin the drink for you, that is the honest case for the premium picks; if a little texture is fine, a value pitcher or personal cup will serve you just as well for far less commitment.",
+        ],
+        bullets: [
+          "Fibrous greens and seeds are where premium texture shows.",
+          "Pack greens near the blades with enough liquid in personal cups.",
+          "Add protein powder with the liquid to avoid dry clumps.",
+          "Blend only as long as needed to limit foam.",
+        ],
+      },
+      {
+        id: "personal-vs-pitcher",
+        eyebrow: "Format",
+        title: "Personal cup, pitcher or kitchen system?",
+        paragraphs: [
+          "Personal blenders win on friction. The cup you blend in is the cup you drink from, rinsing takes seconds, and the base stores in a small footprint. For one person making a smoothie most mornings, that friction advantage usually beats a stronger pitcher that needs washing, drying and cabinet space. The trade-offs are real, though: no variable control on many models, no hot liquids in sealed cups, limited greens volume, and no way to make a shared batch in one run.",
+          "Pitchers win on range. A 48- to 72-ounce jar handles shared smoothies, frozen drinks for guests, sauces and larger recipes, and many models add speed control or programs. Kitchen systems add a processor bowl for chopping and dough, which is valuable only if that bowl comes out weekly; otherwise it is storage debt. Choose the format by your most frequent week, not your most ambitious one, and let the twenty picks narrow from there: personal cups at the compact end, mid-size pitchers in the middle, family pitchers and systems at the top.",
+        ],
+        links: [
+          { label: "Best portable blenders for smoothies", href: "/guides/best-portable-blenders-for-smoothies" },
+          { label: "Best blenders for protein shakes", href: "/guides/best-blenders-for-protein-shakes" },
+          { label: "Top 20 blenders by format", href: "/guides/top-20-blenders" },
+        ],
+      },
+      {
+        id: "cleaning-and-care",
+        eyebrow: "Ownership",
+        title: "Cleaning, care and daily ownership",
+        paragraphs: [
+          "Smoothie residue hardens fast, especially protein and seed blends, so cleanup design decides whether the blender stays in rotation. Personal cups rinse quickly but the blade assembly threads need attention so old residue does not build up under the seal. Pitchers are bulkier in the sink, and blade bases that do not detach need careful washing exactly as the manual directs. A warm-water rinse immediately after pouring prevents most scrubbing; dried smoothie on plastic is a self-inflicted chore.",
+          "Check dishwasher guidance for your exact container, lid and blade assembly rather than assuming every part can go in. Heat and detergent can cloud some plastics and age seals over time, and replacement cups, lids and gaskets should be available for the exact model if you plan years of daily use. Store the jar with the lid ajar if the manual allows, so trapped moisture does not create odors. These ownership details rarely appear in headline specs, yet they are the difference between a blender used daily and one that migrates to a cabinet.",
+        ],
+        bullets: [
+          "Rinse immediately; dried protein residue is the hard case.",
+          "Clean cup threads and seals, not only the cup walls.",
+          "Follow exact-model dishwasher guidance for each part.",
+          "Confirm replacement cups, lids and seals exist for your model.",
+        ],
+      },
+      {
+        id: "safety",
+        eyebrow: "Safety",
+        title: "Smoothie blender safety basics",
+        paragraphs: [
+          "Blender safety is mostly about respecting pressure, heat and moving blades. Sealed personal cups should not be used for hot liquids unless the manufacturer explicitly rates that exact cup for it, because steam pressure can force the seal. Vented pitchers still need the lid secured and the vent used as directed for warm blends. Never exceed the maximum liquid line, especially with frozen loads that expand as they circulate and foam.",
+          "Keep hands, utensils and tampers out of the jar while the motor runs, and unplug or fully stop the machine before clearing a stall. Inspect cups and pitchers for cracks, and retire damaged containers rather than blending through a weakness. Children should not operate or clean blade assemblies. None of this is complicated, but it belongs in a buying decision: a model whose lid, cup and controls you understand and can handle half-asleep at 7 a.m. is safer than a more powerful machine that invites shortcuts.",
+        ],
+      },
+      {
+        id: "buying-checklist",
+        eyebrow: "Checklist",
+        title: "Before you order: the smoothie blender checklist",
+        paragraphs: [
+          "Run this checklist against the exact listing for whichever of the twenty picks you choose, because bundles and included accessories vary by seller and over time. Confirm the container size and maximum liquid line, the stated wattage, how many cups and lids are included, whether the blade assembly detaches, and what the dishwasher guidance says. If warranty length, program count or container material matters to you and our catalog does not state it, treat it as not stated — verify listing or manual before ordering rather than assuming.",
+          "Finally, compare the complete cost of the format, not only the base unit: extra cups for a second person, a replacement seal in year two, or a processor bowl you will genuinely use. Prices change weekly, which is why this guide prints none; check the current price on Amazon against the serving size and cleanup burden you will live with. The best smoothie blender is the one whose format fits your routine so well that making the drink stays easier than skipping it.",
+        ],
+        bullets: [
+          "Container size and maximum liquid line confirmed.",
+          "Cup, lid and blade contents verified on the exact listing.",
+          "Dishwasher guidance checked per part.",
+          "Warranty and programs verified if not stated in our catalog.",
+          "Current price compared against format fit, not wattage alone.",
+        ],
+        links: [
+          { label: "How we choose", href: "/methodology" },
+          { label: "Best small blender for smoothies", href: "/guides/best-small-blender-for-smoothies" },
+        ],
+      },
   {
         "id": "smoothies-and-ice",
         "eyebrow": "Merged guide",
