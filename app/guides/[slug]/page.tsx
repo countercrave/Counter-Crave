@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { GuideCard } from "../../components/GuideCard";
 import { PickCard } from "../../components/PickCard";
 import { ProductCard } from "../../components/ProductCard";
+import { VideoFacade } from "../../components/VideoFacade";
 import { getGuide, guides } from "../../data/guide-data";
 import {
   categoryNames,
@@ -193,7 +194,19 @@ export default async function GuidePage({ params }: GuidePageProps) {
           step: cleaningSteps.map((step) => ({ "@type": "HowToStep", name: step.title, text: step.body })),
         }
       : null;
-  const schemas = [articleSchema, faqSchema, productListSchema, specialGuideSchema].filter(Boolean);
+  const videoSchema = guide.videoId
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        name: guide.videoTitle ?? guide.title,
+        description: guide.description,
+        thumbnailUrl: [`https://i.ytimg.com/vi/${guide.videoId}/hqdefault.jpg`],
+        embedUrl: `https://www.youtube-nocookie.com/embed/${guide.videoId}`,
+        contentUrl: `https://www.youtube.com/watch?v=${guide.videoId}`,
+        publisher: { "@type": "Organization", name: "CounterCrave" },
+      }
+    : null;
+  const schemas = [articleSchema, faqSchema, productListSchema, specialGuideSchema, videoSchema].filter(Boolean);
 
   return (
     <main id="main-content">
@@ -247,6 +260,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <nav>
             <a href="#quick-answer">Quick answer</a>
             <a href="#top-picks">Top picks</a>
+            {guide.videoId && <a href="#watch">Watch</a>}
             {guide.contentSections?.map((section) => <a href={`#${section.id}`} key={section.id}>{section.eyebrow}</a>)}
             <a href="#how-to-choose">{isEditorial ? "Core principles" : "How to choose"}</a>
             <a href="#decision-rules">Decision rules</a>
@@ -290,7 +304,20 @@ export default async function GuidePage({ params }: GuidePageProps) {
           </div>
         </section>
 
-
+        {guide.videoId && (
+          <section className="article-wide guide-video" id="watch">
+            <div className="section-heading section-heading-tight">
+              <div>
+                <span className="eyebrow">Watch</span>
+                <h2>{guide.videoTitle ?? "Watch the video version"}</h2>
+              </div>
+              <p>
+                The same shortlist in video form on the CounterCrave YouTube channel. It loads only when you press play, so this page stays fast.
+              </p>
+            </div>
+            <VideoFacade videoId={guide.videoId} title={guide.videoTitle ?? guide.title} />
+          </section>
+        )}
 
         <article className="article-content guide-detail">
           <div className="guide-detail-divider">

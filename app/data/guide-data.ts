@@ -63,6 +63,10 @@ export type Guide = {
   picksHeading?: string;
   picksIntro?: string;
   contentSections?: GuideContentSection[];
+  /** Matching CounterCrave YouTube video. Set only when the video ID is stable
+      (published or final scheduled copy) — never a pending-replacement ID. */
+  videoId?: string;
+  videoTitle?: string;
 };
 
 const updated = "August 22, 2026";
@@ -3969,13 +3973,44 @@ function withAmazonImage(guide: Guide): Guide {
   return { ...guide, image: lead.src, imageAlt: lead.alt };
 }
 
+/**
+ * Guides whose matching CounterCrave YouTube video already has a stable ID.
+ * New articles may set videoId/videoTitle directly on the guide object instead.
+ * Do NOT add pending-replacement or not-yet-uploaded videos here: their IDs
+ * change or do not exist yet. See video-article-mapping in the goal workspace.
+ */
+const guideVideos: Record<string, { videoId: string; videoTitle: string }> = {
+  "top-10-rice-cookers": {
+    videoId: "JcHs_UlBNR4",
+    videoTitle: "Watch: Rice Cookers for a Family of 4 (2027)",
+  },
+  "best-blender-for-smoothies": {
+    videoId: "ZVxpX3xaRJQ",
+    videoTitle: "Watch: Blenders for Frozen Fruit Under $50 (2027)",
+  },
+  "best-small-coffee-maker": {
+    videoId: "OhV79k1tBL8",
+    videoTitle: "Watch: Small Coffee Makers (2027)",
+  },
+  "top-10-wine-coolers": {
+    videoId: "ThfeEe2NYHU",
+    videoTitle: "Watch: Small Wine Coolers (2027)",
+  },
+};
+
+function withVideo(guide: Guide): Guide {
+  const video = guideVideos[guide.slug];
+  if (!video || guide.videoId) return guide;
+  return { ...guide, videoId: video.videoId, videoTitle: video.videoTitle };
+}
+
 export const guides: Guide[] = [
   ...coreGuides,
   ...airFryerGuideAdditions,
   ...smallApplianceGuideAdditions,
   ...kitchenGuideAdditions,
   ...listicleGuides,
-].map(withPublishedCounts).map(withAmazonImage);
+].map(withPublishedCounts).map(withAmazonImage).map(withVideo);
 
 export const getGuide = (slug: string) =>
   guides.find((guide) => guide.slug === slug);
