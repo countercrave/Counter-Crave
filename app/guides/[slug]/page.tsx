@@ -259,6 +259,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <strong>Jump to</strong>
           <nav>
             <a href="#quick-answer">Quick answer</a>
+            {picks.length > 0 && <a href="#table-of-contents">Contents</a>}
             <a href="#top-picks">Top picks</a>
             {guide.videoId && <a href="#watch">Watch</a>}
             {guide.contentSections?.map((section) => <a href={`#${section.id}`} key={section.id}>{section.eyebrow}</a>)}
@@ -277,14 +278,22 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <span className="eyebrow">Quick answer</span>
             <h2>{guide.verdict}</h2>
             <p>{guide.verdictReason}</p>
-            <div className="verdict-links">
-              {picks.map((pick, index) => (
-                <a href={`#pick-${index + 1}`} key={pick.key}>
-                  <span>{index + 1}</span> {pick.name}
-                </a>
-              ))}
-            </div>
           </section>
+
+          {picks.length > 0 && (
+            <nav className="guide-toc-box" id="table-of-contents" aria-label="Table of contents — ranked picks">
+              <span className="eyebrow">In this guide</span>
+              <h2>Table of contents</h2>
+              <p>The ranked picks at a glance — tap a name to jump straight to its card below.</p>
+              <div className="verdict-links guide-toc-links">
+                {picks.map((pick, index) => (
+                  <a href={`#pick-${index + 1}`} key={pick.key}>
+                    <span>{index + 1}</span> {pick.name}
+                  </a>
+                ))}
+              </div>
+            </nav>
+          )}
 
         </article>
 

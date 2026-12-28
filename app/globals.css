@@ -2861,3 +2861,19 @@ table a:hover {
   .video-facade-play { width: 58px; height: 58px; }
   .video-facade-label { padding: 22px 14px 12px; }
 }
+
+/* Quick answer + table of contents as two separate boxes (2026-12-28) */
+.guide-toc-box { scroll-margin-top: 176px; margin-top: 26px; padding: 28px 34px 31px; background: var(--surface); border: 2px solid var(--ink); border-radius: var(--radius); box-shadow: 6px 6px 0 var(--enamel-soft); }
+.guide-toc-box h2 { margin: 10px 0 8px; font-size: clamp(1.45rem, 3vw, 2rem); }
+.guide-toc-box > p { margin: 0; color: var(--ink-2); font-size: .98rem; line-height: 1.6; }
+.guide-toc-links { margin-top: 20px; }
+.guide-toc-links a { background: var(--butter-soft); }
+.guide-toc-links a:hover, .guide-toc-links a:focus-visible { background: var(--butter); }
+@media (max-width: 800px) {
+  .guide-toc-box { scroll-margin-top: 24px; }
+}
+@media (max-width: 600px) {
+  .guide-toc-box { margin-top: 20px; padding: 24px 20px 26px; box-shadow: 4px 4px 0 var(--enamel-soft); }
+  .guide-toc-links { gap: 10px; }
+  .guide-toc-links a { max-width: 100%; }
+}
