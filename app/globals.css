@@ -2932,3 +2932,35 @@ table a:hover {
     max-width: calc(100% - 84px);
   }
 }
+
+/* Text visibility audit (Saahil 2026-12-28: "visibility dekh liya karo har jagah").
+   Root cause of the blender-guide screenshot: the section figure inside the
+   dark-green .guide-detail-divider inherited the light-background caption
+   colour --ink-2 (#4f5a56 on #07332e = 1.92:1, unreadable). Captions and
+   other small text on every dark surface now use cream/white (13:1), and
+   the few other sub-AA pairs found in the audit are lifted to AA. */
+.guide-detail-divider .section-figure figcaption,
+.guide-detail-divider figcaption,
+.article-callout figcaption,
+.section-dark figcaption,
+.hub-method figcaption,
+.master-list figcaption {
+  color: #fff8e6;
+  font-weight: 600;
+}
+.section-figure figcaption { font-weight: 500; }
+.article-hero-media figcaption { color: var(--ink); font-weight: 600; }
+.page-hero-media figcaption { color: var(--ink-2); font-weight: 600; }
+.section-dark .section-heading > p { color: rgba(255, 255, 255, 0.86); }
+.section-dark .eyebrow:not(.eyebrow-light) { color: var(--butter); }
+.article-callout a:not(.button),
+.master-list a,
+.guide-detail-divider a {
+  color: var(--butter-soft);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.brand-light small { color: rgba(255, 255, 255, 0.85); }
+.header-search-results a:hover span,
+.header-search-results a:focus-visible span { color: var(--paprika-deep); }
