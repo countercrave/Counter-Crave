@@ -53,6 +53,10 @@ const sectionCopy: Record<string, { title: string; description: string }> = {
     title: "Buy for the crust you want and the outlet you have.",
     description: "Indoor electric, rotating and outdoor pizza ovens compared by temperature, stone and power draw.",
   },
+  "electric-kettles": {
+    title: "Match the kettle to what you actually drink.",
+    description: "Family-size glass, loose-leaf tea infuser, gooseneck pour-over and dial temperature-control kettles compared by capacity, presets and materials.",
+  },
 };
 
 export default function GuidesPage() {
