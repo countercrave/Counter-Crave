@@ -34,6 +34,10 @@ type BuyingGuideConfig = {
   ownershipBullets: string[];
   updated?: string;
   updatedIso?: string;
+  readTime?: string;
+  picksIntro?: string;
+  videoId?: string;
+  videoTitle?: string;
   extraSections?: GuideContentSection[];
   criteria: GuideCriterion[];
   decisionRules: string[];
@@ -76,7 +80,7 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
     imageAlt: config.title,
     updated: config.updated ?? updated,
     updatedIso: config.updatedIso,
-    readTime: "28 min read",
+    readTime: config.readTime ?? "28 min read",
     verdict: config.verdict,
     verdictReason: config.verdictReason,
     intro: config.intro,
@@ -88,6 +92,7 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
     })),
     picksHeading: config.picksHeading,
     picksIntro:
+      config.picksIntro ??
       "Use the award to find your starting point, read the watchout, then compare the rest of the field below before buying.",
     contentSections,
     criteria: config.criteria,
@@ -95,6 +100,7 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
     mistakes: config.mistakes,
     faqs: config.faqs,
     contentType: "buying",
+    ...(config.videoId ? { videoId: config.videoId, videoTitle: config.videoTitle } : {}),
   };
 }
 
@@ -650,46 +656,321 @@ export const smallApplianceGuideAdditions: Guide[] = [
   }),
   buyingGuide({
     slug: "best-coffee-makers-for-stove-top",
-    title: "Best Coffee Makers for Stovetop: 60 Moka Pots and Percolators Compared",
+    title: "Best Coffee Makers for Stovetop in 2027: Moka Pots and a Percolator Compared",
     category: "coffee-makers",
     eyebrow: "Stovetop coffee guide",
-    description:
-      "Compare 60 stovetop coffee makers by moka or percolator method, cup definition, hob compatibility, handle clearance, gasket care and the brew style each design produces.",
-    verdict: "The Bialetti Moka Express six-cup is the best classic starting point for concentrated stovetop coffee.",
-    verdictReason:
-      "Its established aluminum moka format and six espresso-cup size suit buyers who want a rich concentrated brew. The stainless Bialetti Venus is the induction-oriented comparison; the Farberware Yosemite is the better fit for a larger percolated pot.",
+    description: "The best coffee makers for stovetop brewing in 2027, comparing a classic Bialetti moka pot, an induction-ready stainless moka pot, and a Farberware percolator, with honest cup-size math, hob safety, technique, and care.",
+    updated: "December 28, 2026",
+    updatedIso: "2026-12-28",
+    readTime: "15 min read",
+    verdict: "Start with the moka format, and choose between the classic and induction-ready versions by your hob, not by marketing.",
+    verdictReason: "A moka pot makes concentrated coffee quickly with no electricity, paper filters, or pods, suiting one or two drinkers who dilute to taste or add milk. Choose the Bialetti New Venus Induction if induction matters, because its catalog listing states suitability for all hob types including induction. Choose the classic Bialetti Moka Express for the traditional format on a compatible hob. Choose the Farberware Yosemite percolator only for a larger, repeatedly cycled pot. None is a pump espresso machine, and none was lab-tested by us; this refresh rests on catalog-verified facts and clear limits where the catalog is silent.",
     intro: [
-      "Stovetop coffee makers are not one category of drink. A moka pot passes pressurized hot water through coffee to produce a concentrated brew; a percolator repeatedly circulates hot water and makes a larger, more traditional pot. A stovetop French press or camp brewer adds another method entirely.",
-      "Cup labels are especially misleading here. Six moka cups are small servings, not six diner mugs. Compare fluid ounces or milliliters, then decide whether the result will be served straight, diluted or shared. Filling below the intended basket level can change brewing behavior, so choose the normal batch rather than an oversized pot for rare guests.",
-      "Hob compatibility is a safety and fit question. Aluminum moka pots may not work directly on induction, while stainless designs vary in base construction and minimum burner detection. Match base diameter to the stove, keep handles away from flame and follow the model's heat and cooling instructions.",
+      "Searching for the best stovetop coffee maker sounds simple until the cup sizes stop making sense. A six-cup moka pot does not make six American mugs, an eight-cup percolator counts differently again, and an aluminum pot that works beautifully on gas may sit useless on induction. This December 28, 2026 refresh for 2027 searchers separates those issues before naming picks, because the wrong format bought for the wrong hob is the most common stovetop disappointment, and it is avoidable with honest arithmetic and compatibility checking.",
+      "Stovetop brewing has two families here. A moka pot uses steam pressure in a sealed lower chamber to push hot water upward through ground coffee into an upper chamber, producing concentrated, heavy-bodied coffee closer in strength to espresso than drip, though not true pump espresso. A percolator boils water up a central tube, showers it over grounds, drains it back, and cycles it repeatedly through already brewed coffee. That recirculation makes a fuller pot, but timing and heat matter more, because every extra cycle extracts more and can turn the pot bitter.",
+      "Cup math is where buyers need protection from assumptions. One moka cup is a small espresso-style serving, roughly one and a half to two fluid ounces in general usage, not an eight-ounce mug. The clearest catalog example here is the Bialetti New Venus Induction: six cups and 7.9 ounces total, about 1.3 ounces per named cup. That is roughly one modest mug of concentrate, two smaller servings, or the base for two diluted Americano-style drinks. If your household drinks three large mugs each morning, a six-cup moka pot means repeated brews.",
+      "Hob compatibility comes before tradition or nostalgia. Induction hobs heat ferromagnetic cookware, so a stainless model explicitly listed for induction is a different purchase from a classic aluminum-style moka pot whose listing here does not state induction suitability. Glass and ceramic hobs raise questions about base diameter, flat contact, and scratching. Gas raises flame questions: flame should stay under the base, never licking toward the handle or safety valve. Your exact model and hob manuals outrank any general guide, including this one.",
+      "Once those cautions are clear, the appeal is real. A stovetop brewer has no pump, electronics, pods, or much storage bulk. It suits a cabin, rental kitchen, or campsite where flame rules allow it, and rewards a simple routine: medium-fine grounds for moka, level and untamped, moderate heat, and prompt removal when flow turns pale and sputtering. Percolator owners trade simplicity for volume. Either way, gaskets, clean filters, and dry storage matter more than chasing a mythical perfect pot.",
+      "Below, three catalog-verified picks are compared without prices, star ratings, or invented specifications. Where the catalog does not state ounces or induction compatibility, this guide says so and tells you to verify the listing and manual. That restraint matters in 2027, because listings change and variants multiply; checking base material, total ounces, and hob type will serve you longer than another superlative."
     ],
-    picksHeading: "Three Amazon stovetop picks for moka, induction and larger percolated coffee",
+    picksHeading: "The stovetop picks, by format and hob",
+    picksIntro: "These picks cover the decisions that divide buyers: classic moka tradition, induction-ready stainless moka brewing, and percolator volume. Read the watchouts as part of the recommendation, because cup size and hob fit decide whether a good pot suits your kitchen.",
     picks: [
-      { asin: "B00004RFRU", award: "Best classic moka pot", reason: "The six-cup aluminum Bialetti Moka Express is the clearest traditional starting point for concentrated Italian-style stovetop coffee.", watchout: "Aluminum compatibility and small moka-cup sizing must match the stove and serving plan." },
-      { asin: "B07ZKZXM4B", award: "Best stainless induction option", reason: "The Bialetti Venus uses a stainless design advertised for multiple hob types, including induction.", watchout: "Confirm the exact base diameter works with the induction zone and note that six cups is only 7.9 ounces in this listing." },
-      { asin: "B00005NCWQ", award: "Best larger stovetop percolator", reason: "The eight-cup Farberware Yosemite suits buyers who prefer a larger classic percolated-coffee batch.", watchout: "Percolator flavor and timing differ substantially from moka brewing and need heat attention." },
+      {
+        "asin": "B00004RFRU",
+        "award": "Best classic moka pot format",
+        "reason": "The Bialetti Moka Express is the traditional six-cup moka format, counted in small moka or espresso-style cups, in the classic aluminum-style design described in the existing guide. It suits one or two drinkers who want concentrated coffee, diluted or with milk, without electricity or paper filters, and it benefits from the large body of shared technique around grind, heat, and gasket replacement.",
+        "watchout": "Exact ounces are not stated in the catalog for this ASIN, so do not borrow a figure from another model; verify the exact listing and manual. Induction is also not stated here, and aluminum moka pots generally need an adapter plate on induction if usable at all, so verify your exact model and hob."
+      },
+      {
+        "asin": "B07ZKZXM4B",
+        "award": "Best induction moka pot",
+        "reason": "The Bialetti New Venus Induction is a stainless steel six-cup moka pot listed at 7.9 ounces and suitable for all hob types including induction in its catalog title. That explicit induction statement and stated total volume make it the clearest choice for induction households and for planning servings from real ounces rather than a cup count.",
+        "watchout": "Six cups means 7.9 ounces total, about one modest mug of concentrate, not six mugs. Confirm your hob minimum pan-detection diameter and the exact manual, because induction use still depends on base size and cooktop sensing."
+      },
+      {
+        "asin": "B00005NCWQ",
+        "award": "Best percolator for a fuller pot",
+        "reason": "The Farberware Classic Stainless Steel Yosemite Percolator is an eight-cup stainless steel percolator for households wanting a larger pot in one brew rather than concentrated moka servings. Its recirculating extraction can serve several drinkers or a long morning, provided heat and timing are watched. It is the volume choice here, not the concentrated-coffee choice.",
+        "watchout": "Ounces and induction compatibility are not stated in the catalog for this ASIN, so verify both before buying, especially for induction or glass-ceramic hobs. Continued cycling after the coffee is strong enough will over-extract and turn the pot bitter."
+      }
     ],
-    formatTitle: "Choose moka or percolator by the drink—not by appearance",
-    formatIntro: "Both sit on a burner, but they use different extraction cycles and produce different volumes and strengths.",
-    formatBullets: ["Moka pots make a small concentrated brew for straight coffee or milk drinks.", "Percolators make a larger pot with a circulating brew cycle.", "Stainless models may support induction when the base is compatible.", "Aluminum moka pots are light and traditional but need material-appropriate care.", "Camping formats need stable placement and handle control over the intended heat source."],
-    ownershipTitle: "Heat control and gasket care determine repeatability",
-    ownershipIntro: "Stovetop brewing is hands-on. Use the burner size and heat recommended for the exact brewer and stay present during the cycle.",
-    ownershipBullets: ["Keep flame within the base so it cannot reach the handle.", "Use the specified water level and do not cover a safety valve.", "Fill and level the coffee basket without compacting unless instructions say otherwise.", "Replace worn moka gaskets and inspect filters and threads.", "Let hot metal cool safely before disassembly or washing."],
+    formatTitle: "Moka pot vs percolator: extraction decides the cup",
+    formatIntro: "Format determines strength, serving size, timing, cleanup, and forgiveness when you are distracted. Choose extraction first, then the model.",
+    formatBullets: [
+      "Moka extraction is one upward pass under steam pressure, producing concentrated coffee many people dilute with hot water or milk.",
+      "Percolator extraction recirculates brewed coffee through grounds repeatedly, so strength builds with cycles and timing prevents bitterness.",
+      "Moka cups are small espresso-style servings; six cups at 7.9 ounces total on the Venus shows why mug drinkers must convert first.",
+      "Percolator labels suggest a shared pot, but the Farberware entry here states no ounces, so eight-cup still needs verification.",
+      "Moka technique centers on grind, untamped dose, moderate heat, and stopping as flow pales; percolator technique centers on gentle perking.",
+      "Neither format makes true pump espresso or steams milk; compare electric options instead of forcing a stovetop pot to imitate them."
+    ],
+    ownershipTitle: "Ownership: gaskets, cleaning, and storage",
+    ownershipIntro: "A stovetop brewer can last years if small consumable parts and cleaning habits are treated as ownership, not surprises.",
+    ownershipBullets: [
+      "Inspect the moka gasket for flattening, cracks, or hardening, and replace it with the correct exact-model size when sealing suffers.",
+      "Keep filter plate and basket holes clear; trapped oils and fines flatten flavor and make flow uneven.",
+      "Rinse promptly, dry fully, and store loosely assembled, because damp sealed chambers encourage stale odors and corrosion.",
+      "Treat dishwasher guidance as model-specific; aluminum is commonly hand-washed, and handles, gaskets, and valves need manual permission.",
+      "Never defeat the safety valve; if it is damaged, blocked, or corroded, stop use and follow manufacturer guidance.",
+      "Store coffee separately and buy modest quantities, because stale grounds make any format taste flat."
+    ],
+    extraSections: [
+      {
+        "id": "cup-size-math",
+        "eyebrow": "Serving math",
+        "title": "How many ounces in a 6-cup moka pot?",
+        "paragraphs": [
+          "Six-cup has no universal ounce value across brands and models, which is why stated ounces matter. Here, the Bialetti New Venus Induction gives a concrete catalog figure: six cups, 7.9 ounces total, about 1.3 ounces per named cup. Two named cups make a short strong coffee; the whole pot makes roughly one modest mug of concentrate, or two Americano-style drinks with hot water added. Plan from the total, never from the word cup.",
+          "For the classic Bialetti Moka Express here, exact ounces are not stated in the catalog for its ASIN, so this page prints no borrowed number. Sizes vary and listings are copied between variants; a wrong figure creates the classic complaint that a family pot brewed one mug. Find total ounces or milliliters for the exact variant, divide by how you drink, then decide if one brew covers your household."
+        ],
+        "bullets": [
+          "Convert every cup claim to total ounces or milliliters before comparing.",
+          "Treat one moka cup as a small espresso-style serving, not a mug.",
+          "Use the Venus 7.9-ounce total as the worked example here.",
+          "Count dilution honestly; concentrate plus water stretches servings but changes strength.",
+          "Three large daily mugs mean repeated brews or a different format."
+        ]
+      },
+      {
+        "id": "hob-safety",
+        "eyebrow": "Compatibility and safety",
+        "title": "Induction, glass-ceramic, gas, and base diameter",
+        "paragraphs": [
+          "Induction is a material question first. The hob energizes ferromagnetic cookware, so the Venus earns its place because its catalog title states suitability for all hob types including induction. A classic aluminum-style moka pot differs: induction is not stated for the Moka Express ASIN here, and aluminum generally requires an adapter plate on induction, with slower heating as the trade-off. Verify the exact model, because similar-looking pots come in different materials.",
+          "Geometry matters on every hob. The base should sit flat, match the burner or zone sensibly, and meet any minimum detection diameter. On gas, keep flame under the base and away from handle, gasket, and safety valve; high heat scorches coffee and heats handles. On glass or ceramic, lift rather than drag, keep the base clean and dry, and follow both manuals. Never leave a pressurized brewer unattended or fill above the safety-valve level where that rule applies."
+        ],
+        "bullets": [
+          "Confirm induction suitability for the exact ASIN and variant.",
+          "Check base diameter against your induction zone minimum.",
+          "Keep gas flames under the base, clear of handle and valve.",
+          "Lift pots on glass-ceramic; never slide a gritty base.",
+          "Stay nearby and follow fill-line and valve instructions."
+        ],
+        "links": [
+          {
+            "label": "Best small coffee maker guide",
+            "href": "/guides/best-small-coffee-maker"
+          },
+          {
+            "label": "How we evaluate products",
+            "href": "/methodology"
+          }
+        ]
+      },
+      {
+        "id": "brewing-technique",
+        "eyebrow": "Technique",
+        "title": "Grind, dose, and heat: a calm stovetop routine",
+        "paragraphs": [
+          "Good moka coffee is restraint. Use medium-fine grounds, finer than drip but not powder-fine espresso grind, fill the basket level without tamping, and wipe the rim so the gasket seals. Tamping restricts flow and encourages sputtering and bitterness. Moderate heat and removing the pot as the stream pales improve more cups than accessories. Brew times vary by hob, fill, and grind, so treat general ranges as starting points and follow your manual.",
+          "Percolator technique is restraint of another kind. Perk gently rather than boiling violently, watch color and aroma, and stop when strength is right. Because brewed coffee recirculates through grounds, extra minutes are extraction, not harmless warming. If the pot tastes harsh, shorten active perking, lower heat, or coarsen grind slightly before blaming beans."
+        ],
+        "bullets": [
+          "Moka: medium-fine grind, level basket, no tamping, clean rim.",
+          "Moka: moderate heat; remove as flow pales and sputters.",
+          "Percolator: gentle perking and stop cycles before bitterness.",
+          "Change one variable at a time to learn what helped.",
+          "Follow the exact manual where it differs from general advice."
+        ],
+        "steps": [
+          {
+            "title": "Prepare the basket",
+            "body": "For moka, add medium-fine grounds, level without pressing, and wipe the rim clean so the gasket seals evenly."
+          },
+          {
+            "title": "Fill and assemble",
+            "body": "Add water to the manual level, never above the safety valve where applicable, then hand-tighten chambers without forcing the handle."
+          },
+          {
+            "title": "Heat moderately",
+            "body": "Match flame or zone to the base, stay nearby, and watch for steady flow rather than aggressive sputtering."
+          },
+          {
+            "title": "Stop on time",
+            "body": "Remove moka as flow pales, or stop percolator cycling at the right strength, then serve promptly."
+          }
+        ]
+      },
+      {
+        "id": "comparison-table",
+        "eyebrow": "Side by side",
+        "title": "The three picks compared on stated facts",
+        "paragraphs": [
+          "This table uses only facts stated for these catalog entries, or clearly labeled not stated. Borrowed ounces or induction claims are how buyers end up with a pot that fits neither hob nor household. Where a cell says verify, treat that check as part of the purchase, ideally before checkout rather than after delivery.",
+          "Read by decision, not rank. Induction households start with the Venus. Traditional-format buyers with a compatible hob start with the Moka Express. Households wanting a fuller shared pot start with the Yosemite percolator and accept timing discipline. If none describes you, a single-serve or small electric brewer may fit better."
+        ],
+        "bullets": [
+          "Stated facts and not-stated labels are both useful information.",
+          "Induction need points to the Venus, subject to base checks.",
+          "Concentrated servings point to moka, sized by total ounces.",
+          "A fuller shared pot points to the percolator, with timing accepted.",
+          "Verify every not-stated cell before buying the exact variant."
+        ],
+        "table": {
+          "caption": "Catalog-stated facts for the three stovetop picks",
+          "columns": [
+            "Pick",
+            "Format and stated size",
+            "Material and hob facts"
+          ],
+          "rows": [
+            [
+              "Bialetti Moka Express (B00004RFRU)",
+              "Moka pot, 6 moka cups; exact ounces not stated in catalog",
+              "Classic aluminum-style format; induction not stated, verify model and adapter need"
+            ],
+            [
+              "Bialetti New Venus Induction (B07ZKZXM4B)",
+              "Moka pot, 6 cups, 7.9 oz total stated",
+              "Stainless steel; suitable for all hob types including induction per catalog title"
+            ],
+            [
+              "Farberware Yosemite Percolator (B00005NCWQ)",
+              "Percolator, 8-cup; ounces not stated in catalog",
+              "Stainless steel; induction not stated, verify listing and manual"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Best single-serve coffee maker guide",
+            "href": "/guides/best-single-serve-coffee-maker"
+          },
+          {
+            "label": "Affiliate disclosure",
+            "href": "/disclosure"
+          }
+        ]
+      },
+      {
+        "id": "materials-care",
+        "eyebrow": "Materials and care",
+        "title": "Aluminum vs stainless steel, gaskets, and dishwashers",
+        "paragraphs": [
+          "Classic aluminum-style moka pots are light, traditional, and responsive on suitable hobs, but aluminum finishes are commonly hand-washed because dishwasher detergents can dull them. Stainless steel, in the Venus and Yosemite here, suits buyers preferring that material, and the Venus adds stated induction suitability. Neither material excuses neglect: old oils, hard-water scale, and damp storage spoil flavor, and descaling should follow the exact manual.",
+          "The gasket is forgotten until coffee leaks from the seam. Heat, pressure, and oils age it, so inspect during cleaning, keep a correct-size spare for daily brewing, and replace it when flattened, cracked, or no longer sealing with normal hand-tightening. On dishwashers, follow the manual part by part; a stainless body does not make handles, gaskets, and valves dishwasher-safe."
+        ],
+        "bullets": [
+          "Hand-wash aluminum unless the exact manual allows dishwasher use.",
+          "Inspect gaskets for flattening, cracks, and hardening; keep spares.",
+          "Clear filter holes and rinse oils promptly to protect flow.",
+          "Dry fully and store loosely assembled, never sealed damp.",
+          "Descale only by methods the manual allows for your material."
+        ]
+      },
+      {
+        "id": "who-for-skip",
+        "eyebrow": "Fit check",
+        "title": "Who stovetop coffee suits, and who should skip it",
+        "paragraphs": [
+          "Stovetop suits small households, concentrated-coffee drinkers, and cabin or campsite cooks where flame rules allow a burner. Renters and dorm residents must check rules first: many dormitories prohibit open flames and some restrict hot plates, and a moka pot on an allowed electric hob is a different question from a prohibited gas burner. Never improvise around a fire rule.",
+          "Skip stovetop for several large mugs at once, true pump espresso with steamed milk, programmable timing, or walk-away brewing. Those are legitimate needs electric formats serve better. Compare one-cup, small, and espresso guides honestly rather than resenting a moka pot for not being a cafe machine. The best choice is the format, ounces, and hob fit you verified before arrival."
+        ],
+        "bullets": [
+          "Choose moka for concentrated servings, dilution, and separate milk.",
+          "Choose percolator for a fuller shared pot with active timing.",
+          "Check camping, rental, and dorm flame rules before buying.",
+          "Skip stovetop for programmable or true espresso needs.",
+          "Verify ounces, material, and hob fit before checkout."
+        ],
+        "links": [
+          {
+            "label": "Best 1-cup coffee brewers guide",
+            "href": "/guides/best-1-cup-coffee-brewers"
+          },
+          {
+            "label": "Best home espresso machines guide",
+            "href": "/guides/best-home-espresso-machines"
+          }
+        ]
+      }
+    ],
     criteria: [
-      { title: "Brewing method", body: "Moka and percolator systems create different strength, volume and timing." },
-      { title: "Actual capacity", body: "Translate stated cups into fluid volume before choosing a size." },
-      { title: "Hob compatibility", body: "Material and base diameter determine whether an induction or small burner recognizes the brewer." },
-      { title: "Handle safety", body: "Shape and placement should keep fingers and the handle away from direct heat." },
-      { title: "Replaceable seals", body: "Gaskets and filters are wear parts in many moka pots; availability supports longer ownership." },
+      {
+        "title": "Format before brand",
+        "body": "Decide moka concentration versus percolator volume first, because extraction determines strength, servings, timing, and cleanup more than any badge. A famous brand in the wrong format still brews the wrong coffee."
+      },
+      {
+        "title": "Total ounces, not cup labels",
+        "body": "Convert cup claims to total ounces for the exact variant. The Venus states 7.9 ounces for six cups; where ounces are not stated, verify rather than borrowing figures from similar models."
+      },
+      {
+        "title": "Hob compatibility verified exactly",
+        "body": "Match material, induction statement, base diameter, and flat contact to your hob manual. Induction, glass-ceramic, and gas impose different constraints, and similar variants can differ in the decisive fact."
+      },
+      {
+        "title": "Technique you will actually do",
+        "body": "Moka asks for grind control, an untamped basket, and prompt removal from heat; percolating asks for watched cycles. Choose the routine you will repeat on a tired weekday."
+      },
+      {
+        "title": "Maintainable parts and spares",
+        "body": "Gaskets and filters are consumable in practice, so favor models whose correct replacements you can identify by exact size. A pot that cannot seal is not durable, however solid it feels."
+      },
+      {
+        "title": "Honest limits and safety",
+        "body": "Respect fill lines, safety valves, flame placement, and fire rules, and accept no pot here is a pump espresso machine. Clear limits prevent disappointment and unsafe improvisation."
+      }
     ],
-    decisionRules: ["Choose moka for concentrated coffee.", "Choose a percolator for a larger classic pot.", "Confirm induction compatibility by exact model.", "Size by ounces, not only cups.", "Choose a model with available gaskets and filters."],
-    mistakes: ["Treating moka cups as full mugs.", "Using an incompatible induction base.", "Letting flame extend beyond the base.", "Compacting grounds against instructions.", "Opening a hot brewer before it is safe."],
+    decisionRules: [
+      "If your hob is induction, start with a model whose exact listing states induction suitability, such as the Venus, and confirm base detection.",
+      "If you drink one or two concentrated servings, choose moka sized by total ounces, not its cup label.",
+      "If several people drink from one brew, consider the percolator and accept timing its cycles.",
+      "If ounces or induction compatibility are not stated, verify listing and manual before ordering.",
+      "If you want true espresso and steamed milk daily, compare home espresso machines instead.",
+      "If dorm, rental, or campsite rules prohibit your heat source, follow them and choose an allowed format.",
+      "If you will not replace gaskets and clean filters, choose a simpler electric brewer you will maintain."
+    ],
+    mistakes: [
+      "Reading six-cup moka as six mugs, then blaming the pot for one mug of concentrate.",
+      "Assuming every moka pot works on induction because one stainless model does.",
+      "Tamping moka grounds like pump espresso, slowing flow and encouraging bitterness.",
+      "Using maximum gas heat so flames climb toward handle, gasket, and safety valve.",
+      "Leaving a percolator cycling unattended, then calling the over-extracted pot strong.",
+      "Dishwashing aluminum and gaskets without manual permission, dulling and aging them early.",
+      "Over-tightening chambers to compensate for a flattened gasket needing replacement."
+    ],
     faqs: [
-      { question: "Is moka coffee the same as espresso?", answer: "No. It is concentrated stovetop coffee but does not use the same controlled extraction as a pump espresso machine." },
-      { question: "Do aluminum moka pots work on induction?", answer: "Usually not directly unless an adapter or specifically compatible base is provided. Confirm the exact model and stove guidance." },
-      { question: "How much is a six-cup moka pot?", answer: "Moka cups are small. Check the stated ounces or milliliters for the exact model rather than assuming six mugs." },
-      { question: "Should I tamp moka-pot coffee?", answer: "Generally no; fill and level according to the manufacturer's directions without espresso-style compaction." },
-      { question: "When should I replace the gasket?", answer: "Replace it when it hardens, cracks, leaks or no longer seals, using the exact compatible part." },
+      {
+        "question": "Is moka pot coffee the same as espresso?",
+        "answer": "No. Moka coffee is concentrated and espresso-like in strength, good diluted or with milk, but steam pressure in a moka pot is well below a pump espresso machine and does not produce true espresso extraction. Buy it for strong stovetop coffee, not as a substitute espresso machine."
+      },
+      {
+        "question": "Will an aluminum moka pot work on induction?",
+        "answer": "Generally aluminum alone does not couple with induction, so it typically needs an adapter plate if both manufacturers allow that combination, with slower heating. Induction is not stated for the classic Moka Express ASIN here, while the stainless Venus states all-hob suitability including induction, so verify your exact model."
+      },
+      {
+        "question": "How many ounces is a 6-cup moka pot?",
+        "answer": "It depends on the exact model, because a moka cup is a small espresso-style serving. The example here is the Bialetti New Venus Induction: six cups and 7.9 ounces total, about 1.3 ounces per named cup. For other models, find stated total ounces for that variant."
+      },
+      {
+        "question": "Should you tamp coffee in a moka pot?",
+        "answer": "No. Add medium-fine grounds, level gently, and wipe the rim clean, but do not tamp as for pump espresso. Pressing restricts moka flow and can cause sputtering, uneven extraction, and bitterness; a level untamped bed is what the format is designed around."
+      },
+      {
+        "question": "When should a moka pot gasket be replaced?",
+        "answer": "Replace it when flattened, cracked, hardened, or deeply stained, or when coffee leaks from the seam despite a clean rim and normal hand-tightening. No universal interval exists because brewing frequency, heat, and storage age gaskets differently, so inspect during cleaning and keep a correct spare."
+      },
+      {
+        "question": "Can a moka pot or percolator go in the dishwasher?",
+        "answer": "Only if the exact manual allows it, part by part. Aluminum finishes are commonly hand-washed to avoid dulling, and gaskets, handles, and valves need caution even with a stainless body. When in doubt, hand-wash, rinse promptly, and dry fully."
+      },
+      {
+        "question": "Why does my moka coffee taste bitter or sputter?",
+        "answer": "Common causes are excessive heat, too-fine or tamped grounds, an overfilled basket, stale coffee, or leaving the pot on heat after flow pales. Lower heat, use medium-fine untamped grounds, keep the rim clean, remove promptly, and change one variable at a time."
+      },
+      {
+        "question": "How long should a percolator perk for strong coffee?",
+        "answer": "Strength builds with each recirculation, so timing is the control and exact minutes vary with pot, fill, grind, and heat. Perk gently, watch color and aroma, taste, and stop earlier if previous pots were harsh, following manual guidance where given."
+      },
+      {
+        "question": "Can I use a stovetop coffee maker on a glass or ceramic hob?",
+        "answer": "Often yes, if both pot and cooktop manuals allow it and the base sits flat and clean. Lift rather than drag to protect the surface and match base to zone size. Induction glass tops additionally require a ferromagnetic base."
+      },
+      {
+        "question": "Can moka coffee make milk drinks or an Americano?",
+        "answer": "Yes, home-style. Dilute concentrate with hot water for an Americano-style cup, or add separately heated or frothed milk for a latte-style drink. It cannot steam milk or replicate pump espresso, so expect strong coffee plus your own milk preparation."
+      }
     ],
   }),
   buyingGuide({
@@ -949,46 +1230,308 @@ export const smallApplianceGuideAdditions: Guide[] = [
   }),
   buyingGuide({
     slug: "best-1-cup-coffee-brewers",
-    title: "Best 1-Cup Coffee Brewers: 61 Single-Cup Options Compared",
+    title: "Best 1-Cup Coffee Brewers for 2027: Pods, Grounds, or Pour-Over?",
     category: "coffee-makers",
-    eyebrow: "One-cup brewer guide",
-    description:
-      "Compare 61 one-cup brewers across pods, fresh grounds, pour-over and compact cold brew by drink size, setup time, cup clearance, cleanup and ongoing coffee cost.",
-    verdict: "Choose the brewing method before choosing the one-cup machine.",
-    verdictReason:
-      "The Keurig K-Mini Mate is the pod-first compact pick, Hamilton Beach The Scoop is the grounds-first automatic option, and the OXO Pour-Over is the simplest manual comparison. These solve different convenience and flavor priorities rather than competing on one universal score.",
+    eyebrow: "Single-serve coffee, without the guesswork",
+    description: "The best 1-cup coffee brewers for 2027 by format: a compact K-Cup pod machine, a grounds brewer for 8 to 14 ounce cups, and a manual pour-over. Cup size, cleanup, dorm and office fit, and cost per cup explained.",
+    updated: "December 28, 2026",
+    updatedIso: "2026-12-28",
+    readTime: "15 min read",
+    verdict: "Start with the format, not the brand",
+    verdictReason: "For most one-cup drinkers, the Keurig K-Mini Mate is the easiest starting point if pods suit your routine and budget. Choose the Hamilton Beach The Scoop if you prefer your own grounds in an 8 to 14 ounce cup, and the OXO Brew Single Serve Pour-Over if you already own a kettle and want no powered base.",
     intro: [
-      "One-cup coffee can mean a pod inserted into an automatic machine, fresh grounds in a small drip brewer, a manual pour-over or concentrated cold brew diluted into one drink. Fix the method first; otherwise a list mixes products with completely different effort, speed and flavor control.",
-      "Pod systems win on repeatability and cleanup. Grounds brewers reduce capsule dependence and let dose and coffee choice change. Manual pour-over needs a kettle and attention but has very few machine parts. Compact cold brew is slow rather than instant and suits a make-ahead routine.",
-      "Cup size is still central. A brewer that claims 6–14 ounces may fit a travel mug only after removing a tray. More water can weaken a fixed dose. Compare how water is added, how grounds are measured, where drips land and whether the machine can dry between uses.",
+      "A 1-cup coffee brewer sounds simple, yet it is where shoppers most often buy the wrong thing. The category mixes three different formats that happen to end with one mug: pod machines that trade flexibility for speed and almost no cleanup, single-serve grounds brewers that let you choose any coffee and adjust the dose, and manual pour-over brewers that remove the machine entirely and put temperature, pour rate, and timing in your hands. Choosing the best 1-cup coffee brewer for 2027 starts with your mornings, not a brand. Half awake and short on counter space? Pods earn their keep. Care about bean choice, strength, and running cost? Grounds usually win. Enjoy the ritual and already boil water daily? Pour-over can be the most satisfying and easiest to store.",
+      "This guide was refreshed on December 28, 2026, for people shopping into 2027, and it is deliberately narrower than a general single-serve roundup. We kept three catalog-verified brewers, one per format, so every claim can be traced to a listing rather than marketing copy. A transparency note matters here: our screening removed pod-only consumable listings from the comparison, because coffee pod packs are not brewers and including them would inflate the pick count without helping you choose a machine. Our methodology page explains how listings are screened.",
+      "Cup size is the second decision, and it matters more than it looks. A brewer that makes up to 12 ounces, like the Keurig K-Mini Mate below, covers a standard mug and many smaller travel cups, but not a large travel mug in one cycle. The Hamilton Beach The Scoop is catalogued for 8 to 14 ounce cups, giving more headroom for a taller mug or longer drink, provided the vessel fits under the outlet. The OXO Brew Single Serve Pour-Over is manual, so the practical limit is the mug beneath it and how much water you pour, although its capacity is not stated in the catalog and should be verified before you rely on a specific volume. Brew volume and mug clearance are different things, and confusing them is the fastest route to a return.",
+      "Strength is the third decision, and it explains a constant complaint: the biggest cup setting tastes weak. Extraction depends on the ratio of coffee to water. The same pod or scoop stretched from 8 ounces to 12 or 14 has not made more coffee; it has diluted the same dose. Pod drinkers feel this most because the dose is fixed in the capsule. Grounds and pour-over drinkers can compensate by adding coffee or brewing smaller and stronger, topping up with hot water only if they prefer a longer drink. Understanding dilution before you buy prevents concluding a machine is broken when the issue is arithmetic.",
+      "Space, rules, and cleanup decide the rest. Dorms and some offices restrict appliances by wattage, heating elements, or auto shut-off, and those rules vary by building, so a compact footprint does not automatically mean permission. Pod machines minimise washing up but create used capsules and higher consumable cost. Grounds brewers ask you to dose, empty, and rinse, yet accept any coffee. Pour-over needs only a dripper, filter, and kettle, stores in a drawer, and has no pump to descale, but asks for a few attentive minutes. Finally, an honesty note: we have not lab-tested these brewers. Where the catalog does not state a detail, we say so and tell you to verify the listing or manual rather than guessing."
     ],
-    picksHeading: "Three Amazon one-cup picks for pods, grounds and manual brewing",
+    picksHeading: "Our three picks, one for each format",
+    picksIntro: "Each pick leads a different format, so read the award as a use-case match rather than a ranking. Check each watch-out before ordering, especially mug clearance, dorm or office rules, and anything marked not stated in catalog.",
     picks: [
-      { asin: "B0FMTSRKYL", award: "Best compact pod-first pick", reason: "The Keurig K-Mini Mate targets small spaces and a fast pod routine for cups up to 12 ounces.", watchout: "A pour-in or compact tank workflow is less convenient for repeated cups." },
-      { asin: "B0B94Q9WKN", award: "Best automatic grounds-first pick", reason: "Hamilton Beach The Scoop brews 8- to 14-ounce servings from ground coffee without committing the buyer to pods.", watchout: "Grounds measuring and filter rinsing add effort compared with sealed pods." },
-      { asin: "B01ENK41Q6", award: "Best simple manual pick", reason: "The OXO single-serve pour-over uses a water tank to regulate flow over a mug with no powered brewing base.", watchout: "It still requires separately heated water and manual coffee preparation." },
+      {
+        "asin": "B0FMTSRKYL",
+        "award": "Best pod option for small spaces, dorms, and offices",
+        "reason": "The Keurig K-Mini Mate is a single-serve K-Cup pod maker that brews up to 12 ounces and is catalogued as compact and portable for small spaces, dorms, and offices. Expect consistent smaller cups and a lighter drink near the full 12 ounces, because the pod dose is fixed.",
+        "watchout": "Reservoir size, wattage, auto shut-off, reusable-filter compatibility, and any iced setting are not stated in catalog — verify listing/manual, and confirm your building allows a pod machine."
+      },
+      {
+        "asin": "B0B94Q9WKN",
+        "award": "Best grounds option for flexible 8 to 14 ounce cups",
+        "reason": "The Hamilton Beach The Scoop, model 47620 in its Next Gen listing, is a single-serve grounds brewer catalogued for 8 to 14 ounce cups, the widest stated range here. Your own grounds mean you control the coffee and the dose, so strength can rise with cup size in a way pods cannot match.",
+        "watchout": "Filter type, wattage, auto shut-off, and mug clearance are not stated in catalog — verify listing/manual, and measure your tallest travel mug before assuming it fits."
+      },
+      {
+        "asin": "B01ENK41Q6",
+        "award": "Best manual pour-over for control and easy storage",
+        "reason": "The OXO Brew Single Serve Pour-Over is a manual brewer with no powered base, so you supply the kettle and control temperature, pour rate, and volume yourself. With no pump, reservoir, or heating element, there is little to descale or break, and it stores away instead of claiming counter space.",
+        "watchout": "Capacity and filter type are not stated in catalog — verify listing/manual, and remember you need a kettle, filters, and a few attentive minutes per cup."
+      }
     ],
-    formatTitle: "One cup can be automatic, manual, pod-based or grounds-based",
-    formatIntro: "Compare the total routine from water heating and dosing through cleanup—not only the moment the coffee reaches the mug.",
-    formatBullets: ["Pod machines offer the quickest consistent button press.", "Automatic grounds brewers add coffee flexibility and filter cleanup.", "Manual pour-over minimizes appliance size but needs a kettle and attention.", "Cold-brew devices trade speed for a make-ahead concentrate.", "Travel-mug brewers need enough height and stable support under the spout."],
-    ownershipTitle: "A one-cup brewer should eliminate waste, not simply shrink the machine",
-    ownershipIntro: "The best format uses the coffee amount, water and cleanup you are willing to repeat for every individual drink.",
-    ownershipBullets: ["Measure the actual mug and lid height.", "Use the recommended coffee dose for each selected water volume.", "Rinse grounds baskets immediately after brewing.", "Empty pod holders and drip trays before residue dries.", "If water is heated separately, include kettle space and energy in the comparison."],
+    formatTitle: "Pods vs grounds vs pour-over: the real differences",
+    formatIntro: "Format determines ongoing cost, cleanup, waste, and strength control. Compare the three routes against your actual weekday routine, not your ideal weekend one, because a 1-cup brewer succeeds or fails on ordinary mornings.",
+    formatBullets: [
+      "Pods: fastest and cleanest per cup, fixed dose, consistent flavour, but packaging in every serving and a used capsule each time.",
+      "Grounds: any coffee you like, adjustable dose, lower consumable cost, but you dose, empty, and rinse after brewing.",
+      "Pour-over: full control of temperature and extraction, no powered base, stores in a drawer, but needs a kettle and attention.",
+      "Strength control rises as convenience falls: pods fix the dose, grounds let you scoop more, pour-over changes everything together.",
+      "Cleanup differs in kind: capsule waste, a basket to rinse, or a filter to lift out and discard.",
+      "Pod and grounds machines live on the counter; a manual dripper can disappear into a cupboard between uses."
+    ],
+    ownershipTitle: "Owning a 1-cup brewer: cost, care, and habits",
+    ownershipIntro: "The purchase price is the smallest part of ownership. Consumables, filters, descaling, and daily rinsing decide whether the machine still feels convenient after three months, so plan for ownership before choosing.",
+    ownershipBullets: [
+      "Work out cost per cup from your receipts: divide pod or coffee-plus-filter spending by cups actually brewed, then multiply by weekly cups.",
+      "Descale powered brewers on the manual schedule, sooner with hard water, because mineral build-up slows flow and changes extraction.",
+      "Rinse grounds baskets and drip trays daily; old coffee oils turn rancid and flavour the next cup.",
+      "Keep spare paper filters in stock if your brewer needs them; the habit breaks the morning you run out.",
+      "Empty reservoirs you will not use for several days, especially in dorms and offices, to avoid stale water.",
+      "Pour-over ownership is mostly kettle and filter care, with no pump or element to descale."
+    ],
+    extraSections: [
+      {
+        "id": "who-its-for",
+        "eyebrow": "Fit check",
+        "title": "Who a 1-cup brewer is for, and who should skip it",
+        "paragraphs": [
+          "A 1-cup brewer suits the solo drinker, couples with opposite schedules, students in small rooms, and office workers who want a fresh cup without negotiating over a shared pot. It shines when one person drinks one or two cups at unpredictable times, counter space is scarce, and a full carafe would sit stewing or be poured away.",
+          "Skip it, or pause, if you regularly make coffee for three or more people, host guests weekly, or drink large travel mugs back to back every morning. Four single cups in sequence are slower and more wasteful than one pot, and pod costs multiply at that volume. Our small coffee maker and drip machine guides cover that side in depth."
+        ],
+        "bullets": [
+          "One or two cups daily, at different times: fits well.",
+          "Tiny kitchen, dorm desk, office corner: compact or manual leads.",
+          "Different tastes at home: grounds and pour-over adapt cup by cup.",
+          "Regular guests or a family pot: choose multi-cup instead.",
+          "Large travel mug daily: check volume and clearance first."
+        ],
+        "links": [
+          {
+            "label": "Best small coffee maker guide",
+            "href": "/guides/best-small-coffee-maker"
+          },
+          {
+            "label": "Best drip coffee machine guide",
+            "href": "/guides/best-drip-coffee-machine"
+          }
+        ]
+      },
+      {
+        "id": "cost-per-cup",
+        "eyebrow": "Running costs",
+        "title": "Cost per cup: a method using your own numbers",
+        "paragraphs": [
+          "We do not quote cost-per-cup figures, because pod, coffee, and filter prices vary by retailer and promotion, and an invented number would mislead you. Use your own receipts instead. For pods, divide the box price by the number of pods; that is one cup before milk or sugar. For grounds, note how many cups you realistically brew from a bag at your usual dose, divide the bag price by that count, and add per-filter cost if you use paper. Pour-over uses the same grounds maths plus filters, with the kettle counted as a shared household item.",
+          "Then multiply by your honest weekly volume, including the second cup you sometimes pretend does not happen, and compare a month of each format. Most people find pods cost more per cup in exchange for speed and cleanliness, grounds cost less in exchange for a minute of dosing and rinsing, and pour-over matches grounds on consumables while asking for time instead of counter space."
+        ],
+        "bullets": [
+          "Pods: box price divided by pods per box.",
+          "Grounds: bag price divided by realistic cups, plus filters.",
+          "Pour-over: same grounds maths, kettle shared.",
+          "Multiply by true weekly cups, including second cups.",
+          "Re-run the numbers when brands or promotions change."
+        ]
+      },
+      {
+        "id": "cup-size-strength",
+        "eyebrow": "Size and strength",
+        "title": "Cup size, dilution, and why the largest setting tastes weak",
+        "paragraphs": [
+          "Every 1-cup brewer obeys one ratio: a fixed amount of coffee in more water makes a weaker drink. The same pod at 8 ounces and at 12 contains roughly the same coffee solids, spread thinner in the larger cup. That is why the Hamilton Beach The Scoop range of 8 to 14 ounces only helps if you increase the grounds dose as the cup grows, and why pour-over drinkers scoop more for a bigger mug. If coffee tastes watery at the largest setting, brew smaller and stronger first, then decide whether you wanted volume or flavour.",
+          "Travel mugs add a physical constraint. A mug can be within brew volume yet too tall for the outlet, or fit underneath yet overflow because stated capacity includes lid and headspace. Measure mug height, compare it with clearance in the listing or manual, and remember clearance for our powered picks is not stated in catalog, so verification is on you."
+        ],
+        "bullets": [
+          "Same dose plus more water always means weaker coffee.",
+          "Increase grounds dose as cups grow toward 14 ounces.",
+          "Brew smaller and stronger; top up only if preferred.",
+          "Check mug height against outlet clearance, not just volume.",
+          "A measuring jug test prevents overflow and guesswork."
+        ],
+        "table": {
+          "caption": "How the three formats handle size and strength",
+          "columns": [
+            "Format",
+            "Stated size",
+            "Strength control"
+          ],
+          "rows": [
+            [
+              "K-Cup pods",
+              "Up to 12 oz",
+              "Fixed dose; smaller cup tastes stronger"
+            ],
+            [
+              "Single-serve grounds",
+              "8 to 14 oz",
+              "Adjust the scoop as the cup grows"
+            ],
+            [
+              "Manual pour-over",
+              "Not stated in catalog",
+              "Adjust dose, grind, and pour together"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pour-over-technique",
+        "eyebrow": "Technique",
+        "title": "Getting a good pour-over cup from a manual brewer",
+        "paragraphs": [
+          "Manual pour-over rewards a repeatable routine more than expensive equipment. Fresh grounds, water just off the boil, and a slow, even pour beat a rushed flood of boiling water every time. Because the OXO Brew Single Serve Pour-Over has no powered base, your kettle is the heating system: give it a moment off the boil if coffee tastes harsh, and pour gently enough that the grounds bed stays level.",
+          "Filter handling is the quiet variable. Filter type for this brewer is not stated in catalog, so check the listing or manual and stock the correct size before it arrives. Rinsing a paper filter with hot water, where the manual allows, removes papery flavours and pre-warms dripper and mug. Prefer a stove-based routine? Our stove-top guide compares that route, while grind-and-brew machines suit people who want fresh grinding without manual pouring."
+        ],
+        "bullets": [
+          "Use fresh grounds and water just off the boil.",
+          "Pour slowly and evenly; keep the bed level.",
+          "Rinse paper filters where the manual allows.",
+          "Stock the correct filter size in advance.",
+          "Change one variable at a time when cups disappoint."
+        ],
+        "steps": [
+          {
+            "title": "Set up and rinse",
+            "body": "Place the dripper on a sturdy mug, add the correct filter, and rinse with hot water if the manual allows, discarding the rinse water so the cup starts clean and warm."
+          },
+          {
+            "title": "Add grounds and bloom",
+            "body": "Add grounds, pour just enough hot water to wet them evenly, and wait briefly while the coffee blooms and releases gas before continuing."
+          },
+          {
+            "title": "Pour in slow stages",
+            "body": "Add remaining water in slow, even stages, keeping the level steady rather than flooding the dripper, so extraction stays even throughout."
+          },
+          {
+            "title": "Let it draw down",
+            "body": "Allow the last water to drain fully, lift the filter out for disposal, and taste before adjusting dose or grind next time."
+          }
+        ],
+        "links": [
+          {
+            "label": "Best coffee makers for stove top",
+            "href": "/guides/best-coffee-makers-for-stove-top"
+          },
+          {
+            "label": "Best grind and brew coffee maker",
+            "href": "/guides/best-grind-and-brew-coffee-maker"
+          }
+        ]
+      },
+      {
+        "id": "dorm-office-iced-guests",
+        "eyebrow": "Real life",
+        "title": "Dorm and office rules, iced coffee, and guests",
+        "paragraphs": [
+          "Compact, portable positioning makes the Keurig K-Mini Mate attractive for dorms and offices, but building rules outrank marketing. Residences may restrict wattage, exposed heating elements, or require auto shut-off, and those details are not stated in catalog for our picks, so verify the listing or manual, then check housing or workplace policy. Manual pour-over is nearly silent apart from the kettle.",
+          "For iced coffee, brew strong and small, then pour over ice; a dedicated iced setting is not stated in catalog for the pod pick, so do not assume one exists. Grounds and pour-over drinkers can raise the dose and cut the water to offset melting ice. Guests expose the format limit: back-to-back cups mean repeated cycles and a host stuck in the kitchen. Two guests are manageable, six are a chore, so frequent hosts should pair a 1-cup brewer with a multi-cup option."
+        ],
+        "bullets": [
+          "Check housing or workplace appliance rules before ordering.",
+          "Verify wattage and auto shut-off on listing or manual.",
+          "Dispose of pods and grounds promptly in shared spaces.",
+          "Brew strong and small over ice for iced coffee.",
+          "Frequent entertaining argues for a multi-cup companion."
+        ],
+        "links": [
+          {
+            "label": "Best single serve coffee maker guide",
+            "href": "/guides/best-single-serve-coffee-maker"
+          },
+          {
+            "label": "How we research guides",
+            "href": "/methodology"
+          },
+          {
+            "label": "Affiliate disclosure",
+            "href": "/disclosure"
+          }
+        ]
+      }
+    ],
     criteria: [
-      { title: "Brewing method", body: "Pods, grounds, pour-over and cold brew solve different time and flavor goals." },
-      { title: "Drink-size range", body: "Choose around the cup used most often and understand how size affects strength." },
-      { title: "Mug clearance", body: "The machine must safely hold the full mug without excessive splash." },
-      { title: "Coffee cost", body: "Pods, whole beans and pre-ground coffee have different ongoing costs and storage." },
-      { title: "Cleanup per cup", body: "Small repeated cleaning tasks determine whether one-cup convenience feels real." },
+      {
+        "title": "Format first",
+        "body": "Pods, grounds, and pour-over are different routines, not interchangeable features. We screened for one strong representative of each, removed pod-only consumable listings that are not brewers, and compared the habits honestly."
+      },
+      {
+        "title": "Stated cup size",
+        "body": "Only catalog volumes count: up to 12 ounces for the Keurig K-Mini Mate, 8 to 14 ounces for the Hamilton Beach The Scoop, pour-over capacity not stated in catalog. Clearance is judged separately from volume."
+      },
+      {
+        "title": "Strength control",
+        "body": "Dose should match cup size, or the trade-off should be obvious. Fixed pod doses weaken as volume rises; grounds let you scoop more; pour-over adjusts dose, grind, and pour together."
+      },
+      {
+        "title": "Space and portability",
+        "body": "Compact positioning matters for dorms and offices, but storage for pods, filters, and grounds counts too, as does whether a manual dripper can live in a drawer."
+      },
+      {
+        "title": "Cleanup and care",
+        "body": "Daily rinsing, filter disposal, reservoir hygiene, and descaling on the manual schedule all count. Powered brewers need mineral care; manual drippers shift work to kettle and filters."
+      },
+      {
+        "title": "Verified facts only",
+        "body": "Reservoir size, wattage, auto shut-off, reusable-filter compatibility, filter type, clearance, and iced settings are labelled not stated in catalog where listings omit them, rather than invented."
+      }
     ],
-    decisionRules: ["Choose pods for maximum speed.", "Choose grounds for coffee flexibility.", "Choose pour-over for minimal machine footprint.", "Choose cold brew only for planned make-ahead use.", "Match the brewer to the actual mug height."],
-    mistakes: ["Comparing unrelated brewing methods as one product type.", "Selecting the largest water volume with too little coffee.", "Ignoring filter cleanup.", "Assuming every travel mug fits.", "Buying a pod system without checking ongoing capsule cost."],
+    decisionRules: [
+      "If speed and minimal cleanup matter most and pods fit your budget, choose the compact K-Cup option and brew smaller cups for strength.",
+      "If you already buy bagged coffee and want 8 to 14 ounce flexibility, choose grounds and increase the dose as cup size grows.",
+      "If you own a kettle, enjoy a short ritual, and want drawer storage, choose pour-over and stock correct filters in advance.",
+      "If your travel mug is tall or over 12 ounces, verify clearance and volume before ordering any powered 1-cup brewer.",
+      "If your dorm or office restricts appliances, confirm wattage and auto shut-off rules first; compact does not mean permitted.",
+      "If guests are frequent, pair a 1-cup brewer with a multi-cup option instead of brewing six cups back to back.",
+      "If a specification you care about is not stated in catalog, verify the listing or manual before buying, not after."
+    ],
+    mistakes: [
+      "Buying pod packs by mistake: consumables are not brewers, so confirm the listing is a machine.",
+      "Brewing the largest cup from a fixed pod dose, then blaming the machine for dilution.",
+      "Checking brew volume but not mug clearance, leaving a travel mug that cannot fit underneath.",
+      "Assuming any compact appliance is dorm-approved without checking wattage and auto shut-off rules.",
+      "Skipping descaling until flow slows, while hard water builds scale steadily in powered brewers.",
+      "Leaving used grounds or pods in a small shared bin, where odour builds quickly.",
+      "Expecting one 1-cup brewer to serve a table of guests gracefully without a multi-cup companion."
+    ],
     faqs: [
-      { question: "What is the best one-cup method?", answer: "Pods are fastest, grounds offer more choice, and pour-over gives manual control with minimal equipment. The best method matches the routine you will repeat." },
-      { question: "Can one-cup brewers fill a travel mug?", answer: "Some can. Check maximum brew volume and physical clearance with the tray in the approved position." },
-      { question: "Is ground coffee cheaper than pods?", answer: "It often costs less per serving, but compare the beans or coffee you actually buy and include filter supplies." },
-      { question: "Why is a 14-ounce cup weak?", answer: "More water passing through a small dose reduces concentration. Use the recommended dose or a smaller serving." },
-      { question: "Do manual brewers need electricity?", answer: "The dripper may not, but water still needs to be heated safely with a kettle or other approved method." },
+      {
+        "question": "Are pods or grounds cheaper per cup?",
+        "answer": "Grounds are usually cheaper because you skip individual packaging, but use the method in this guide with your own receipts. Divide a pod box price by its pod count, divide a coffee bag by cups realistically brewed from it, add filters, and multiply by true weekly volume."
+      },
+      {
+        "question": "Will a 1-cup brewer fill my travel mug?",
+        "answer": "Only if brew volume and mug clearance both allow it. The Keurig K-Mini Mate brews up to 12 ounces and the Hamilton Beach The Scoop covers 8 to 14 ounce cups, but clearance is not stated in catalog for either, so measure mug height and verify the listing."
+      },
+      {
+        "question": "Why does a 14 ounce cup taste weak?",
+        "answer": "The same dose is diluted in more water. A fixed pod or single scoop stretched to 14 ounces spreads the same coffee solids thinner, so it tastes watery although the machine worked. Increase grounds dose for larger cups; with pods, brew smaller and stronger."
+      },
+      {
+        "question": "Can I use a 1-cup brewer in a dorm room?",
+        "answer": "Possibly, but building rules decide. Residences may restrict wattage or heating elements or require auto shut-off, and those details are not stated in catalog for our picks, so verify the listing or manual, then check housing policy. Manual pour-over with an approved kettle is sometimes the permitted route."
+      },
+      {
+        "question": "Can I use a reusable K-Cup filter with my own grounds?",
+        "answer": "Do not assume so. Reusable-filter compatibility for the Keurig K-Mini Mate is not stated in catalog, so verify the listing or manual and use only manufacturer-approved filters for that model. If your own grounds are the priority, a dedicated grounds brewer avoids the question."
+      },
+      {
+        "question": "Can I make iced coffee with a 1-cup brewer?",
+        "answer": "Yes: brew strong and small, then pour over ice, rather than diluting a full cup. A dedicated iced setting is not stated in catalog for the pod pick here, so verify the listing or manual. Grounds and pour-over drinkers can raise dose and reduce water to offset melting ice."
+      },
+      {
+        "question": "How often should I descale a single-serve brewer?",
+        "answer": "Follow your manual schedule, sooner if water is hard or flow slows and cups take longer. Mineral build-up affects temperature and extraction, so waiting for symptoms means weeks of poorer coffee. Manual pour-over has no pump or element to descale."
+      },
+      {
+        "question": "Should I buy a 1-cup brewer or a 5-cup maker?",
+        "answer": "Choose 1-cup if one person drinks one or two cups at unpredictable times and space is tight. Choose 5-cup if people drink together most mornings, guests are frequent, or large travel mugs are daily."
+      },
+      {
+        "question": "Do I need a special kettle for pour-over?",
+        "answer": "You need a kettle, since the OXO Brew Single Serve Pour-Over has no powered base, but not a specialist model to start. A steady, controlled pour matters more than kettle shape, and water just off the boil suits most coffees."
+      },
+      {
+        "question": "How well do 1-cup brewers handle back-to-back cups for guests?",
+        "answer": "Two extra cups are manageable, but each guest means another cycle of dosing, brewing, and cleanup, and pod costs add up. Regular hosts should add a multi-cup option for gatherings."
+      }
     ],
   }),
   buyingGuide({
