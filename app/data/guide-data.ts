@@ -4237,6 +4237,26 @@ const guideVideos: Record<string, { videoId: string; videoTitle: string }> = {
     videoId: "ThfeEe2NYHU",
     videoTitle: "Watch: Small Wine Coolers (2027)",
   },
+  "best-vacuum-sealer": {
+    videoId: "BPwyKVtD1VY",
+    videoTitle: "Watch: Top 3 Best Vacuum Sealers for Home Use (2027)",
+  },
+  "top-10-pizza-ovens": {
+    videoId: "hMH8PuzMsJs",
+    videoTitle: "Watch: Top 3 Best Indoor Electric Pizza Ovens (2027)",
+  },
+  "best-immersion-blenders-for-soups-and-sauces": {
+    videoId: "vWzgIYiJZmE",
+    videoTitle: "Watch: Top 3 Best Immersion Blenders for Soups (2027)",
+  },
+  "top-20-espresso-machines": {
+    videoId: "Kmlxi2nTPDU",
+    videoTitle: "Watch: Top 3 Best Espresso Machines for Beginners (2027)",
+  },
+  "best-toaster-oven-air-fryer": {
+    videoId: "5kg0DKsG1Oc",
+    videoTitle: "Watch: Top 3 Best Toaster Oven Air Fryer Combos (2027)",
+  },
 };
 
 function withVideo(guide: Guide): Guide {

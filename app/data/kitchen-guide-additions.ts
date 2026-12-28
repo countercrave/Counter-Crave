@@ -952,4 +952,497 @@ export const kitchenGuideAdditions: Guide[] = [
     ],
     contentType: "buying",
   },
+  {
+  "slug": "best-electric-kettles",
+  "title": "Best Electric Kettles of 2027: Temperature-Control, Gooseneck, Glass and Family Picks",
+  "category": "electric-kettles",
+  "eyebrow": "Electric kettle guide · tea, pour-over and family boiling",
+  "description": "Compare 7 electric kettles for US kitchens in 2027: family-size glass, loose-leaf tea infuser, budget and premium gooseneck, and dial temperature-control models, with honest specs and care tips.",
+  "image": "https://cosori.com/cdn/shop/files/V1_COSORI_CGK-G119TI-KUS_Black_US_LP0A2_6e8b9279-83fe-4209-93af-2fd28ccce528.jpg?v=1791974377&width=800",
+  "imageAlt": "COSORI electric kettle with removable tea infuser and temperature presets",
+  "updated": "December 28, 2026",
+  "updatedIso": "2026-12-28",
+  "readTime": "24 min read",
+  "verdict": "The COSORI tea-infuser kettle is the most complete pick for tea drinkers; the Mueller M99S is the simple family boiler, and gooseneck buyers should start with the COSORI CO108-NK.",
+  "verdictReason": "Match the kettle to your drink: loose-leaf tea wants an infuser and presets, pour-over wants a gooseneck spout and hold, and a household that only boils wants capacity and 1500W speed. Specs checked 28 December 2026; confirm the exact model and live price on Amazon before ordering.",
+  "intro": [
+    "If you only boil water for black tea, instant coffee, oatmeal or noodles, a simple, large, fast kettle is enough — the Mueller Ultra Kettle M99S (1.8L glass, 1500W) is our straightforward family-size pick. If you drink loose-leaf tea, the COSORI 1.7L kettle with a removable stainless tea infuser and six temperature presets is the most complete tea-first design here. If you make pour-over coffee, spout shape matters as much as temperature: the COSORI Gooseneck CO108-NK is the budget way in, the Bonavita BV382510V adds one-degree control and a live readout, and the Fellow Stagg EKG is the premium dial-and-hold option. For a stainless family kettle with labelled tea presets, look at the Cuisinart PerfecTemp CPK-17P1; for a large glass kettle where you set an exact temperature on a dial and watch it climb, look at the OXO Brew Adjustable Temperature Kettle 8716900.",
+    "There is no single \"best\" kettle for every kitchen. The right choice depends on three things: what you drink, how many cups you make at once, and whether water below boiling point matters to you. This guide explains those trade-offs honestly, using manufacturer and listing specifications checked on December 28, 2026. We have not lab-tested these kettles, and we do not claim hands-on testing anywhere in this article."
+  ],
+  "picks": [
+    {
+      "productId": "mueller-ultra-m99s",
+      "award": "Best simple family kettle",
+      "reason": "1.8L borosilicate glass, 1500W, boil-only with auto shut-off and boil-dry protection stated — the straightforward big-batch boiler.",
+      "watchout": "No temperature presets or keep warm; glass shows scale and can crack if dropped."
+    },
+    {
+      "productId": "cosori-tea-infuser-kettle",
+      "award": "Best for loose-leaf tea",
+      "reason": "1.7L glass with removable 304 stainless infuser, six presets from 165°F to boiling and 60-minute keep warm.",
+      "watchout": "Newer listing with less owner history; exact preset list not stated — verify listing/manual."
+    },
+    {
+      "productId": "cosori-gooseneck-co108",
+      "award": "Best budget gooseneck",
+      "reason": "0.8L stainless gooseneck, five presets (170/180/195/205/212°F), 60-minute hold, 1200W.",
+      "watchout": "One-to-two-person size; fixed preset steps only, no live readout."
+    },
+    {
+      "productId": "cuisinart-perfectemp-cpk17",
+      "award": "Best stainless preset kettle for families",
+      "reason": "1.7L stainless, 1500W, six labelled presets 160°F to boil, 30-minute keep warm, 3-year limited warranty stated.",
+      "watchout": "Wide spout cannot pour a slow pour-over stream; check CPK-17P1 vs newer CPK-20."
+    },
+    {
+      "productId": "fellow-stagg-ekg",
+      "award": "Best premium gooseneck",
+      "reason": "0.9L stainless, to-the-degree dial 135–212°F per Fellow, 60-minute hold and brew stopwatch.",
+      "watchout": "Premium price for 0.9L; confirm standard EKG vs EKG Pro version."
+    },
+    {
+      "productId": "bonavita-bv382510v",
+      "award": "Best one-degree value gooseneck",
+      "reason": "1.0L gooseneck, 140–212°F in one-degree steps, six presets, live readout, hold up to 60 minutes.",
+      "watchout": "Hold tops out at 208°F and must be re-pressed after lifting; wattage conflict flagged in guide."
+    },
+    {
+      "productId": "oxo-brew-8716900",
+      "award": "Best large glass dial kettle",
+      "reason": "1.75L borosilicate glass, dial with live readout, automatic 30-minute hold, 1500W per US manual.",
+      "watchout": "Wide spout, not gooseneck; temperature-range listings conflict — verify exact edition."
+    }
+  ],
+  "picksHeading": "7 electric kettles matched to how you drink",
+  "picksIntro": "Start with your drink — loose-leaf tea, pour-over coffee, or plain boiling — then check capacity. Prices move; confirm the live Amazon price and exact model before ordering.",
+  "contentSections": [
+    {
+      "id": "how-we-chose-our-method-honestly",
+      "eyebrow": "Electric kettles",
+      "title": "How we chose: our method, honestly",
+      "paragraphs": [
+        "This is a research-based comparison, not a lab test. For each kettle we checked the exact model name and ASIN, then verified capacity, wattage, materials, temperature control, keep-warm or hold behaviour, and safety features against manufacturer pages, manuals, or the Amazon listing text. Where sources disagreed — and they do, for example on the Bonavita's wattage and the OXO's lowest temperature setting — we say so in the pick notes instead of quietly picking the nicer number. Anything we could not verify is marked \"not stated — verify listing/manual.\"",
+        "We weighted the things that change your daily routine: capacity matched to household size, temperature control that matches real drinks (green tea and pour-over coffee both suffer at a full boil), spout shape matched to how you pour, water-contact materials, auto shut-off and boil-dry protection, and how easy the kettle is to descale. We did not use star ratings to rank these kettles, and we do not claim any of them was \"tested\" by us. For how CounterCrave researches guides in general, see our methodology page.",
+        "A note on prices: kettle prices move constantly, so this guide mostly avoids hard prices. Where we mention one, it is a dated check from December 28, 2026, and the live Amazon price is the one that applies. On that date we observed the COSORI tea-infuser kettle at $49.99, the Cuisinart CPK-17P1 at $89.95 on Amazon (a US retailer listed it at $129.95 the same day), and COSORI's own store listed the CO108-NK gooseneck at $69.99. Treat all three as snapshots, not promises."
+      ],
+      "image": {
+        "src": "https://cosori.com/cdn/shop/files/V1_COSORI_CGK-G119TI-KUS_Black_US_LP0A2_6e8b9279-83fe-4209-93af-2fd28ccce528.jpg?v=1791974377&width=800",
+        "alt": "COSORI electric kettle with tea infuser and temperature control",
+        "caption": "Pictured: COSORI 1.7L tea-infuser kettle — best for loose-leaf tea."
+      },
+      "links": [
+        {
+          "label": "How CounterCrave evaluates products",
+          "href": "/methodology"
+        },
+        {
+          "label": "Affiliate disclosure",
+          "href": "/disclosure"
+        },
+        {
+          "label": "Browse electric kettles",
+          "href": "/categories/electric-kettles"
+        }
+      ]
+    },
+    {
+      "id": "comparison-table",
+      "eyebrow": "Electric kettles",
+      "title": "Comparison table",
+      "paragraphs": [
+        "All seven are US-voltage models (110–120V) with auto shut-off and boil-dry protection stated by the maker or listing, except where a pick note below says otherwise. Cord length is only stated for some models, so check the listing if your outlet is far from where the kettle will live."
+      ],
+      "table": {
+        "caption": "Seven electric kettles compared — specs checked 28 December 2026, confirm exact model on Amazon",
+        "columns": [
+          "Kettle",
+          "Capacity",
+          "Power",
+          "Temperature control",
+          "Hold / keep warm",
+          "Body / water contact",
+          "Spout"
+        ],
+        "rows": [
+          [
+            "Mueller Ultra Kettle M99S",
+            "1.8L",
+            "1500W",
+            "Boil only (212°F)",
+            "None stated",
+            "Borosilicate glass, stainless bottom",
+            "Wide"
+          ],
+          [
+            "COSORI Tea Infuser CGK-G119TI-KUS",
+            "1.7L",
+            "1500W",
+            "6 presets, 165°F to boil",
+            "60 min",
+            "Glass body; 304 stainless inner lid, rim, infuser",
+            "Wide"
+          ],
+          [
+            "COSORI Gooseneck CO108-NK",
+            "0.8L",
+            "1200W",
+            "5 presets: 170/180/195/205/212°F",
+            "60 min",
+            "Food-grade stainless kettle, lid, spout",
+            "Gooseneck"
+          ],
+          [
+            "Cuisinart PerfecTemp CPK-17P1",
+            "1.7L",
+            "1500W",
+            "6 presets: 160/175/185/190/200°F + boil",
+            "30 min",
+            "Brushed stainless steel",
+            "Wide, dripless"
+          ],
+          [
+            "Fellow Stagg EKG",
+            "0.9L",
+            "1200W",
+            "Dial, to the degree, 135–212°F",
+            "60 min",
+            "304 stainless body and lid; plastic base",
+            "Gooseneck"
+          ],
+          [
+            "Bonavita BV382510V",
+            "1.0L",
+            "1000W per manual (some listings say 1200W — verify)",
+            "140–212°F, 1° steps, 6 presets",
+            "Up to 60 min, hold max 208°F",
+            "Brushed stainless + BPA-free plastic parts",
+            "Gooseneck"
+          ],
+          [
+            "OXO Brew 8716900",
+            "1.75L",
+            "1500W per US manual",
+            "Dial with live readout; range listed as 104–212°F in manual summaries and 170–212°F in some listing text — verify",
+            "30 min, automatic",
+            "Borosilicate glass, stainless filter",
+            "Wide"
+          ]
+        ]
+      },
+      "image": {
+        "src": "https://cosori.com/cdn/shop/products/01.01_OA1_CO108-NK_Black_02.png?v=1684946605&width=800",
+        "alt": "COSORI CO108-NK gooseneck electric kettle",
+        "caption": "Pictured: COSORI CO108-NK gooseneck — budget pour-over pick."
+      }
+    },
+    {
+      "id": "the-picks-in-detail",
+      "eyebrow": "Electric kettles",
+      "title": "The picks in detail",
+      "paragraphs": [
+        "1. Mueller Ultra Kettle M99S — best simple family kettle. ",
+        "The Mueller is the kettle for households that want a lot of hot water, fast, with nothing to program. Its 1.8-litre borosilicate glass body is the largest here, the listing rates it at 1500W (the practical ceiling for a standard US kitchen outlet), and a blue LED shows while it heats. The kettle lifts off a 360° rotating base, so you pour without a trailing cord, and the listing states automatic shut-off at the boil, boil-dry and overheat protection, a removable anti-scale mesh filter, and measurement marks on the glass.",
+        "What it does not do is stop below boiling. There are no temperature presets and no keep-warm mode, so green tea drinkers will boil, then wait, or add a splash of cold water. Glass also shows mineral scale quickly in hard-water areas and can crack if dropped, and the lid and handle include plastic parts even though the body is glass with a stainless bottom — if \"no plastic touching water\" is your top priority, read the materials section below and compare the COSORI tea-infuser model.",
+        "Who it suits: families, shared kitchens, French press and teapot fillers, and anyone whose drinks all start at a full boil. Skip it if: you brew delicate teas daily or want water held hot for a second round.",
+        "2. COSORI Electric Kettle with Tea Infuser & Temperature Control — best for loose-leaf tea. ",
+        "This is the most tea-complete design in the guide. A removable stainless steel infuser basket sits inside a 1.7-litre glass body, so loose leaves steep in the kettle and lift out the moment the tea tastes right — no separate teapot, no strainer over the cup. Six presets run from 165°F to boiling, covering green, white, oolong, black and herbal teas plus coffee, and keep warm holds the chosen temperature for up to 60 minutes. COSORI states the inner lid, rim and infuser are food-grade 304 stainless steel and the body is glass, so water does not contact plastic. The listing also states 1500W, auto shut-off with a Strix thermostat, boil-dry protection, hand-wash care, and a wide mouth for cleaning.",
+        "Two honest cautions. First, this is a newer listing (model CGK-G119TI-KUS), so there is less long-term owner history than for the older kettles here; buy where returns are easy. Second, the exact six preset temperatures are described as a range (165°F to boiling) rather than a published list in the sources we read, so if one specific temperature matters to you, verify the preset list on the listing or in the manual before ordering.",
+        "Who it suits: daily loose-leaf tea drinkers who also want a full-size kettle for coffee and cooking water. Skip it if: you only use tea bags (the infuser adds cleaning) or you want a gooseneck pour.",
+        "3. COSORI Gooseneck CO108-NK — best budget gooseneck. ",
+        "Pour-over coffee rewards a slow, controlled stream, and this is the most affordable way to get one with temperature presets. The 0.8-litre stainless kettle has five one-touch presets — 170°F (white tea), 180°F (green tea), 195°F (oolong), 205°F (coffee) and 212°F (boil) — a Hold Temp function for up to 60 minutes, and a 1200W element on a 120V base. COSORI states the kettle, lid and spout are food-grade stainless steel, with boil-dry protection that cuts out below about half a cup (118 mL) and automatic shut-off.",
+        "The trade-offs are size and fixed steps. At 0.8 litres it serves one or two people; a family round means refilling. And because the five temperatures are fixed, a recipe calling for 185°F or 200°F cannot be matched exactly — you pick the nearest preset. There is no live temperature readout and no water-level window, only a MAX line inside. Also confirm the model at checkout: CO108-NK is the non-smart original; the similar CS108-NK adds app control and is a different kettle.",
+        "Who it suits: one- or two-person pour-over and tea routines, small counters, first gooseneck buyers. Skip it if: you regularly fill a teapot or French press for several people.",
+        "4. Cuisinart PerfecTemp CPK-17P1 — best stainless preset kettle for families. ",
+        "The Cuisinart is the long-running family preset kettle: 1.7 litres of brushed stainless steel, 1500W, and six clearly labelled one-touch presets on the handle — 160°F delicate tea, 175°F green, 185°F white, 190°F oolong, 200°F French press, and boil for black and herbal teas. Keep Warm holds the selected temperature for up to 30 minutes, a memory feature lets you lift the kettle off the base for up to two minutes without losing the cycle, and there is a blue backlit water window, a concealed heating element, a removable washable scale filter, a dripless wide spout, auto shut-off and boil-dry protection. Cuisinart lists a limited 3-year warranty, the longest stated here.",
+        "Know two things before buying. The wide spout fills a teapot fast but cannot pour a slow pour-over stream, so coffee drinkers who care about pour control should look at the gooseneck picks. And Cuisinart also sells a newer PerfecTemp version (CPK-20) with an LED display on the base — check that the listing you buy is the CPK-17P1 described here, with handle controls, if that is the version you want.",
+        "Who it suits: mixed tea-and-coffee households that want labelled buttons instead of a dial, in a durable stainless body. Skip it if: you want exact in-between temperatures or a 60-minute hold.",
+        "5. Fellow Stagg EKG — best premium gooseneck. ",
+        "The Stagg EKG is the precision pour-over kettle other kettles get compared with. A counterbalanced handle and narrow gooseneck spout give a slow, steady stream; the base dial sets temperature to the degree, which Fellow lists as 135–212°F for the standard EKG, with an LCD showing current and target temperature, a 60-minute hold mode, and a built-in brew stopwatch for timing your pour. Fellow lists 1200W at 120V, a 0.9-litre capacity to the max fill line, a 304 stainless steel body and lid with a plastic base and food-grade silicone, a 2.5 ft cord, and a one-year limited warranty.",
+        "You pay for control and design, not capacity: 0.9 litres is a one- or two-cup kettle, and the wide-spout family kettles here heat roughly twice the water per fill. Note also that Fellow sells EKG Pro and Pro Studio versions with colour displays, scheduling and guide modes; the ASIN below is the standard EKG in matte black, so confirm the version and colour on the listing. Auto shut-off and boil-dry protection are stated in listing summaries; if those features are decisive for you, verify them on the exact listing/manual for the version you buy.",
+        "Who it suits: serious pour-over brewers who change temperature by recipe and want hold plus a timer in one base. Skip it if: you mostly boil water for a household, or preset buttons suit you better than a dial.",
+        "6. Bonavita BV382510V — best one-degree value gooseneck. ",
+        "The Bonavita sits between the budget COSORI gooseneck and the Fellow: a 1.0-litre stainless gooseneck with one-degree temperature selection from 140°F to 212°F, six presets (140, 176, 185, 190, 205 and 208°F), a live temperature readout in Fahrenheit or Celsius, a count-up timer, and a hold function for up to 60 minutes. That makes it easy to repeat a recipe — set 205°F for coffee today, 176°F for green tea tomorrow — without paying premium-kettle money.",
+        "Read the fine print, because this model has two documented quirks. First, heating reaches 212°F but the hold range tops out at 208°F, and after you lift and return the kettle you must press Hold again or warming will not resume. Second, wattage figures conflict: Bonavita's manual for the BV382510V states 1000W at 120V, while some current listings state 1200W, which may reflect a revision. We print the manual figure and flag the conflict — verify the rating label or listing for the exact unit you buy. Water-contact materials are brushed stainless steel with BPA-free plastic parts, so this is not a plastic-free kettle, and there is no external water-level window.",
+        "Who it suits: pour-over and tea brewers who want exact temperatures and a readout at a mid-range price. Skip it if: you need more than a litre at once or want hold to resume automatically after pouring.",
+        "7. OXO Brew Adjustable Temperature Kettle 8716900 — best large glass dial kettle. ",
+        "If you like the idea of a dial but need family capacity, this OXO is the pick: a 1.75-litre borosilicate glass jug, a single dial to set the target temperature, a backlit display showing the water temperature as it climbs, and an automatic 30-minute hold once the target is reached. The US manual specifies a 1500W heater on a 110/120V outlet. There is a removable stainless steel spout filter, a soft-opening hinged lid that releases steam gradually, a stay-cool handle, and a cord that wraps around the base. The wide spout suits teapots, French press and mugs; it is not a gooseneck, so slow pour-over control is limited.",
+        "One specification needs your attention: sources disagree on the lowest selectable temperature. Manual summaries give a dial range of 104–212°F, while some listing text says 170–212°F. If you brew delicate teas below 170°F, verify the range on the exact edition before buying; for coffee and most teas either range works. The manual also requires water between MIN and MAX marks without giving a numerical minimum, so single-small-cup users should check the MIN mark, and the kettle and base must not be immersed or put in a dishwasher.",
+        "Who it suits: households that want exact temperatures, a visible boil and a big batch in one kettle. Skip it if: you want preset buttons, a removable lid, or an infuser."
+      ],
+      "bullets": [
+        "ASIN: B07TZ5YHJN · Capacity 1.8L · 1500W · Borosilicate glass, stainless bottom · Auto shut-off and boil-dry protection stated · Cord length: not stated — verify listing/manual.",
+        "ASIN: B0H9RB9WM2 · Model CGK-G119TI-KUS · Capacity 1.7L · 1500W · Glass + 304 stainless water contact · 6 presets, 60-min keep warm · Auto shut-off and boil-dry protection stated · Cord length: not stated — verify listing/manual.",
+        "ASIN: B07T1CH2HH (matte black) · Capacity 0.8L · 1200W · Stainless steel · 5 presets, 60-min hold · Boil-dry protection and auto shut-off stated · Cord length: not stated — verify listing/manual.",
+        "ASIN: B003KYSLNQ · Model CPK-17P1 · Capacity 1.7L · 1500W · Stainless steel · 6 presets, 30-min keep warm · Auto shut-off and boil-dry protection stated · 360° swivel base · Cord length: not stated — verify listing/manual.",
+        "ASIN: B077JBQZPX (matte black, standard EKG) · Capacity 0.9L · 1200W · 304 stainless body/lid · Dial 135–212°F, 60-min hold · Cord 2.5 ft per Fellow · Auto shut-off/boil-dry: verify exact listing/manual.",
+        "ASIN: B005YR0F40 · Model BV382510V · Capacity 1.0L · 1000W per manual (some listings 1200W — verify) · Stainless + BPA-free plastic parts · 140–212°F in 1° steps, hold to 60 min (max 208°F) · Auto shut-off stated in manual summaries; boil-dry: verify listing/manual · Cord: about 2 ft per spec summaries — verify listing/manual.",
+        "ASIN: B01KTRDKNW · Model 8716900 · Capacity 1.75L · 1500W per US manual · Borosilicate glass, stainless filter · Dial + live readout, 30-min automatic hold · Auto shut-off stated; boil-dry: verify listing/manual · Cord wraps around base; length not stated — verify listing/manual."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/51EcND+lspL._AC_SL800_.jpg",
+        "alt": "Cuisinart PerfecTemp CPK-17P1 stainless electric kettle",
+        "caption": "Pictured: Cuisinart PerfecTemp CPK-17P1 preset kettle."
+      }
+    },
+    {
+      "id": "buying-criteria-what-actually-matters",
+      "eyebrow": "Electric kettles",
+      "title": "Buying criteria: what actually matters",
+      "paragraphs": [
+        "Capacity: match the kettle to your biggest regular round. ",
+        "Capacity is the first filter because it cannot be upgraded later. A 0.8–1.0L gooseneck (COSORI CO108-NK, Fellow Stagg EKG, Bonavita) suits one or two drinkers and a single pour-over, but remember that rinsing a paper filter and warming a carafe also use water. A 1.7–1.8L kettle (Mueller, COSORI tea infuser, Cuisinart, OXO) fills a teapot, a large French press, or several mugs in one boil, which is why family kettles cluster at that size. Bigger is not free, though: a full 1.8L kettle is heavy to lift, takes longer to boil, and wastes energy if you reboil a full pot for one cup. Fill only what you need, and respect the MIN and MAX marks — under-filling can trigger early shut-off, over-filling can push water through the spout.",
+        "Wattage and speed on US outlets. ",
+        "On a standard US 120V circuit, 1500W is the practical maximum for a countertop kettle, and the full-size models here (Mueller, COSORI tea infuser, Cuisinart, OXO) all sit at that level. Gooseneck kettles typically run 1000–1200W, which is fine because they heat less water. Wattage tells you how fast a given amount of water can heat; it does not tell you the exact boil time, which also depends on how much water you put in and its starting temperature. Be wary of any kettle promising a specific boil time without stating the water volume — one listing here, for example, bases its \"3-minute\" claim on two cups at room temperature, which is honest only if you read the footnote. Also give a 1500W kettle a circuit that is not already running a toaster oven or microwave at the same moment.",
+        "Temperature control: presets, dial, or boil-only. ",
+        "Boil-only kettles are simplest and often cheapest, and they are genuinely fine for black and herbal tea, instant drinks, oatmeal and noodles. Temperature control earns its keep when your drinks live below boiling: green and white teas turn bitter at 212°F, and pour-over coffee extracts harshly with water straight off a rolling boil. Preset buttons (COSORI, Cuisinart) are fastest for repeat drinks — one press for green tea, one for coffee — but the temperatures are fixed. A dial (Fellow, Bonavita, OXO) lets you hit any temperature a recipe asks for, at the cost of a few seconds of turning and checking. A live readout, which the Bonavita and OXO provide, also lets you watch the water approach the target and pour a degree early if you like. Keep-warm or hold (30 minutes on the Cuisinart and OXO, up to 60 on the COSORI models, Fellow and Bonavita) matters if a second cup follows the first; check whether hold resumes automatically after you lift the kettle, because on the Bonavita it does not.",
+        "Gooseneck vs wide spout. ",
+        "A gooseneck spout exists for one job: a slow, precise, low stream you can aim over coffee grounds or tea leaves. That control is the whole point of pour-over brewing, and it is why the COSORI CO108-NK, Bonavita and Fellow use that shape. The cost is speed and capacity — filling a big teapot through a gooseneck is slow, and gooseneck kettles are small. A wide spout pours fast and fills pots, presses and mugs without fuss, which is better for most family use, but it floods a pour-over bed if you are not careful. Neither shape is \"better\" in general; match the spout to the drink you make most.",
+        "Materials and plastic contact. ",
+        "If you care what touches your water, look past the body material to the whole water path: inner lid, rim, spout, filter or infuser, and any water-level window. Borosilicate glass (Mueller, COSORI tea infuser, OXO) is inert, shows the water level and scale build-up clearly, and suits people who want to see the boil — but it is fragile, gets hot outside, and many glass kettles still have plastic lids or handles. Stainless steel (Cuisinart, COSORI gooseneck, Fellow, Bonavita) is durable, hides scale between descales, and is the easiest route to a metal water path; the COSORI gooseneck and tea-infuser models explicitly state stainless or glass wherever water touches. \"BPA-free\" alone does not mean plastic-free, so read the materials line for the exact model rather than trusting the headline.",
+        "Safety features. ",
+        "Every kettle here should have, and the makers or listings state, automatic shut-off and boil-dry protection — the kettle switches itself off at the target or boil, and cuts power if it is switched on empty or nearly empty. Beyond that, check the details that fit your kitchen: a stay-cool handle, a lid that opens away from the steam path, a stable base, and a cord that does not dangle where it can be pulled. Never operate a kettle under low cabinets where steam collects, never immerse the base, and let a boiled-dry kettle cool before refilling it. If a safety feature is decisive for you and a pick note above says \"verify,\" confirm it in the manual for the exact version before ordering.",
+        "Cleaning and descaling. ",
+        "All kettles scale, especially with hard water; glass simply shows it sooner. A removable scale filter (Mueller, Cuisinart, OXO) catches flakes before they reach your cup and rinses clean. Wide mouths and removable infusers (COSORI tea model) make wiping the interior easy, while narrow gooseneck bodies rely more on soaking. Plan to descale regularly — makers' guidance ranges from weekly for frequent use in hard water to roughly every 60 uses in softer water — using white vinegar, lemon juice or citric acid as the manual directs, then rinsing and boiling fresh water before the next drink. Empty the kettle after use instead of leaving water standing for days, and hand-wash unless the manual explicitly allows otherwise; electric bases and dishwashers do not mix.",
+        "Counter space, base and cord. ",
+        "Measure before you buy. Full-size kettles here are roughly 9–10 inches tall, and gooseneck models are longer front-to-back than they look because the spout and handle extend beyond the body. Check height under your cabinets, leave steam room above the lid, and confirm the cord reaches an outlet without crossing the sink or stove — cord length is stated for the Fellow (2.5 ft) but not for several other models, so verify it on the listing if your outlet placement is tight. A 360° swivel or lift-off base (Mueller, Cuisinart, OXO) makes left- or right-handed pouring and cord-free serving easier, and cord-wrap storage under the base keeps the counter tidy."
+      ],
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/2716/6630/files/Fellow-Stagg-EKG-Electric-Kettle.jpg?v=1688401965",
+        "alt": "Fellow Stagg EKG gooseneck electric kettle",
+        "caption": "Pictured: Fellow Stagg EKG premium gooseneck kettle."
+      }
+    },
+    {
+      "id": "tea-and-coffee-temperature-guide",
+      "eyebrow": "Electric kettles",
+      "title": "Tea and coffee temperature guide",
+      "paragraphs": [
+        "Water temperature changes extraction more than most people expect. Use these ranges as starting points, then follow the instructions on your tea packet or coffee bag when they give a specific number:",
+        "Mapping those ranges to the picks: the Cuisinart's labelled presets (160/175/185/190/200°F plus boil) line up almost exactly with this table, which is why it suits mixed tea households. The COSORI gooseneck's 170/180/195/205/212°F presets cover white, green, oolong, coffee and boil in five presses. The COSORI tea-infuser kettle's presets start at 165°F, good for green tea, but verify the full preset list if you brew very delicate whites. Dial kettles (Fellow from 135°F, Bonavita from 140°F, OXO subject to the range note above) can hit any row exactly. With a boil-only kettle like the Mueller, boil and then wait roughly 30 seconds for coffee or a few minutes for green tea, or add a small splash of cold water — it works, it is just less repeatable. At altitude, remember water boils below 212°F, so a \"boil\" preset simply reaches your local boiling point.",
+        "For coffee specifically, pair the kettle with the right brewer: our guides to the best small coffee maker, best 1-cup coffee brewers and best drip coffee machine cover the machine side, while a gooseneck kettle covers manual pour-over."
+      ],
+      "table": {
+        "caption": "Seven electric kettles compared — specs checked 28 December 2026, confirm exact model on Amazon",
+        "columns": [
+          "Drink",
+          "Suggested water temperature",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Delicate / white tea",
+            "160–185°F",
+            "Start low; bud-heavy whites are easily flattened by boiling water"
+          ],
+          [
+            "Green tea",
+            "165–185°F",
+            "Japanese greens toward the low end, Chinese greens a little higher"
+          ],
+          [
+            "Oolong tea",
+            "185–205°F",
+            "Light, floral oolongs cooler; roasted oolongs hotter"
+          ],
+          [
+            "Black tea",
+            "200–212°F",
+            "Near-boiling water builds body; a full boil is traditional"
+          ],
+          [
+            "Herbal tea / tisanes",
+            "208–212°F",
+            "Roots, bark and spices need near-boiling water"
+          ],
+          [
+            "Pour-over coffee",
+            "195–205°F",
+            "Start near 200°F and adjust by taste and roast"
+          ],
+          [
+            "French press coffee",
+            "About 200°F",
+            "Then steep about four minutes"
+          ],
+          [
+            "Instant drinks, oatmeal, noodles",
+            "200–212°F",
+            "Hottest water your kettle makes"
+          ]
+        ]
+      },
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71IDs+dbNyL._AC_SL800_.jpg",
+        "alt": "Bonavita BV382510V variable temperature gooseneck kettle",
+        "caption": "Pictured: Bonavita BV382510V one-degree gooseneck kettle."
+      }
+    },
+    {
+      "id": "who-should-buy-which-kettle",
+      "eyebrow": "Electric kettles",
+      "title": "Who should buy which kettle",
+      "bullets": [
+        "You boil water for a family and nothing fancy: Mueller M99S. Largest capacity, fastest class of heating, visible boil, no programming.",
+        "You drink loose-leaf tea daily: COSORI tea-infuser kettle. Steep in the kettle, lift the infuser out, hold the temperature for an hour.",
+        "You are starting pour-over on a budget: COSORI CO108-NK. Presets for coffee and tea, controlled stream, small footprint.",
+        "Your household mixes teas and French press: Cuisinart CPK-17P1. Labelled presets, stainless body, 30-minute keep warm, 3-year limited warranty.",
+        "You brew pour-over by recipe and want the best control: Fellow Stagg EKG. To-the-degree dial, 60-minute hold, brew stopwatch, precision spout.",
+        "You want exact temperatures without premium pricing: Bonavita BV382510V. One-degree steps, live readout, presets — with the hold and wattage quirks noted above.",
+        "You want a big glass kettle with a dial and readout: OXO 8716900. 1.75L, automatic 30-minute hold, visible temperature climb — verify the low end of the range if delicate tea matters."
+      ],
+      "image": {
+        "src": "https://www.oxo.com/media/catalog/product/cache/9526abe58a368536f220458005aa0000/t/_/t_14__13.jpg",
+        "alt": "OXO Brew Adjustable Temperature Kettle 8716900 glass kettle",
+        "caption": "Pictured: OXO Brew 8716900 large glass dial kettle."
+      }
+    },
+    {
+      "id": "common-mistakes-to-avoid",
+      "eyebrow": "Electric kettles",
+      "title": "Common mistakes to avoid",
+      "bullets": [
+        "Buying capacity for guests instead of your daily round. A 1.8L kettle reboiled half-full every morning wastes time and energy; a 0.8L gooseneck refilled three times for a family breakfast is just as annoying. Size for the round you make most.",
+        "Boiling water for green tea and pour-over coffee. A full boil makes both harsher. Use a preset or dial, or boil and wait — but do not pour 212°F water on delicate leaves and blame the tea.",
+        "Expecting a wide spout to pour like a gooseneck. It will not. If pour-over control matters, buy the spout shape designed for it.",
+        "Trusting \"BPA-free\" as \"plastic-free.\" Check the inner lid, filter, infuser and window materials for the exact model.",
+        "Ignoring the version. Similar names hide different kettles: COSORI CO108-NK vs the smart CS108-NK, Cuisinart CPK-17P1 vs the newer CPK-20, Fellow Stagg EKG vs EKG Pro. Confirm model and ASIN at checkout.",
+        "Skipping descaling until the kettle is loud and flaky. Scale slows heating and ends up in your cup. A short vinegar or citric-acid descale on a schedule prevents both.",
+        "Filling past MAX or below MIN. Over-filling spits boiling water from the spout; under-filling can trip boil-dry protection or overheat the base.",
+        "Placing the kettle under low cabinets or beside the sink with a trailing cord. Steam damages cabinet undersides, and cords near water and edges are a pull-down risk."
+      ],
+      "image": {
+        "src": "https://savingshook.com/img/mueller-ultra-kettle-m99s/harvest-2.webp",
+        "alt": "Mueller Ultra Kettle M99S glass electric kettle",
+        "caption": "Pictured: Mueller Ultra Kettle M99S family glass kettle."
+      }
+    },
+    {
+      "id": "care-and-descaling-routine",
+      "eyebrow": "Electric kettles",
+      "title": "Care and descaling routine",
+      "paragraphs": [
+        "Daily care is simple: empty leftover water, leave the lid ajar so the interior dries, and wipe the exterior with a damp cloth. Rinse removable filters and infusers after use so tea oils and scale flakes do not build up. For descaling, follow your manual first; the common method makers describe is to fill the kettle partway with equal parts white vinegar and water (or a citric-acid solution), bring it to a boil or let it sit as directed, empty it, rinse well, then boil fresh water once or twice and discard it before making a drink. COSORI's gooseneck guidance, for example, suggests descaling at least weekly with frequent use in hard water, while OXO's manual suggests about every 60 uses adjusted for water hardness — your water decides where in that range you fall. Never use steel wool or abrasive pads inside, never immerse the kettle body or base unless the manual explicitly allows it, and let the kettle cool before cleaning or refilling after a boil-dry shut-off. White or brown mineral spots on a stainless bottom after early uses in hard-water areas are usually deposits, not rust, and a descale removes them."
+      ],
+      "image": {
+        "src": "https://cosori.com/cdn/shop/files/V1_COSORI_CGK-G119TI-KUS_Black_US_LP0A2_6e8b9279-83fe-4209-93af-2fd28ccce528.jpg?v=1791974377&width=800",
+        "alt": "COSORI electric kettle with tea infuser and temperature control",
+        "caption": "Pictured: COSORI 1.7L tea-infuser kettle — best for loose-leaf tea."
+      }
+    },
+    {
+      "id": "final-verdict",
+      "eyebrow": "Electric kettles",
+      "title": "Final verdict",
+      "paragraphs": [
+        "For most US kitchens, the decision is simpler than the marketing suggests. Boil-only family use points to the Mueller M99S. Loose-leaf tea points to the COSORI infuser kettle. Pour-over points to a gooseneck — COSORI CO108-NK on a budget, Bonavita BV382510V for one-degree control at a mid price, Fellow Stagg EKG for the full dial, hold and timer experience. Mixed tea-and-coffee households that want labelled buttons in stainless steel should look at the Cuisinart CPK-17P1, and anyone who wants a large glass kettle with a dial and a live readout should look at the OXO 8716900, verifying its temperature range first.",
+        "Whichever you choose, confirm the exact model and ASIN at checkout, check the current price rather than relying on any dated figure here, and read the manual's safety and descaling instructions before first use. A kettle is a daily appliance: the right capacity, the right spout, and temperatures that match your drinks will matter every single morning, long after the box is recycled."
+      ],
+      "image": {
+        "src": "https://cosori.com/cdn/shop/products/01.01_OA1_CO108-NK_Black_02.png?v=1684946605&width=800",
+        "alt": "COSORI CO108-NK gooseneck electric kettle",
+        "caption": "Pictured: COSORI CO108-NK gooseneck — budget pour-over pick."
+      },
+      "links": [
+        {
+          "label": "Best small coffee maker",
+          "href": "/guides/best-small-coffee-maker"
+        },
+        {
+          "label": "Best 1-cup coffee brewers",
+          "href": "/guides/best-1-cup-coffee-brewers"
+        },
+        {
+          "label": "Best drip coffee machine",
+          "href": "/guides/best-drip-coffee-machine"
+        }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "title": "Capacity for your regular round",
+      "body": "0.8–1.0L goosenecks serve one or two; 1.7–1.8L family kettles fill teapots and French presses without refilling."
+    },
+    {
+      "title": "Temperature control that matches drinks",
+      "body": "Green tea and pour-over suffer at a full boil; presets or a dial plus hold keep the second cup at the same temperature."
+    },
+    {
+      "title": "Spout shape",
+      "body": "Gooseneck for slow pour-over streams; wide spout for fast teapot and mug filling."
+    },
+    {
+      "title": "Water-contact materials",
+      "body": "Glass and 304 stainless options minimise plastic contact; check lid, filter and infuser materials, not just the body."
+    },
+    {
+      "title": "Safety and shut-off",
+      "body": "Auto shut-off and boil-dry protection should be stated for the exact model; verify where a pick note flags it."
+    },
+    {
+      "title": "Cleaning and descaling",
+      "body": "Wide mouths, removable filters and visible scale decide whether the kettle stays pleasant in hard-water homes."
+    }
+  ],
+  "decisionRules": [
+    "Loose-leaf tea daily: COSORI tea-infuser kettle.",
+    "Pour-over on a budget: COSORI CO108-NK; exact degrees for less: Bonavita; premium dial and timer: Fellow Stagg EKG.",
+    "Family boiling only: Mueller M99S.",
+    "Labelled tea presets in stainless: Cuisinart CPK-17P1.",
+    "Large glass with a dial: OXO 8716900, after verifying the temperature range of the exact edition.",
+    "If a spec conflict is flagged, verify the listing/manual before ordering — do not assume the nicer number."
+  ],
+  "mistakes": [
+    "Buying a gooseneck for a family teapot, or a wide spout for pour-over control.",
+    "Boiling water for green tea and blaming the leaves for bitterness.",
+    "Ignoring minimum fill on a large kettle used for one small cup.",
+    "Leaving scale to build until shut-off and taste suffer.",
+    "Confusing similar model names (CO108-NK vs CS108-NK, CPK-17P1 vs CPK-20, EKG vs EKG Pro)."
+  ],
+  "faqs": [
+    {
+      "question": "### What size electric kettle do I need?",
+      "answer": "For one or two people making tea or pour-over coffee, 0.8–1.0L is enough and heats less wasted water. For a family, a teapot, or a large French press, choose 1.7–1.8L so one boil covers the round. If you regularly do both, a 1.7L temperature-control kettle is the flexible middle ground."
+    },
+    {
+      "question": "Is temperature control worth it?",
+      "answer": "Yes if you drink green, white or oolong tea, or brew pour-over coffee, because those drinks are best below boiling and a preset or dial hits the target repeatably. If everything you make starts at a full boil — black tea, herbal tea, instant coffee, oatmeal — a boil-only kettle like the Mueller is simpler and usually cheaper."
+    },
+    {
+      "question": "What temperature should I use for green tea and pour-over coffee?",
+      "answer": "Start around 165–185°F for green tea (lower for Japanese greens) and 195–205°F for pour-over coffee, then adjust by taste and follow packet instructions when given. The temperature guide table above covers the other common drinks."
+    },
+    {
+      "question": "Gooseneck or regular kettle: which is better?",
+      "answer": "A gooseneck is better for pour-over coffee and precise tea pouring because the narrow spout gives a slow, aimable stream. A regular wide-spout kettle is better for filling teapots, French presses and several mugs quickly. Choose by the drink you make most often."
+    },
+    {
+      "question": "Glass or stainless steel: which should I choose?",
+      "answer": "Glass lets you see the water level and scale, and is inert, but it can crack if dropped and shows mineral build-up quickly. Stainless steel is tougher, hides scale between descales, and makes a metal water path easier to achieve. Either can be a good choice; check the lid, filter and infuser materials, not just the body."
+    },
+    {
+      "question": "How do I avoid plastic touching the water?",
+      "answer": "Look for explicit statements about the whole water path — inner lid, rim, spout, filter or infuser — not just \"BPA-free.\" In this guide, the COSORI tea-infuser kettle (glass body, 304 stainless inner lid, rim and infuser) and the COSORI gooseneck (stainless kettle, lid and spout) state glass or stainless wherever water touches. Verify the exact model, because similar-looking versions differ."
+    },
+    {
+      "question": "How often should I descale my kettle?",
+      "answer": "It depends on water hardness and use. Maker guidance ranges from about weekly for frequent use in hard water to roughly every 60 uses in softer water. If you see white scale, hear louder boiling, or notice flakes in your cup, descale sooner with vinegar or citric acid as your manual directs."
+    },
+    {
+      "question": "Why does my kettle shut off before boiling, or not reach 212°F?",
+      "answer": "Common causes are too little water (boil-dry protection), heavy scale on the element, a lid not fully closed, or altitude — water boils below 212°F at elevation, so the kettle correctly stops at your local boiling point. Descale, fill between MIN and MAX, close the lid, and check the manual before assuming a fault."
+    },
+    {
+      "question": "Can I brew tea directly in an electric kettle?",
+      "answer": "Only in a kettle designed for it, with a removable infuser like the COSORI tea model. In other kettles, heat plain water only and steep in a cup or teapot; tea and coffee residues inside a plain kettle cause staining, odours and cleaning problems, and some manuals explicitly prohibit it."
+    },
+    {
+      "question": "Are these kettles safe to leave plugged in?",
+      "answer": "Auto shut-off and boil-dry protection are standard on the models here, but treat any heating appliance with respect: keep the base dry, do not operate under low cabinets, keep the cord out of reach of children, and unplug when you travel or descale. Follow the safety instructions in your exact model's manual."
+    }
+  ],
+  "contentType": "buying",
+  "videoId": "F0AqxzjuJmA",
+  "videoTitle": "Top 3 Best Electric Kettles in the USA (2026): Budget, Tea & Pour-Over Picks"
+},
 ];

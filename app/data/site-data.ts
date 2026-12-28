@@ -5,7 +5,8 @@ export type CategorySlug =
   | "rice-cookers"
   | "vacuum-sealers"
   | "wine-coolers"
-  | "pizza-ovens";
+  | "pizza-ovens"
+  | "electric-kettles";
 
 export type CategoryFoundation = {
   heading: string;
@@ -33,7 +34,7 @@ export type Product = {
   id: string;
   asin: string;
   name: string;
-  category: "air-fryers" | "blenders";
+  category: "air-fryers" | "blenders" | "electric-kettles";
   image: string;
   imageAlt: string;
   capacity: string;
@@ -306,6 +307,48 @@ export const categories: Category[] = [
       },
     ],
   },
+  {
+  "slug": "electric-kettles",
+  "name": "Electric Kettles",
+  "shortName": "Kettles",
+  "eyebrow": "Tea, pour-over and fast boiling",
+  "description": "Choose by drink first: loose-leaf tea, pour-over coffee, or plain family boiling — then match capacity, temperature control and spout shape.",
+  "promise": "Match the kettle to your drink, not the preset count.",
+  "image": "https://cosori.com/cdn/shop/files/V1_COSORI_CGK-G119TI-KUS_Black_US_LP0A2_6e8b9279-83fe-4209-93af-2fd28ccce528.jpg?v=1791974377&width=800",
+  "imageAlt": "COSORI electric kettle with tea infuser",
+  "featuredModel": "COSORI Tea Infuser Kettle",
+  "featuredAsin": "B0H9RB9WM2",
+  "lookFor": [
+    {
+      "title": "Drink first",
+      "body": "Loose-leaf tea wants an infuser and presets; pour-over wants a gooseneck and hold; plain boiling wants capacity and wattage."
+    },
+    {
+      "title": "Capacity in real rounds",
+      "body": "0.8–1.0L suits one or two people; 1.7–1.8L fills teapots and French presses for a household."
+    },
+    {
+      "title": "Materials and cleaning",
+      "body": "Glass shows scale, stainless hides it; check water-contact parts and how the kettle descales."
+    }
+  ],
+  "avoid": "a gooseneck bought for family teapots, or a wide spout bought for pour-over control.",
+  "howToUse": "Start with what you drink most, then capacity, then temperature control. Verify exact model names — kettle line-ups reuse similar codes for different versions.",
+  "foundation": [
+    {
+      "heading": "Temperature is a recipe input",
+      "body": "Green and white teas and pour-over coffee are brewed below boiling; a kettle that stops at a chosen temperature and holds it removes guesswork and reheating."
+    },
+    {
+      "heading": "Spout shape decides the pour",
+      "body": "A gooseneck delivers a slow, placed stream for pour-over; a wide spout fills mugs and teapots fast but cannot meter flow the same way."
+    },
+    {
+      "heading": "Scale is maintenance, not failure",
+      "body": "Mineral deposits build in every kettle, faster in hard water. Regular descaling per the manual keeps shut-off, taste and heating speed where they should be."
+    }
+  ]
+},
 ];
 
 export const products: Product[] = [
@@ -839,6 +882,181 @@ export const products: Product[] = [
     sourceUrl: "https://www.nutribullet.com/magic-bullet/blenders/original-magic-bullet/",
     sourceName: "magic bullet",
   },
+  {
+  "id": "mueller-ultra-m99s",
+  "asin": "B07TZ5YHJN",
+  "name": "Mueller Ultra Kettle M99S",
+  "category": "electric-kettles",
+  "image": "https://savingshook.com/img/mueller-ultra-kettle-m99s/harvest-2.webp",
+  "imageAlt": "Mueller Ultra Kettle M99S glass electric kettle",
+  "capacity": "1.8 L",
+  "power": "1500W",
+  "format": "Glass family kettle, boil-only",
+  "bestFor": "Families that want a lot of hot water fast with nothing to program.",
+  "skipIf": "You brew delicate teas daily or want keep warm.",
+  "features": [
+    "Borosilicate glass body, stainless bottom",
+    "Auto shut-off and boil-dry protection stated",
+    "360° rotating base, LED while heating"
+  ],
+  "cons": [
+    "No temperature presets or keep warm",
+    "Glass shows scale; lid/handle include plastic parts"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B07TZ5YHJN?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B07TZ5YHJN",
+  "sourceName": "Amazon listing"
+},
+  {
+  "id": "cosori-tea-infuser-kettle",
+  "asin": "B0H9RB9WM2",
+  "name": "COSORI Electric Kettle with Tea Infuser",
+  "category": "electric-kettles",
+  "image": "https://cosori.com/cdn/shop/files/V1_COSORI_CGK-G119TI-KUS_Black_US_LP0A2_6e8b9279-83fe-4209-93af-2fd28ccce528.jpg?v=1791974377&width=800",
+  "imageAlt": "COSORI electric kettle with tea infuser and temperature control",
+  "capacity": "1.7 L",
+  "power": "1500W",
+  "format": "Glass kettle with stainless tea infuser",
+  "bestFor": "Daily loose-leaf tea drinkers who also want full-size capacity.",
+  "skipIf": "You only use tea bags or want a gooseneck pour.",
+  "features": [
+    "Removable 304 stainless infuser",
+    "Six presets 165°F to boiling",
+    "60-minute keep warm"
+  ],
+  "cons": [
+    "Newer listing, less owner history",
+    "Exact preset list not stated — verify listing/manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0H9RB9WM2?tag=countercrav0a-20",
+  "sourceUrl": "https://cosori.com/products/cosori-1-7l-electric-kettle-with-tea-infuser-temperature-control",
+  "sourceName": "COSORI"
+},
+  {
+  "id": "cosori-gooseneck-co108",
+  "asin": "B07T1CH2HH",
+  "name": "COSORI Gooseneck Kettle CO108-NK",
+  "category": "electric-kettles",
+  "image": "https://cosori.com/cdn/shop/products/01.01_OA1_CO108-NK_Black_02.png?v=1684946605&width=800",
+  "imageAlt": "COSORI CO108-NK gooseneck electric kettle",
+  "capacity": "0.8 L",
+  "power": "1200W",
+  "format": "Stainless gooseneck kettle",
+  "bestFor": "One- or two-person pour-over and tea routines on a budget.",
+  "skipIf": "You regularly fill a teapot for several people.",
+  "features": [
+    "Five presets 170/180/195/205/212°F",
+    "60-minute hold",
+    "Stainless kettle, lid and spout stated"
+  ],
+  "cons": [
+    "Small 0.8L capacity",
+    "Fixed preset steps, no live readout"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B07T1CH2HH?tag=countercrav0a-20",
+  "sourceUrl": "https://cosori.com/products/electric-gooseneck-kettle-co108-nk",
+  "sourceName": "COSORI"
+},
+  {
+  "id": "cuisinart-perfectemp-cpk17",
+  "asin": "B003KYSLNQ",
+  "name": "Cuisinart PerfecTemp CPK-17P1",
+  "category": "electric-kettles",
+  "image": "https://m.media-amazon.com/images/I/51EcND+lspL._AC_SL800_.jpg",
+  "imageAlt": "Cuisinart PerfecTemp CPK-17P1 stainless electric kettle",
+  "capacity": "1.7 L",
+  "power": "1500W",
+  "format": "Stainless preset kettle",
+  "bestFor": "Mixed tea-and-coffee households that want labelled buttons.",
+  "skipIf": "You want exact in-between temperatures or a gooseneck.",
+  "features": [
+    "Six labelled presets 160°F to boil",
+    "30-minute keep warm, 2-minute lift memory",
+    "Limited 3-year warranty stated"
+  ],
+  "cons": [
+    "Wide spout, no pour-over stream",
+    "Check CPK-17P1 vs newer CPK-20"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B003KYSLNQ?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B003KYSLNQ",
+  "sourceName": "Amazon listing"
+},
+  {
+  "id": "fellow-stagg-ekg",
+  "asin": "B077JBQZPX",
+  "name": "Fellow Stagg EKG",
+  "category": "electric-kettles",
+  "image": "https://cdn.shopify.com/s/files/1/2716/6630/files/Fellow-Stagg-EKG-Electric-Kettle.jpg?v=1688401965",
+  "imageAlt": "Fellow Stagg EKG gooseneck electric kettle",
+  "capacity": "0.9 L",
+  "power": "1200W",
+  "format": "Premium stainless gooseneck kettle",
+  "bestFor": "Serious pour-over brewers who change temperature by recipe.",
+  "skipIf": "You mostly boil water for a household.",
+  "features": [
+    "To-the-degree dial 135–212°F per Fellow",
+    "60-minute hold, brew stopwatch",
+    "304 stainless body and lid"
+  ],
+  "cons": [
+    "Premium price, 0.9L capacity",
+    "Confirm standard EKG vs EKG Pro"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B077JBQZPX?tag=countercrav0a-20",
+  "sourceUrl": "https://fellowproducts.com/products/stagg-ekg-electric-kettle",
+  "sourceName": "Fellow"
+},
+  {
+  "id": "bonavita-bv382510v",
+  "asin": "B005YR0F40",
+  "name": "Bonavita BV382510V Gooseneck Kettle",
+  "category": "electric-kettles",
+  "image": "https://m.media-amazon.com/images/I/71IDs+dbNyL._AC_SL800_.jpg",
+  "imageAlt": "Bonavita BV382510V variable temperature gooseneck kettle",
+  "capacity": "1.0 L",
+  "power": "1000W per manual (verify)",
+  "format": "Variable-temperature gooseneck kettle",
+  "bestFor": "Pour-over and tea brewers who want exact temperatures for less.",
+  "skipIf": "You need more than a litre or automatic hold resume.",
+  "features": [
+    "140–212°F in one-degree steps",
+    "Six presets, live readout, count-up timer",
+    "Hold up to 60 minutes (max 208°F)"
+  ],
+  "cons": [
+    "Hold must be re-pressed after lifting",
+    "Wattage figures conflict — verify exact unit"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B005YR0F40?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B005YR0F40",
+  "sourceName": "Amazon listing"
+},
+  {
+  "id": "oxo-brew-8716900",
+  "asin": "B01KTRDKNW",
+  "name": "OXO Brew Adjustable Temperature Kettle 8716900",
+  "category": "electric-kettles",
+  "image": "https://www.oxo.com/media/catalog/product/cache/9526abe58a368536f220458005aa0000/t/_/t_14__13.jpg",
+  "imageAlt": "OXO Brew Adjustable Temperature Kettle 8716900 glass kettle",
+  "capacity": "1.75 L",
+  "power": "1500W per US manual",
+  "format": "Large glass dial kettle",
+  "bestFor": "Dial-and-readout control with family capacity.",
+  "skipIf": "You want a gooseneck pour or a tea infuser.",
+  "features": [
+    "Borosilicate glass jug, live temperature readout",
+    "Automatic 30-minute hold",
+    "Removable stainless spout filter"
+  ],
+  "cons": [
+    "Wide spout, not gooseneck",
+    "Temperature-range listings conflict — verify edition"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B01KTRDKNW?tag=countercrav0a-20",
+  "sourceUrl": "https://www.oxo.com/adjustable-temperature-kettle.html",
+  "sourceName": "OXO"
+},
 ];
 
 export const getCategory = (slug: string) =>

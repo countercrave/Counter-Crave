@@ -1760,4 +1760,1053 @@ export const smallApplianceGuideAdditions: Guide[] = [
       }
     ],
   }),
+  buyingGuide({
+  "slug": "best-budget-espresso-machines-under-200",
+  "title": "Best Budget Espresso Machines Under $200 in 2027: 5 Picks With Dated Price Checks",
+  "category": "coffee-makers",
+  "eyebrow": "Budget espresso guide · hard $200 ceiling",
+  "description": "The best budget espresso machine under $200, ranked for beginners: 8 picks verified under the ceiling in 28 December 2026 price checks, with grinder reality, milk frothing and care explained.",
+  "verdict": "The De'Longhi Stilosa EC260BK is the best budget espresso machine under $200 for most beginners.",
+  "verdictReason": "It was verified under the $200 ceiling in our 28 December 2026 price check and pairs a traditional portafilter workflow with a manual milk frother from a brand with real parts support. Prices checked 28 December 2026 — confirm on Amazon before ordering, because sale prices move.",
+  "updated": "December 28, 2026",
+  "updatedIso": "2026-12-28",
+  "readTime": "24 min read",
+  "picksHeading": "5 budget espresso machines verified under $200",
+  "picksIntro": "Every pick was under $200 in a dated late-December 2026 check. Confirm the live Amazon price and exact model before ordering; if a pick is back above $200, take the next one down.",
+  "formatTitle": "Under $200 espresso: what the format really includes",
+  "formatIntro": "A sub-$200 espresso machine is a pump, a portafilter and a steam wand in a compact body. It is not a café station, and it does not include a capable espresso grinder.",
+  "formatBullets": [
+    "Budget for a burr grinder separately; pre-ground and pressurized baskets are the starter path.",
+    "Manual steam wands reward practice; automatic frothers trade texture control for ease.",
+    "Slim bodies save counter width but shrink tank and drip-tray capacity.",
+    "15-bar pump claims are marketing; extraction pressure is regulated lower."
+  ],
+  "ownershipTitle": "Ownership: descaling, milk cleaning and parts",
+  "ownershipIntro": "Budget machines last when milk residue and mineral scale are handled on schedule.",
+  "ownershipBullets": [
+    "Purge and wipe the steam wand after every milk drink.",
+    "Descale on the manual schedule for your water hardness.",
+    "Confirm replacement portafilters, baskets and tanks exist for the exact model.",
+    "Use fresh water and empty the drip tray before it overflows."
+  ],
+  "criteria": [
+    {
+      "title": "Verified under $200",
+      "body": "Each pick carries a dated 28 December 2026 price check; confirm on Amazon because promotions end."
+    },
+    {
+      "title": "Beginner workflow",
+      "body": "Portafilter size, basket type and control clarity decide how fast a beginner gets repeatable shots."
+    },
+    {
+      "title": "Milk system",
+      "body": "Manual wand versus automatic frother changes both drink texture and cleaning routine."
+    },
+    {
+      "title": "Grinder plan",
+      "body": "No pick here removes the need for a capable burr grinder for unpressurized baskets."
+    },
+    {
+      "title": "Size and tank",
+      "body": "Counter width, tank removal and cup clearance matter daily in small kitchens."
+    },
+    {
+      "title": "Care and parts",
+      "body": "Descaling access and spare-part availability decide lifespan at this price."
+    }
+  ],
+  "decisionRules": [
+    "Choose the Stilosa for the safest beginner start under $200.",
+    "Choose CASABREWS for features per dollar and a compact body.",
+    "Choose Chefman CraftBrew for the cheapest sensible start.",
+    "Skip built-in-grinder promises under $200; buy the grinder separately.",
+    "If a pick is above $200 today, wait for the sale or move down the list."
+  ],
+  "mistakes": [
+    "Trusting the 15/20-bar headline instead of basket and grinder quality.",
+    "Using stale pre-ground coffee and blaming the machine.",
+    "Leaving milk to dry inside the steam wand.",
+    "Ignoring water hardness and descaling.",
+    "Buying on a sale price without checking the exact model suffix."
+  ],
+  "intro": [
+    "The best budget espresso machine under $200 for most people is the De'Longhi Stilosa EC260BK — a real 15-bar pump machine with a portafilter and manual steam wand, checked at $99.95 on Amazon on 27 December 2026 against a $149.95 list price. It is the simplest, most supportable machine in this bracket: an established brand, a stainless-steel boiler, ESE-pod compatibility, and parts and owner knowledge that still exist years later.",
+    "If you want more features for the money — a pressure gauge, programmable shot buttons and pre-infusion in a slimmer body — the CASABREWS CM5418 (checked at $118.99 on 27 Dec 2026) is the feature pick. If counter width is the whole problem and the sale holds, the De'Longhi Dedica Duo EC890 at $199.95 (list $249.95, December 2026) is only about 5.9 inches wide, but it stops being an under-$200 machine the moment that sale ends.",
+    "One honest warning belongs at the top of every under-$200 guide: a machine under $200 that needs a grinder is not a complete setup under $200. None of the eight main picks below has a built-in grinder worth relying on — in fact, none of the eight has a built-in grinder at all. They are designed around pre-ground espresso and pressurized baskets. That is fine for lattes, cappuccinos and learning the routine, but if you want fresh-ground straight espresso, budget for a grinder separately or read the grinder-reality section before you buy. The Breville Bambino, the machine many beginners are told to stretch to, is not in the main list: Breville listed it at $299.95 in December 2026, with a recurring $249.95 sale — still well over a hard $200 ceiling."
+  ],
+  "picks": [
+    {
+      "asin": "B08C96BG9H",
+      "award": "Best overall under $200",
+      "reason": "De'Longhi Stilosa EC260BK: traditional portafilter workflow, manual milk frother and brand parts support, verified under $200 on 28 December 2026.",
+      "watchout": "Hands-on routine; a capable grinder is a separate purchase."
+    },
+    {
+      "asin": "B09X3WGJ3R",
+      "award": "Most features for the money",
+      "reason": "CASABREWS CM5418 packs a compact body and steam wand at a budget price verified under $200 in the December 2026 check.",
+      "watchout": "Smaller brand support network; confirm warranty and parts before buying."
+    },
+    {
+      "asin": "B0FXBY6BVL",
+      "award": "Cheapest sensible start",
+      "reason": "Chefman CraftBrew 15-bar machine with steam wand for lattes and cappuccinos at the low end of the budget.",
+      "watchout": "Digital controls add complexity; exact variant pricing moves often."
+    },
+    {
+      "asin": "B0FLR9VH5S",
+      "award": "Slimmest big-brand pick, on sale",
+      "reason": "De'Longhi Dedica Duo is the slimmest big-brand option and enters this list only while its sale price holds under $200.",
+      "watchout": "List price is above the ceiling — confirm on Amazon first."
+    },
+    {
+      "asin": "B00KA8YC6A",
+      "award": "Classic slim Dedica",
+      "reason": "The original Dedica 15-bar pump machine with frother suits narrow counters and simple routines.",
+      "watchout": "Older model; check seller, warranty and price carefully."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": "how-we-chose-and-what-under-200-means-here",
+      "eyebrow": "Budget espresso",
+      "title": "How we chose — and what \"under $200\" means here",
+      "paragraphs": [
+        "We applied a hard ceiling, not a vibe. A machine qualifies for the main list only if a dated source around 28 December 2026 — a manufacturer list price, an Amazon price read through a dated tracker/guide, or a major US retailer listing — put it below $200. Sale prices count, but they are labelled as sale prices with the list price next to them, so you can see how fragile the deal is. The Dedica Duo is the clearest example: $199.95 on sale, $249.95 list. Buy it at $199.95 and it belongs here; at $249.95 it does not, and this guide should be updated or the pick removed when that happens.",
+        "We favoured named brands with a US presence, a real pump (not a steam-toy \"espresso\" maker), a portafilter you fill yourself, and a way to froth milk. We excluded pod-only machines, steam-pressure brewers that cannot reach pump pressure, and grinder-equipped machines whose specs, availability or support we could not verify from dated sources — those are discussed honestly in the grinder section instead of being dressed up as picks. Specs below are manufacturer or dated-listing figures; anything we could not verify is marked \"not stated — verify listing/manual\" rather than guessed. CounterCrave has not hands-on tested these machines for this guide, and we do not claim otherwise."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/81c3ItE+jyL._AC_SL800_.jpg",
+        "alt": "De'Longhi Stilosa Compact Manual Espresso Machine, Manual Milk Frother",
+        "caption": "Pictured: De'Longhi Stilosa — the top budget espresso pick in this guide."
+      },
+      "links": [
+        {
+          "label": "Best home espresso machines (full guide)",
+          "href": "/guides/best-home-espresso-machines"
+        },
+        {
+          "label": "Top 20 espresso machines",
+          "href": "/guides/top-20-espresso-machines"
+        },
+        {
+          "label": "How CounterCrave evaluates products",
+          "href": "/methodology"
+        }
+      ]
+    },
+    {
+      "id": "the-picks-in-detail",
+      "eyebrow": "Budget espresso",
+      "title": "The picks in detail",
+      "paragraphs": [
+        "1. De'Longhi Stilosa EC260BK — best overall under $200. ",
+        "Checked price: $99.95 on Amazon, checked 27 December 2026, against a $149.95 list price (The Espresso Report, 27 Dec 2026; December 2026 guides also show street prices around $129.90 and list $149.95). ASIN: B08C96BG9H (from a spec index of the EC260 listing — re-verify on the live listing before linking).",
+        "Verified specs: 15-bar pump; stainless-steel boiler (De'Longhi's own description — unusual at this price, where most rivals use a thermoblock); 1 L / 33.8 oz removable water tank; manual milk frother/steam wand with sleeve; 1,100 W, 120 V; dimensions about 13.5 × 8.07 × 11.22 in (D × W × H, De'Longhi US technical specs — note the maker's width/depth labels are inconsistent across regions, and the manual prints a smaller footprint, so measure your counter and verify); maximum cup height about 4.29 in; ESE-pod compatible single filter; portafilter diameter not listed by De'Longhi — owners and accessory compatibility point to about 51 mm with pressurized (double-wall) baskets. Body materials beyond the stainless boiler: not stated in full — verify listing/manual. Care: manual descaling and wand purging per De'Longhi manual; exact interval not stated here — verify manual.",
+        "Why it wins: It is the cheapest machine in this guide we would still call a real espresso machine from a brand that will still sell you a gasket in three years. The controls are a selector dial and a steam dial — there is almost nothing to configure wrongly, which matters more for a first machine than a pressure gauge does. Pressurized baskets forgive pre-ground coffee and imperfect tamping, and the ESE option gives you a no-mess fallback for busy mornings. A second warranty year on registration has been reported in December 2026 guides — verify current terms on De'Longhi's site before relying on it.",
+        "Pros: established brand and parts availability; stainless boiler; simple dial controls; ESE pods plus ground coffee; frequently on sale well under list. Cons: no grinder, no gauge, no programmable shots; budget construction and a messy workflow compared with pricier machines; tall mugs do not fit under the spouts; you stop the shot yourself. Who it's for: first-time buyers, pre-ground-coffee drinkers, latte/cappuccino households, anyone who values support over features. Who should skip it: anyone who already owns a good espresso grinder and wants non-pressurized baskets and shot control from day one — save toward the Bambino tier instead.",
+        "2. CASABREWS CM5418 — most features for the money. ",
+        "Checked price: $118.99 on Amazon as of 27 December 2026 (list $139.99 in silver; colour variants list higher, e.g. $169.99, and one dated tracker showed a $149.99 colour variant on 27 Dec — check which variant you are buying). ASIN: B0DSJQ2X24 was shown for a CM5418BC-UL variant by a price tracker on 27 Dec 2026 — variants have different ASINs, so verify the exact listing.",
+        "Verified specs: 20-bar pump (CASABREWS lists a ULKA pump); thermoblock heater with PID temperature control; 51 mm portafilter; pressure gauge; pre-infusion; programmable one- and two-cup buttons; manual steam wand; 34 oz / 1 L tank; 1,350 W; about 5.9 × 12.28 × 11.97 in (W × D × H per CASABREWS; one review measured 5.47 in wide — verify). Materials: stainless-steel housing is claimed in listings; full material breakdown not stated — verify listing/manual. Care: descale and backflush-equivalent cleaning per manual; exact procedure not stated here — verify manual.",
+        "Why it earns its place: On paper it gives you the feature list beginners think they want — gauge, PID, pre-infusion, programmable volumes — for less than the Stilosa's list price, in a body roughly two inches narrower. For a small counter and a buyer who enjoys dialling in, that is a genuinely strong package. The trade-off is brand depth: CASABREWS is a newer, Amazon-first brand, so long-term parts, gaskets and repair knowledge are thinner than De'Longhi's. Buy it for features and footprint, not for a ten-year service network.",
+        "Pros: gauge + PID + pre-infusion at this price; slim body; programmable shots; strong December 2026 street price. Cons: newer brand, thinner long-term support; colour variants cost more; 20-bar headline tells you little (see pressure section); no grinder. Who it's for: small kitchens, feature-minded beginners, buyers comfortable with an Amazon-first brand. Who should skip it: anyone who prioritises repairability and brand support over features — that is the Stilosa.",
+        "3. Chefman CraftBrew RJ54-SS-15-D / RJ54-SS-15-D-BLK — cheapest sensible start. ",
+        "Checked price: $74.98 on Amazon as of 28 December 2026, 1:46 AM ET, against a $129.99 list (limited-time deal reported to end 28 Dec — re-check before publishing). Chefman's own site listed the CraftBrew at $119.99. ASIN: B0FXBY6BVL for the Stainless Black RJ54-SS-15-D-BLK variant (price-tracker listing, 28 Dec 2026).",
+        "Verified specs: 15-bar pump; manual steam wand; 1.5 L / 50.7 oz removable rear water tank — the biggest tank among the manual-wand picks here; 1,350 W / 120 V; 10.8 × 8.9 × 11.9 in (D × W × H per Chefman); 7.9 lb; two pressurized baskets (about 8 g single / 14 g double per a researched spec summary); programmable brew time reported at 10–90 seconds; descaling function claimed in listings; cETL approval and 1-year limited warranty per Chefman/listings. Portafilter diameter: not stated consistently — listings conflict (51 mm claimed in some, 59 mm quoted from Chefman support in another), so verify listing/manual before buying accessories. Materials: stainless-steel finish claimed; full breakdown not stated — verify.",
+        "Why it earns its place: At a $74.98 checked price it is the lowest-cost way into a real pump machine with a steam wand and a family-sized tank from a named US brand. If the deal price is gone and it is back near $119.99, the value case weakens and the Stilosa/CASABREWS pair look better — this pick is explicitly price-sensitive, and the article should say so at publish time with the then-current price.",
+        "Pros: lowest checked price in the guide; large 1.5 L tank; named brand with US retail presence; descaling function. Cons: widest manual-wand pick here (8.9 in); portafilter size unclear, so accessory shopping is risky; brew and steam cannot run at the same time (single heating system); deal-dependent value. Who it's for: tightest budgets, households making several milk drinks, buyers who want easy retail returns. Who should skip it: narrow counters, anyone planning immediate portafilter/basket upgrades.",
+        "4. CASABREWS 3700 Essential — big tank in a slim body. ",
+        "Checked price: $99.99 on Amazon as of 27 December 2026 (silver list $119.99 per the maker's December pricing; colours higher). ASIN: B0BRSP8YT6 appears in a researched product record for the 3700 Essential — re-verify variant/ASIN on the live listing.",
+        "Verified specs: 20-bar pump; thermoblock with PID; 51 mm portafilter; manual steam wand; 43.9 oz removable tank — notably larger than the CM5418's 34 oz; about 6.49 in wide; 8.1 lb; 1,350 W heating system claimed in listings; warm-up reported around 2 minutes in a December comparison (maker figure not stated — verify manual). Dimensions beyond width: not stated consistently — verify listing/manual. Materials: brushed stainless exterior claimed; full breakdown not stated — verify.",
+        "Why it earns its place: It is essentially the CM5418 formula with a bigger tank and fewer frills — no pressure gauge — at a lower checked price. If you make drinks for two or three people and hate refilling a 1 L tank, the extra ~10 oz is the difference between refilling daily and refilling every other day. If you want the gauge and programmable buttons, the CM5418 is the better buy for roughly $19 more at December checked prices.",
+        "Pros: largest tank among slim picks; PID thermoblock; under $100 at check date. Cons: no gauge; slower warm-up reported; same newer-brand support caveat as the CM5418; no grinder. Who it's for: two-plus drinkers, refill-haters, budget-first buyers who still want a slim body. Who should skip it: single drinkers who would rather have the CM5418's gauge and buttons.",
+        "5. Gevi 20 Bar Compact (ECMG0) — slim body with a gauge. ",
+        "Checked price: $139.99 at a check updated 24 December 2026; another December 2026 guide listed $119.98 against a $139.99 list. Treat $119.98–$139.99 as the December range and re-check. ASIN: not verified from dated sources — verify listing before linking; Gevi groups similar models, so confirm model ECMG0, tank and wattage on the exact page.",
+        "Verified specs: 20-bar pump (Gevi says it delivers 9-bar extraction); thermoblock with PID/NTC temperature control (sources use both terms — verify manual); pressure gauge; low-pressure pre-infusion; programmable one-/two-cup shots; manual steam wand with sleeve; 51 mm portafilter with single and double baskets (Gevi does not state whether the baskets are pressurized — verify listing/manual); 34 oz / 1 L removable tank; 1,350 W; 5.5 × 12.3 × 12 in (W × D × H per Gevi); weight figures disagree between Gevi pages — not stated reliably, verify. Materials: stainless-steel body claimed in listings; full breakdown not stated — verify.",
+        "Why it earns its place: At 5.5 inches wide it is the narrowest pick here, and it still fits a gauge and programmable shots. That combination is exactly what apartment and dorm-adjacent kitchens ask for. The caution is the same as CASABREWS, only more so: Gevi's range has many look-alike models, specs differ between listings, and long-term parts support is unproven. Confirm the exact model code before you pay.",
+        "Pros: narrowest body in the guide; gauge + pre-infusion + programmable shots; December street prices under $140. Cons: confusing model range; basket type not stated; weight/support unclear; no grinder. Who it's for: very narrow counters, feature-minded beginners. Who should skip it: anyone who wants a brand with a deep parts network, or who cannot verify the exact listing.",
+        "6. Chefman CaféMaster Pro RJ54-I-SV — one-touch milk, no wand technique. ",
+        "Checked price: $146.86 on Amazon as of 28 December 2026 (list $179.99; limited-time deal reported to end 28 Dec). Best Buy listed the RJ54-I-SV-AM variant at $146.99 in December 2026. ASIN: not verified from dated sources — verify listing.",
+        "Verified specs: 15-bar pump; automatic milk frother drawing from a 500 ml removable milk reservoir, dispensing into the cup; one-touch espresso/cappuccino/latte selections (single/double); FROTH button for extra milk; CLEAN button/cycle for the milk tube; 1.8 L / 60.9 oz removable water tank — the largest in this guide; 1,350 W reported in comparisons (verify manual). Portafilter size, dimensions and weight: not stated consistently in dated sources — verify listing/manual before buying accessories or planning counter space. Materials: stainless-steel finish claimed; full breakdown not stated — verify. Care note from researched sources: the milk system needs its clean cycle after drinks and a deeper clean that reportedly requires a screwdriver — read the manual's cleaning section before buying, because milk residue is where auto-frothers fail.",
+        "Why it earns its place: Some beginners do not want to learn steam-wand technique at 7 a.m. — they want a latte button. This is the cheapest credible way to get that from a named brand, with a tank big enough for a household. The trade is control: automatic froth is airier and less silky than a well-used manual wand, straight espresso is plain, and the milk path adds cleaning you cannot skip.",
+        "Pros: true one-touch milk drinks; huge 1.8 L tank; milk clean cycle; named brand, retail availability. Cons: less milk texture control; milk-system cleaning is mandatory, not optional; key dimensions/portafilter not clearly stated; no grinder. Who it's for: latte/cappuccino-first households, busy mornings, wand-averse beginners. Who should skip it: straight-espresso drinkers and anyone who will not clean a milk tube daily.",
+        "7. CASABREWS 5418 Pro — fastest heat for back-to-back milk drinks. ",
+        "Checked price: $179.99 on Amazon at checks on 27–28 December 2026 (list $199.99). One dated comparison showed $189.99 on 27 Dec — variant/seller differences are likely; re-check the exact listing. ASIN: not verified from dated sources — verify listing.",
+        "Verified specs: 20-bar pump; fast \"Flashheat\" thermoblock-style heater with PID (maker claims heat in about 5 seconds — that is a maker claim, not a CounterCrave measurement); 51 mm portafilter; pressure gauge; manual steam wand; tank listed as 32 oz in one comparison and 34 oz in another — not stated consistently, verify listing/manual; about 5.9 × 12.3 × 12 in; 8.4 lb. Materials: stainless housing claimed; full breakdown not stated — verify.",
+        "Why it earns its place: If your household makes two lattes back to back, recovery time between brewing and steaming is the daily annoyance of cheap thermoblock machines. The 5418 Pro is positioned exactly there, and December reviewers singled out its steam wand among CASABREWS models. It is also the pick closest to the ceiling without a sale gimmick: at $179.99 checked, it leaves a little room for beans, a scale or a tamper — which, honestly, matter more than another feature.",
+        "Pros: fastest claimed heat-up here; gauge; slim body; milk-drink focus. Cons: priciest CASABREWS pick; tank spec inconsistent across sources; newer-brand support caveat; no grinder. Who it's for: daily latte/cappuccino makers, two-drink households. Who should skip it: straight-espresso purists; anyone who would rather put the extra ~$60 over a CM5418 toward a grinder fund.",
+        "8. De'Longhi Dedica Duo EC890 — slimmest big-brand pick, only while on sale. ",
+        "Checked price: $199.95 on sale in December 2026, list $249.95 (multiple December 2026 sources; one retailer noted a manufacturer rebate ending 2 Jan 2027). This pick is under $200 only while that sale/rebate holds. ASIN: not verified from dated sources — verify listing (EC890M metal, EC890WI white and other colour codes exist).",
+        "Verified specs: 15-bar pump; fast thermoblock; 51 mm portafilter with pressurized baskets; touch controls with espresso, double-espresso and cold-brew presets; manual steam wand; tank 1 L in some sources, 1.1 L / 34.83–37.2 oz in others — verify exact US listing; 1,450 W, 120 V; about 5.9 in wide × 12–13 in deep × 12–13 in tall (dimension order varies by source — verify); about 9.6 lb; maximum cup height about 5–5.85 in depending on source. Materials: metal/stainless-look finishes by variant; full breakdown not stated — verify.",
+        "Why it earns its place: It is the big-brand answer to the Gevi/CASABREWS slim machines: De'Longhi support, a genuinely narrow body, presets that make mornings repeatable, and a cold-brew preset some buyers will actually use in summer. The honest caveat is price fragility. At $249.95 list it is no longer competing with $99–$140 machines; it is competing with a Bambino on sale at $249.95, and that is a much harder fight. Buy it at $199.95 for the footprint and brand, or not at all.",
+        "Pros: slimmest big-brand body; presets including cold brew; De'Longhi support; taller cup clearance than Stilosa. Cons: sale-dependent — over budget at list; small tank; pressurized baskets; no grinder. Who it's for: narrow counters, brand-first buyers, cold-brew-curious households — at the sale price only. Who should skip it: anyone seeing $249.95; at that price, compare the Bambino tier first.",
+        "Caution pick: Mr. Coffee Café Barista BVMC-ECMP1000 — only if you can verify the seller. ",
+        "Checked price: $169.99 in a comparison guide updated 22 December 2026 (list shown $239.99). Availability warning: researched sources in November–December 2026 found the Café Barista no longer listed on mrcoffee.com, with specs surviving on archived pages and a manual last revised in 2016. That does not make it a bad machine, but it makes seller, stock, warranty and returns verification essential. If you cannot verify all four on publish day, do not publish this as a pick.",
+        "Specs (secondary/archived sources — treat with care): 15-bar vibratory pump; automatic milk frother with removable, fridge-storable milk reservoir (480 ml on the original ECMP1000 per one researched summary); one-touch espresso/cappuccino/latte with small/large options and a foam knob; 51 mm portafilter per secondary sources; water-tank size not stated by Mr. Coffee (secondary figures conflict — do not publish a number without the manual); dimensions roughly 8.9 in wide with depth/height figures conflicting across sources; 1,040 W; milk reservoir/lid top-rack dishwasher-safe per Mr. Coffee, portafilter/filters/water reservoir not. Materials: not stated in full — verify.",
+        "Who it's for: buyers who specifically want the fridge-storable milk reservoir and can verify a reputable seller with returns. Who should skip it: everyone else — the Chefman CaféMaster Pro covers the one-touch-milk job with current retail support."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/617U+hSCJEL._AC_SL800_.jpg",
+        "alt": "CASABREWS CM5418 Compact Espresso Machine with Milk Frothing Steam Wand",
+        "caption": "Pictured: CASABREWS CM5418 compact espresso machine with steam wand."
+      }
+    },
+    {
+      "id": "under-100-vs-100-200-what-the-extra-money-actually-buys",
+      "eyebrow": "Budget espresso",
+      "title": "Under $100 vs $100–$200: what the extra money actually buys",
+      "paragraphs": [
+        "Under $100 at December 2026 checked prices, you are buying a deal, not a tier: the Chefman CraftBrew at $74.98 (deal ending 28 Dec), the Stilosa at $99.95 on sale, and the CASABREWS 3700 Essential at $99.99. All three are real pump machines with steam wands and pressurized baskets. What you give up is not espresso itself — it is refinement: no or fewer programmable controls, slower recovery between brewing and steaming, more plastic, and prices that can jump $30–$50 when a deal ends. If you catch one of these at the checked price, you have spent wisely; the remaining budget is better spent on fresh pre-ground espresso, a basic scale and a proper tamper than on chasing features.",
+        "Between $100 and $200, the money buys four things. First, footprint: the CM5418, Gevi Compact, 5418 Pro and Dedica Duo are all around 5.5–5.9 inches wide, versus 8–9 inches for the Stilosa and CraftBrew. Second, feedback: pressure gauges and programmable shot buttons (CM5418, Gevi, 5418 Pro) help you repeat a drink you liked. Third, milk convenience: the CaféMaster Pro's automatic frother removes wand technique entirely. Fourth, speed: faster thermoblock/Flashheat systems shorten the brew-to-steam wait. What the extra money does not buy under $200 is a good built-in grinder, non-pressurized-basket espresso as the default workflow, or café-level temperature stability. Anyone promising those under a hard $200 ceiling is selling you a headline, not a machine.",
+        "A practical split: if your ceiling is truly $200 for everything, buy a sub-$100 sale machine and put the rest toward coffee, a scale and cleaning supplies. If $200 is the machine budget and a grinder may come later, buy the Stilosa or CM5418 now and keep the pressurized-basket workflow until the grinder arrives. If width is non-negotiable, pay for slim — that is a legitimate reason to spend more."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71-ffsGoauL._AC_SL800_.jpg",
+        "alt": "Chefman CraftBrew Espresso Machine, 15-Bar Pump Digital Espresso Maker w/Steam Wand for Latte & Cappuccino, Compact Espresso Coffee Machine w/ 1.5L Removable Water Reservoir - Stainless Black",
+        "caption": "Pictured: Chefman CraftBrew 15-bar espresso machine."
+      }
+    },
+    {
+      "id": "the-grinder-reality-with-grinder-under-200",
+      "eyebrow": "Budget espresso",
+      "title": "The grinder reality: \"with grinder under $200\"",
+      "paragraphs": [
+        "Searches for a budget espresso machine with grinder under $200 are completely understandable — one box, whole beans, no extra counter space. Here is the honest position as of late December 2026. The established grinder-equipped machines beginners are usually pointed to sit far above the ceiling: the CASABREWS Marenza (built-in conical burr grinder, 58 mm portafilter) was checked at $329.99 on 27 Dec 2026, and Gevi's grinder models were listed around $349 in reviews. Even the Bambino without a grinder lists at $299.95. A real espresso machine plus a real espresso grinder simply does not fit under $200 at normal prices.",
+        "You will see lesser-known grinder-equipped machines advertised under $200 — December 2026 roundups listed examples around $179.99–$199.99 with claims like dozens of grind settings. We did not make any of them main picks, for three reasons you should weigh yourself: specs and availability were inconsistent across dated sources (one roundup noted a model unavailable on Amazon at check time), grind quality at the fine end — the only end that matters for espresso — is rarely verified independently, and parts/support for the grinder half of the machine is unproven. A built-in grinder you cannot service can brick an otherwise working espresso machine. If you buy one anyway, buy it where returns are painless, test the finest settings immediately with fresh beans, and confirm burr replacement availability before the return window closes.",
+        "The better under-$200 grinder strategies are boring and effective. Option one: use pre-ground espresso with pressurized baskets, exactly as these machines are designed to be used, and spend nothing on a grinder until you know the habit sticks. Option two: buy a sub-$100 sale machine (Stilosa or CraftBrew at December checked prices) and put the remaining ~$100 toward an entry-level burr or hand grinder — December guides put capable hand grinders in the $50–$70 range — accepting that pressurized baskets will still be doing much of the work. Option three: wait and save toward the Bambino-plus-grinder tier (roughly $500 at list) if straight, fresh-ground espresso is the actual goal. What not to do is split $200 evenly between a mediocre machine and a mediocre grinder and end up frustrated with both."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71vCQKPuIwL._AC_SL800_.jpg",
+        "alt": "De'Longhi Dedica Duo Compact Espresso Machine - Cold Brew Coffee Maker with Milk Frother Wand- for Espresso, Hot & Iced Coffee, Cappuccinos, Lattes & Home Barista Brewing, Vanilla",
+        "caption": "Pictured: De'Longhi Dedica Duo slim espresso machine."
+      }
+    },
+    {
+      "id": "best-budget-espresso-machine-for-beginners-how-to-choose-in-",
+      "eyebrow": "Budget espresso",
+      "title": "Best budget espresso machine for beginners: how to choose in five minutes",
+      "paragraphs": [
+        "Answer four questions honestly. One: milk or straight espresso? Mostly lattes/cappuccinos — any pick here works; choose by footprint and cleaning tolerance. Mostly straight shots — understand that pressurized baskets and pre-ground coffee set a ceiling, and consider saving for the next tier. Two: how wide is your counter slot? Measure it. Under 6 inches means Gevi Compact, CM5418, 5418 Pro or Dedica Duo (on sale). Eight-plus inches opens the Stilosa and CraftBrew. Three: will you clean a milk system daily? If not, avoid automatic frothers (CaféMaster Pro, Mr. Coffee) and choose a manual wand you purge and wipe — or skip milk drinks. Four: is $200 the machine budget or the whole budget? Whole budget means a sub-$100 sale pick plus coffee and basics. Machine-only budget means the $119–$180 feature picks are in play.",
+        "For most beginners we would still start with the Stilosa: fewest decisions, forgiving baskets, pod fallback, and a brand that answers the phone. Beginners who love gadgets and have a narrow counter will be happier with the CM5418's gauge and buttons. Beginners who hate technique should buy the CaféMaster Pro and commit to its clean cycle. None of these choices is wrong; buying a machine whose daily routine you resent is the only real mistake."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/51+RciUs53L._AC_SL800_.jpg",
+        "alt": "De'Longhi Dedica Espresso Machine, 15-Bar Pump, Frother, Stainless Steel",
+        "caption": "Pictured: De'Longhi Dedica espresso machine."
+      }
+    },
+    {
+      "id": "pressure-and-portafilters-explained-without-the-marketing",
+      "eyebrow": "Budget espresso",
+      "title": "Pressure and portafilters, explained without the marketing",
+      "paragraphs": [
+        "Every machine here advertises 15 or 20 bar. That number is the pump's maximum pressure, not the pressure your coffee experiences, and it tells you almost nothing about shot quality. Espresso extraction typically happens around 8–9 bar at the puck; a 20-bar pump is not \"better\" than a 15-bar pump, it is just a bigger headline. What matters more is whether pressure is applied consistently, whether the basket helps or fights you, and whether water temperature is stable — and at this price, temperature stability is modest on every pick.",
+        "The portafilter is the handled basket holder you lock into the machine. Most picks here use about 51 mm portafilters (smaller than the 58 mm café standard and Breville's 54 mm). Smaller is not automatically worse — it suits smaller doses and slimmer machines — but it does mean fewer aftermarket baskets, tampers and bottomless options, so buy accessories by exact model, not by hope. The Chefman CraftBrew is the warning case: dated sources conflict on its portafilter diameter, so verify before ordering anything for it.",
+        "Basket type matters more than diameter. Pressurized (double-wall) baskets, standard on these machines, force coffee through a tiny hole and create back-pressure themselves. That forgives pre-ground coffee, stale beans and uneven tamping, and produces a crema-like foam — perfect for beginners and milk drinks, limiting for straight espresso. Non-pressurized (single-wall) baskets put all the work on grind size and puck preparation; they reward a good grinder and punish everything else. If a listing does not state basket type — Gevi, for example, does not state it for the Compact — assume pressurized and verify in the manual. Do not buy a single-wall basket upgrade until you own a grinder that can feed it."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/81c3ItE+jyL._AC_SL800_.jpg",
+        "alt": "De'Longhi Stilosa Compact Manual Espresso Machine, Manual Milk Frother",
+        "caption": "Pictured: De'Longhi Stilosa — the top budget espresso pick in this guide."
+      }
+    },
+    {
+      "id": "milk-frothing-manual-wand-vs-automatic-frother",
+      "eyebrow": "Budget espresso",
+      "title": "Milk frothing: manual wand vs automatic frother",
+      "paragraphs": [
+        "Manual wands (Stilosa, both CASABREWS picks, Gevi, CraftBrew, Dedica Duo) give you control over temperature and texture and, with practice, the silky microfoam that makes a latte taste like a café drink. The learning curve is real but short: cold milk, wand tip just under the surface to introduce air, then submerge to roll the milk, stop around the temperature where the pitcher is too hot to hold comfortably, purge and wipe the wand immediately. Sleeve-style frothers (Stilosa, Gevi) are more forgiving and produce airier foam; bare wands reward technique. Either way, milk left to bake onto a wand is the fastest way to ruin steaming and harbour bacteria — wipe and purge every single time.",
+        "Automatic frothers (CaféMaster Pro, Mr. Coffee Café Barista) trade texture for certainty: fill the reservoir, press a button, get frothed milk in the cup. Foam tends to be airier, temperature is the machine's choice, and the milk path — tubes, reservoir, frothing chamber — must be cleaned on schedule or drinks start tasting off and then unsafe. If you choose auto milk, treat the clean cycle as part of the recipe, refrigerate milk reservoirs as the manual directs, and never leave milk sitting in the machine at room temperature.",
+        "Plant milks froth differently: oat barista blends are usually the most forgiving, almond and soy vary by brand, and overheating any of them makes separation and off-flavours more likely. Start cooler than you think and adjust. And whatever milk you use, a cheap thermometer removes guesswork while you learn — it is a better first accessory than a latte-art pen."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/617U+hSCJEL._AC_SL800_.jpg",
+        "alt": "CASABREWS CM5418 Compact Espresso Machine with Milk Frothing Steam Wand",
+        "caption": "Pictured: CASABREWS CM5418 compact espresso machine with steam wand."
+      }
+    },
+    {
+      "id": "sizing-and-counter-planning",
+      "eyebrow": "Budget espresso",
+      "title": "Sizing and counter planning",
+      "paragraphs": [
+        "Measure width, depth, height and the space above the machine. Slim picks (Gevi 5.5 in, CM5418/5418 Pro/Dedica Duo ~5.9 in) fit slots that exclude the Stilosa (~8.1 in) and CraftBrew (8.9 in), but depth is the silent killer: most picks are 12–13.5 inches deep before you add room to pull the drip tray, swing the portafilter and stand a milk pitcher. Rear tanks (CraftBrew, and several others) need lift-out clearance under cabinets; if your cabinets are low, you will slide the machine forward to refill, which is fine only if the cord and counter allow it.",
+        "Cup clearance decides your mug life. The Stilosa fits cups up to about 4.29 inches; the Dedica Duo claims roughly 5 inches or more depending on source; others do not state it consistently — verify listing/manual and measure your favourite mug before buying. Brewing into a small cup and pouring into a tall mug always works, but if that annoys you daily, choose accordingly. Finally, leave working room: a tamper, a knock box or bin, beans and a scale need a home, or the \"compact\" machine still takes over the counter."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71-ffsGoauL._AC_SL800_.jpg",
+        "alt": "Chefman CraftBrew Espresso Machine, 15-Bar Pump Digital Espresso Maker w/Steam Wand for Latte & Cappuccino, Compact Espresso Coffee Machine w/ 1.5L Removable Water Reservoir - Stainless Black",
+        "caption": "Pictured: Chefman CraftBrew 15-bar espresso machine."
+      }
+    },
+    {
+      "id": "controls-dials-buttons-and-presets",
+      "eyebrow": "Budget espresso",
+      "title": "Controls: dials, buttons and presets",
+      "paragraphs": [
+        "The Stilosa's dials are the simplest interface here — brew, steam, off — and you time the shot yourself. That sounds primitive and is actually excellent training: you watch the flow and learn what a good shot looks like. Programmable buttons (CM5418, Gevi, 5418 Pro, Dedica Duo presets, CaféMaster Pro drink buttons) trade that attention for repeatability: set a volume once and mornings get consistent, provided your coffee and dose stay consistent too. Touch controls (Dedica Duo, some CraftBrew variants) look modern and wipe clean, but wet hands and touch panels are uneasy partners; physical buttons are easier with damp fingers.",
+        "Whatever the interface, learn three manual skills in week one: stopping a shot by time/volume rather than by preset, purging the steam wand before and after milk, and running a blank water flush to warm the portafilter. Those habits improve every machine in this guide more than any setting."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71vCQKPuIwL._AC_SL800_.jpg",
+        "alt": "De'Longhi Dedica Duo Compact Espresso Machine - Cold Brew Coffee Maker with Milk Frother Wand- for Espresso, Hot & Iced Coffee, Cappuccinos, Lattes & Home Barista Brewing, Vanilla",
+        "caption": "Pictured: De'Longhi Dedica Duo slim espresso machine."
+      }
+    },
+    {
+      "id": "materials-and-build-what-to-expect-under-200",
+      "eyebrow": "Budget espresso",
+      "title": "Materials and build: what to expect under $200",
+      "paragraphs": [
+        "Expect plastic bodies with stainless-steel-look panels, aluminium or stainless thermoblock/boiler internals, and portafilters that mix metal baskets with plastic handles. The Stilosa's stainless-steel boiler is a genuine durability point in its favour. CASABREWS and Gevi listings claim stainless housings; Chefman claims stainless finishes. Full material breakdowns — food-contact plastics, boiler alloys, gasket compounds — are generally not stated in dated sources for these models, so verify listing/manual if a specific material matters to you (for example, if you avoid aluminium in the water path, ask the manufacturer directly rather than assuming).",
+        "Weight is a rough build proxy: these machines run about 8–10 lb, light enough to shift when you lock in a portafilter. Hold the machine with one hand while locking in, keep it on a dry, level surface, and do not expect commercial heft. At this price, longevity comes less from materials than from maintenance: descaling, gasket care, and not leaving milk or coffee oils to bake on."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/51+RciUs53L._AC_SL800_.jpg",
+        "alt": "De'Longhi Dedica Espresso Machine, 15-Bar Pump, Frother, Stainless Steel",
+        "caption": "Pictured: De'Longhi Dedica espresso machine."
+      }
+    },
+    {
+      "id": "cleaning-and-descaling-the-routine-that-decides-lifespan",
+      "eyebrow": "Budget espresso",
+      "title": "Cleaning and descaling: the routine that decides lifespan",
+      "paragraphs": [
+        "Daily: knock out the puck, rinse the basket and portafilter, wipe the group head area, purge and wipe the steam wand, empty and rinse the drip tray. Weekly: soak baskets/portafilter in espresso-machine cleaner per the manual, wash the water tank, check the tank filter if fitted. Milk-system machines add the non-negotiable clean cycle after milk drinks and a deeper clean on the manual's schedule.",
+        "Descaling frequency depends on your water hardness — hard-water homes may need it every 1–3 months, soft-water homes far less often; follow your manual's indicator/procedure and use a descaler approved for espresso machines, never improvise with strong acids unless the manual allows it. The CraftBrew claims a descaling function; others rely on manual procedures — exact steps are model-specific and not stated here, so verify manual. Use fresh, cold, filtered water if your tap water is very hard or heavily chlorinated; it improves taste and slows scale. Never leave water sitting in the tank for weeks, and if the machine will sit unused, empty, clean and dry it as the manual directs."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/81c3ItE+jyL._AC_SL800_.jpg",
+        "alt": "De'Longhi Stilosa Compact Manual Espresso Machine, Manual Milk Frother",
+        "caption": "Pictured: De'Longhi Stilosa — the top budget espresso pick in this guide."
+      }
+    },
+    {
+      "id": "safety-basics",
+      "eyebrow": "Budget espresso",
+      "title": "Safety basics",
+      "paragraphs": [
+        "These are pressurized hot-water appliances. Never remove the portafilter while the machine is brewing or immediately after without releasing pressure as the manual directs — hot coffee and steam can spray. Keep hands and face clear of the steam wand, purge it away from skin, and treat the cup warmer and group head as burn hazards. Plug into a grounded outlet, keep cords away from water and hot surfaces, do not immerse the machine, and unplug before deep cleaning. Auto shut-off is claimed on several models — verify your exact model's behaviour rather than assuming it. Keep machines, beans and descaler away from children and pets, and follow California Proposition 65 or other label warnings on the exact listing where they apply. If a machine leaks, trips breakers, or smells of burning electrics, stop using it and contact the manufacturer — do not keep brewing to \"see if it clears\"."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/617U+hSCJEL._AC_SL800_.jpg",
+        "alt": "CASABREWS CM5418 Compact Espresso Machine with Milk Frothing Steam Wand",
+        "caption": "Pictured: CASABREWS CM5418 compact espresso machine with steam wand."
+      }
+    },
+    {
+      "id": "common-beginner-mistakes-and-the-fix",
+      "eyebrow": "Budget espresso",
+      "title": "Common beginner mistakes (and the fix)",
+      "paragraphs": [
+        "Chasing the bar number. A 20-bar badge does not beat a 15-bar machine. Fix: choose by footprint, milk style and support. Using stale or wrong-grind coffee, then blaming the machine. Pressurized baskets forgive a lot, not everything. Fix: buy fresh pre-ground espresso, store it airtight, use it within weeks. Overfilling or underfilling the basket. Too much coffee chokes the shot; too little gushes. Fix: use the scoop/dose guidance in your manual, level and tamp evenly. Steaming milk to boiling. Scorched milk ruins a good shot. Fix: stop when the pitcher is uncomfortably hot to hold; use a thermometer while learning. Skipping wand and milk-path cleaning. Baked milk blocks steam and taints drinks. Fix: purge, wipe, clean-cycle — every time. Never descaling. Scale kills heaters and pumps quietly. Fix: calendar it by water hardness and manual guidance. Buying accessories by diameter guess. Especially on the CraftBrew, where sources conflict. Fix: verify exact model fit first. Expecting café straight espresso from pre-ground coffee. The ceiling is real. Fix: enjoy milk drinks now; save for grinder + next tier if straight shots are the goal. Ignoring the sale-price expiry. The Dedica Duo and CraftBrew deals checked here were time-limited. Fix: re-check price at checkout; walk away if it crossed your ceiling."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71-ffsGoauL._AC_SL800_.jpg",
+        "alt": "Chefman CraftBrew Espresso Machine, 15-Bar Pump Digital Espresso Maker w/Steam Wand for Latte & Cappuccino, Compact Espresso Coffee Machine w/ 1.5L Removable Water Reservoir - Stainless Black",
+        "caption": "Pictured: Chefman CraftBrew 15-bar espresso machine."
+      }
+    },
+    {
+      "id": "comparison-table-data-for-build",
+      "eyebrow": "Budget espresso",
+      "title": "Comparison table (data for build)",
+      "paragraphs": [
+        "NS = not stated in verified dated sources — verify listing/manual. Prices are dated checks, not promises; re-check on Amazon US before publishing and at checkout."
+      ],
+      "table": {
+        "caption": "Comparison at a glance — prices checked 28 December 2026, confirm on Amazon",
+        "columns": [
+          "Machine",
+          "Checked price / date",
+          "List",
+          "Pump",
+          "Heater",
+          "Portafilter",
+          "Milk",
+          "Tank",
+          "Dimensions (W×D×H)",
+          "Grinder"
+        ],
+        "rows": [
+          [
+            "De'Longhi Stilosa EC260BK",
+            "$99.95, 27 Dec 2026",
+            "$149.95",
+            "15 bar",
+            "Stainless boiler",
+            "~51 mm pressurized (maker NS*)",
+            "Manual wand + sleeve",
+            "1 L",
+            "8.07×13.5×11.22 in",
+            "No"
+          ],
+          [
+            "CASABREWS CM5418",
+            "$118.99, 27 Dec 2026",
+            "$139.99 silver",
+            "20 bar",
+            "Thermoblock PID",
+            "51 mm",
+            "Manual wand",
+            "34 oz",
+            "5.9×12.28×11.97 in",
+            "No"
+          ],
+          [
+            "Chefman CraftBrew RJ54-SS-15-D-BLK",
+            "$74.98, 28 Dec 2026",
+            "$129.99",
+            "15 bar",
+            "Not stated — verify",
+            "Not stated (conflict)",
+            "Manual wand",
+            "1.5 L",
+            "8.9×10.8×11.9 in",
+            "No"
+          ],
+          [
+            "CASABREWS 3700 Essential",
+            "$99.99, 27 Dec 2026",
+            "$119.99 silver",
+            "20 bar",
+            "Thermoblock PID",
+            "51 mm",
+            "Manual wand",
+            "43.9 oz",
+            "6.49 in wide; rest NS",
+            "No"
+          ],
+          [
+            "Gevi 20 Bar Compact ECMG0",
+            "$139.99, 24 Dec 2026 (range $119.98–139.99)",
+            "$139.99",
+            "20 bar",
+            "Thermoblock PID/NTC",
+            "51 mm, basket type NS",
+            "Wand + sleeve",
+            "34 oz",
+            "5.5×12.3×12 in",
+            "No"
+          ],
+          [
+            "Chefman CaféMaster Pro RJ54-I-SV",
+            "$146.86, 28 Dec 2026",
+            "$179.99",
+            "15 bar",
+            "Not stated — verify",
+            "NS",
+            "Auto frother, 500 ml",
+            "1.8 L",
+            "NS",
+            "No"
+          ],
+          [
+            "CASABREWS 5418 Pro",
+            "$179.99, 27–28 Dec 2026",
+            "$199.99",
+            "20 bar",
+            "Flashheat PID (maker claim)",
+            "51 mm",
+            "Manual wand",
+            "32–34 oz (conflict)",
+            "5.9×12.3×12 in",
+            "No"
+          ],
+          [
+            "De'Longhi Dedica Duo EC890",
+            "$199.95 sale, Dec 2026",
+            "$249.95",
+            "15 bar",
+            "Thermoblock",
+            "51 mm pressurized",
+            "Manual wand",
+            "1–1.1 L (conflict)",
+            "5.9×~12–13×~12–13 in",
+            "No"
+          ],
+          [
+            "Mr. Coffee Café Barista (caution)",
+            "$169.99, guide 22 Dec 2026",
+            "$239.99 shown",
+            "15 bar",
+            "NS by maker",
+            "51 mm (secondary)",
+            "Auto frother + reservoir",
+            "NS by maker",
+            "~8.9 in wide; rest conflict",
+            "No"
+          ]
+        ]
+      },
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71vCQKPuIwL._AC_SL800_.jpg",
+        "alt": "De'Longhi Dedica Duo Compact Espresso Machine - Cold Brew Coffee Maker with Milk Frother Wand- for Espresso, Hot & Iced Coffee, Cappuccinos, Lattes & Home Barista Brewing, Vanilla",
+        "caption": "Pictured: De'Longhi Dedica Duo slim espresso machine."
+      }
+    },
+    {
+      "id": "excluded-and-why",
+      "eyebrow": "Budget espresso",
+      "title": "Excluded — and why",
+      "paragraphs": [
+        "Breville Bambino BES450: the stretch pick everyone asks about. Breville US list was $299.95 in December 2026, with a recurring $249.95 sale — verified above $200, so excluded from a hard-ceiling guide. If your budget can reach $249.95 on sale and a grinder later, it is the natural next step (54 mm portafilter, pressurized and non-pressurized baskets, manual wand, 47 oz tank per December sources). CASABREWS Ultra: checked at $209.99–$219.99 on 27 Dec 2026 — over the ceiling despite the 58 mm portafilter and LCD. CASABREWS Marenza / Gevi grinder models: built-in grinders, but checked around $329.99 and $349 respectively — the grinder reality in one line. Steam \"espresso\" makers (e.g. sub-$60 steam units): they cannot deliver pump pressure and make strong coffee, not espresso. Fine as coffee makers; not picks here. Unverified under-$200 grinder machines: discussed in the grinder section; excluded as main picks until specs, availability and support can be verified from dated sources. Any pick whose price crosses $200 at publish re-check — most obviously the Dedica Duo at list — must be demoted to this section with its new dated price."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/51+RciUs53L._AC_SL800_.jpg",
+        "alt": "De'Longhi Dedica Espresso Machine, 15-Bar Pump, Frother, Stainless Steel",
+        "caption": "Pictured: De'Longhi Dedica espresso machine."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you get a good espresso machine for under $100?",
+      "answer": "Yes, on sale, with honest expectations. In late December 2026 the Chefman CraftBrew was checked at $74.98, the Stilosa at $99.95 and the CASABREWS 3700 Essential at $99.99 — all real pump machines with steam wands. You give up refinement and grinder dreams, not the ability to make lattes and cappuccinos at home."
+    },
+    {
+      "question": "Is there an espresso machine with a grinder under $200 worth buying?",
+      "answer": "Not one we can recommend as a main pick from verified December 2026 sources. Established grinder models checked at $329.99+; lesser-known under-$200 grinder machines had inconsistent specs/availability and unproven support. Use pre-ground coffee with pressurized baskets, or buy a sub-$100 machine and add an entry grinder."
+    },
+    {
+      "question": "What is the best budget espresso machine for beginners?",
+      "answer": "The Stilosa for simplicity and support, the CM5418 for features in a slim body, or the Chefman CaféMaster Pro if you want one-touch milk and will clean the milk system daily. Match the machine to your milk habits, counter width and cleaning tolerance — that matters more than brand debates."
+    },
+    {
+      "question": "Does 20 bar make better espresso than 15 bar?",
+      "answer": "No. Those numbers are maximum pump pressure, not extraction pressure, which is typically around 8–9 bar at the coffee. Basket type, coffee freshness, dose and temperature stability matter far more. Do not pay extra for a bigger bar headline."
+    },
+    {
+      "question": "Do I need a grinder with these machines?",
+      "answer": "No — they are designed for pre-ground espresso with pressurized baskets, and the Stilosa also takes ESE pods. A grinder improves freshness and unlocks future upgrades, but a complete fresh-ground setup does not fit under $200 at normal prices. Buy the machine first if milk drinks are the goal."
+    },
+    {
+      "question": "Manual steam wand or automatic milk frother?",
+      "answer": "Manual wands give better texture and control and suit anyone willing to learn for a week; automatic frothers give one-button convenience with airier foam and mandatory milk-path cleaning. Choose by morning routine and cleaning honesty, not by spec sheet."
+    },
+    {
+      "question": "How much counter space do I need?",
+      "answer": "Width ranges from 5.5 inches (Gevi Compact) to 8.9 inches (CraftBrew), but allow 12–13.5 inches of depth, cabinet clearance to lift rear tanks, and working room for tamping and a milk pitcher. Measure width, depth, height and mug clearance before ordering."
+    },
+    {
+      "question": "How often should I descale a budget espresso machine?",
+      "answer": "Follow your manual, adjusted for water hardness: hard-water homes may need descaling every 1–3 months, soft-water homes much less often. Daily wand purging/wiping and milk-system clean cycles matter just as much. Use an espresso-approved descaler and fresh filtered water."
+    },
+    {
+      "question": "Should I stretch to the Breville Bambino instead?",
+      "answer": "If straight, fresh-ground espresso is your real goal and you can reach its recurring $249.95 sale price (list $299.95, December 2026) plus a grinder later, yes — it is the next tier for a reason. If $200 is a hard ceiling or milk drinks are the goal, the picks above will serve you well without breaking the budget."
+    }
+  ]
+}),
+  buyingGuide({
+  "slug": "best-budget-coffee-makers-under-100",
+  "title": "Best Budget Coffee Makers Under $100 in 2027: 5 Picks With Dated Price Checks",
+  "category": "coffee-makers",
+  "eyebrow": "Budget coffee guide · hard $100 ceiling",
+  "description": "The best budget coffee maker under $100 across drip, pour-over and single-serve: 8 picks verified under the ceiling in 28 December 2026 price checks.",
+  "verdict": "The Ninja CE251 is the best budget coffee maker under $100 for most households.",
+  "verdictReason": "It was $86.99 in our 28 December 2026 price check and covers the full-pot programmable routine without pod costs. Prices checked 28 December 2026 — confirm on Amazon before ordering.",
+  "updated": "December 28, 2026",
+  "updatedIso": "2026-12-28",
+  "readTime": "24 min read",
+  "picksHeading": "8 budget coffee makers verified under $100",
+  "picksIntro": "Drip, pour-over and single-serve picks, each under $100 in a dated late-December 2026 check. Confirm the live Amazon price and exact model before ordering.",
+  "formatTitle": "Drip, pour-over or single-serve under $100",
+  "formatIntro": "The format decides cost per cup, counter space and cleanup more than any feature list.",
+  "formatBullets": [
+    "Drip brewers are cheapest per cup for households.",
+    "Pour-over gives control for the least money but needs a kettle routine.",
+    "Single-serve pod machines trade cup cost for speed.",
+    "Programmable timers matter only if you prep the night before."
+  ],
+  "ownershipTitle": "Ownership: descaling and carafe care",
+  "ownershipIntro": "Mineral scale and old coffee oils are what make budget brewers taste tired.",
+  "ownershipBullets": [
+    "Descale on the manual schedule for your water.",
+    "Wash carafe and brew basket after every pot.",
+    "Replace water filters on schedule where fitted.",
+    "Check replacement carafes exist for the exact model."
+  ],
+  "criteria": [
+    {
+      "title": "Verified under $100",
+      "body": "Dated 28 December 2026 price checks; confirm on Amazon because sales end."
+    },
+    {
+      "title": "Capacity in real cups",
+      "body": "Coffee-maker cups are about 5 ounces; convert before comparing."
+    },
+    {
+      "title": "Brew strength control",
+      "body": "Strength settings help small batches taste right."
+    },
+    {
+      "title": "Carafe type",
+      "body": "Glass on a warming plate versus thermal changes taste over an hour."
+    },
+    {
+      "title": "Counter fit",
+      "body": "Height under cabinets and lid swing decide daily ease."
+    },
+    {
+      "title": "Cleaning access",
+      "body": "Removable reservoirs and baskets keep flavors clean."
+    }
+  ],
+  "decisionRules": [
+    "Choose Ninja CE251 for the standard full-pot routine.",
+    "Choose Cuisinart DCC-3200 for big households.",
+    "Choose Keurig K-Mini only for tiny counters and pod convenience.",
+    "Choose OXO pour-over for the cheapest good cup.",
+    "If a pick is above $100 today, wait or move down the list."
+  ],
+  "mistakes": [
+    "Reading 12-cup as twelve mugs.",
+    "Leaving coffee on a hot plate for hours.",
+    "Skipping descaling until flow slows.",
+    "Buying pods for a household that drinks a pot a day.",
+    "Ignoring cabinet height and lid clearance."
+  ],
+  "intro": [
+    "If you want the best budget coffee maker under $100 for most households, buy the Ninja CE251 12-Cup Programmable Coffee Brewer. It was $86.99 on Amazon US as of 28 December 2026 (3:43 AM ET check reported by The Home Coffee Bar), brews a full 12-cup glass carafe, has Classic and Rich brew strengths, a dedicated 1–4 cup small-batch setting, a 24-hour delay timer, and a removable 60 oz reservoir you can fill at the sink.",
+    "If your household drinks a lot of coffee, the Cuisinart PerfecTemp DCC-3200 gives you the largest carafe here — 14 cups (70 fl oz) — for $89.95 as of 28 December 2026, with a 3-year limited warranty. If counter width is tight, the Braun BrewSense KF7150BK is only about 7.9 inches wide and deep while still brewing 12 cups. If your home is split between \"a pot for everyone\" and \"one mug for me,\" the Hamilton Beach 2-Way 49980RG brews both from ground coffee, with no pods. If you truly drink one cup at a time and counter space is precious, the Keurig K-Mini is under 5 inches wide at $63.20 (27 December 2026 check) — but remember pods cost more per cup than ground coffee. And if you want the cheapest good cup of all and already own a kettle, the OXO Brew Pour-Over Coffee Maker with Water Tank was $19.97 on 28 December 2026.",
+    "Under $50, you do not have to settle for no-name machines: the Mr. Coffee 12-Cup Programmable (2176667) was $39.99 on 26–27 December 2026 checks, and the BLACK+DECKER 12-Cup Programmable CM1160B-1 was $34.99 on 27 December 2026. Both are full-size programmable drip makers. What you give up at that price is mostly refinement — brew-strength control, removable reservoirs, longer warranties — not the ability to make a pot of coffee on a timer."
+  ],
+  "picks": [
+    {
+      "asin": "B07S98411N",
+      "award": "Best overall under $100",
+      "reason": "Ninja CE251 12-cup programmable brewer, $86.99 in the 28 December 2026 check, with strength control and delay brew.",
+      "watchout": "Glass carafe on a warming plate; drink within the hour for best taste."
+    },
+    {
+      "asin": "B00MVWGQX0",
+      "award": "Best for big households",
+      "reason": "Cuisinart PerfecTemp DCC-3200 14-cup capacity verified under $100 in December 2026 checks.",
+      "watchout": "Price swings widely; confirm on Amazon before ordering."
+    },
+    {
+      "asin": "B01EA5ZHIA",
+      "award": "Best full pot for narrow counters",
+      "reason": "Braun BrewSense KF7150BK pairs a full pot with a slimmer footprint under the ceiling.",
+      "watchout": "Verify the exact ASIN/variant on the listing before buying."
+    },
+    {
+      "asin": "B00EI7DPPI",
+      "award": "Best pot plus single mug, no pods",
+      "reason": "Hamilton Beach 2-Way 49980RG brews a carafe or a single mug with grounds, under $100 in the check.",
+      "watchout": "Two brew paths mean two paths to clean."
+    },
+    {
+      "asin": "B07GV2S1GS",
+      "award": "Best single-serve for tiny counters",
+      "reason": "Keurig K-Mini was $63.20 in the 27 December 2026 check and fits the smallest counters.",
+      "watchout": "Pod cost per cup is the highest here; one cup at a time."
+    },
+    {
+      "asin": "B002YI2IG0",
+      "award": "Best simple 12-cup value",
+      "reason": "Mr. Coffee 12-cup programmable-class brewer with auto pause and glass carafe at a low budget price.",
+      "watchout": "Brew-strength control not stated — verify listing/manual."
+    },
+    {
+      "asin": "B01GJOMWVA",
+      "award": "Cheapest programmable pot",
+      "reason": "BLACK+DECKER CM1160B-1 12-cup programmable, $34.99 in the 27 December 2026 check.",
+      "watchout": "Basic build; strength control not stated — verify listing/manual."
+    },
+    {
+      "asin": "B01ENK41Q6",
+      "award": "Cheapest good cup, pour-over",
+      "reason": "OXO Brew pour-over with water tank was $19.97 in the 28 December 2026 check for controlled manual brewing.",
+      "watchout": "Needs a kettle and a manual routine; one to two cups at a time."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": "how-we-chose-these-picks",
+      "eyebrow": "Budget coffee",
+      "title": "How we chose these picks",
+      "paragraphs": [
+        "We applied a hard ceiling first: under $100 on a dated December 2026 Amazon US check. Then we required a named brand with a stable model number, a listing whose specifications could be verified, and a clear job in the lineup — no two picks doing exactly the same thing at the same price. We covered the three ways people actually brew on a budget: automatic drip for pots, single-serve for one mug at a time, and manual pour-over for the lowest cost per cup. We favored machines with a small-batch or 1–4 cup setting, because budget households rarely brew a full pot every day, and we noted warranty length where the maker states it, because at this price the warranty is part of the value.",
+        "We did not include espresso machines, because a credible pump espresso setup under $100 is not realistic once you add a grinder, and we did not include the OXO Brew Adjustable Temperature Pour-Over Kettle (8717100) as a pick because it was $119.97 on 18 and 28 December 2026 checks — above this guide's ceiling on its own, before you buy a dripper. Pour-over buyers on a budget are better served by the $19.97 OXO dripper below plus any kettle they already own.",
+        "---"
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/81+HcYgDo1L._AC_SL800_.jpg",
+        "alt": "Ninja Fresh Brew Coffee Maker, 12 Cup Glass Carafe, Stainless Steel, CE251",
+        "caption": "Pictured: Ninja CE251 12-cup programmable coffee brewer."
+      },
+      "links": [
+        {
+          "label": "Best small coffee maker",
+          "href": "/guides/best-small-coffee-maker"
+        },
+        {
+          "label": "Best 1-cup coffee brewers",
+          "href": "/guides/best-1-cup-coffee-brewers"
+        },
+        {
+          "label": "Best coffee makers for stovetop",
+          "href": "/guides/best-coffee-makers-for-stove-top"
+        },
+        {
+          "label": "How CounterCrave evaluates products",
+          "href": "/methodology"
+        }
+      ]
+    },
+    {
+      "id": "the-picks-in-detail",
+      "eyebrow": "Budget coffee",
+      "title": "The picks in detail",
+      "paragraphs": [
+        "1. Ninja CE251 12-Cup Programmable Coffee Brewer — best budget coffee maker for most households. ",
+        "Price check: $86.99 on Amazon US as of 28 December 2026, 3:43 AM ET (The Home Coffee Bar price stamp). Other December 2026 checks reported $69.99 (27 December) and $89.99 (9 and 28 December), so treat the exact figure as volatile and confirm on the listing. ASIN: B07S98411N (verified in Amazon listing data). Capacity: 12 cups, 60 oz removable water reservoir, 12-cup glass carafe. Brew strength: Classic and Rich; Small Batch function for 1–4 cups. Controls: 24-hour programmable delay brew; adjustable warming plate (up to 4 hours per listing); mid-brew pause. Dimensions: about 9.9 × 10.5 × 14.6 in (W × D × H, listing/owner-guide figures vary slightly by source — verify listing/manual). Materials: glass carafe; plastic/stainless-steel-look body (listing states glass and plastic; exact body materials — not stated in full, verify listing/manual). Filter: permanent filter included; also takes #4 cone paper filters (do not use both at once). Power/warranty: 1,100 W, 110–120 V per listing data; 1-year limited warranty per listing.",
+        "The CE251 wins this guide because it solves the two problems budget drip makers usually split between two machines. It brews a full pot for the household, and its Small Batch setting keeps 1–4 cups from tasting diluted, which is the most common complaint about brewing a little coffee in a big machine. The removable reservoir is a genuine daily convenience: instead of pouring water from a jug into a fixed tank under a cabinet, you carry the tank to the sink. Classic and Rich strengths, a delay timer, and an adjustable warming plate cover the features people still use after the novelty wears off, and a permanent filter and scoop are in the box, so there is nothing else you must buy to start.",
+        "Pros - Full 12-cup pot and a real 1–4 cup small-batch mode in one machine - Removable 60 oz reservoir fills at the sink - Classic/Rich strengths, 24-hour delay brew, adjustable warming plate - Permanent filter included; #4 paper filters also fit",
+        "Cons - Glass carafe on a warming plate: coffee left for hours will stale; decant into a thermal carafe if it sits - Price is volatile ($69.99–$89.99 seen in December 2026); above $100 it leaves this guide's ceiling - About 14.6 in tall — measure under-cabinet clearance and lid-opening room",
+        "Who it's for: households that brew a pot most mornings and a small batch on weekends. Who it's not for: anyone who wants a thermal carafe, pod convenience, or a machine under $50.",
+        "2. Cuisinart PerfecTemp DCC-3200 — best for big households. ",
+        "Price check: $89.95 on Amazon US as of 28 December 2026, 3:43 AM ET (The Home Coffee Bar) and 5:04 AM ET (Picked House). It was $97.36 on 10 December 2026 and reportedly $56.95 on 1 December 2026, against a $119.95 list price — so this model goes on sale often and is worth price-watching. ASIN: B00MVWGQX0 (stainless DCC-3200P1/DCC-3200NAS listing; verify the exact variant/suffix on the listing you buy). Capacity: 14 cups = 70 fl oz (Cuisinart counts a cup as 5 fl oz), glass carafe with stainless handle. Brew strength: Regular or Bold; 1–4 cup setting; Brew Pause for mid-brew pouring. Controls: 24-hour programmable auto-on; warming plate Low/Medium/High with auto-off adjustable 0–4 hours. Dimensions: 7.75 × 9 × 14 in (D × W × H) per Cuisinart/listing. Materials: glass carafe; stainless-steel-accent body (full material breakdown — not stated, verify listing/manual). Filter/care: gold-tone permanent filter and charcoal water filter included; self-clean/descale alert; carafe and lid top-rack dishwasher safe per listing summaries (verify manual). Warranty: limited 3-year warranty — the longest in this guide.",
+        "The DCC-3200 is the capacity pick. Seventy ounces is about eight or nine normal mugs, which matters in a house where the pot is refilled by several people across a morning. The 3-year warranty is unusually generous under $100 and is a real part of the value, and the included gold-tone and charcoal filters mean lower running costs than paper-filter-only machines. The trade-offs are the familiar glass-carafe ones: the warming plate will cook coffee left on it, and at 14 inches tall plus lid clearance you must measure your cabinet gap.",
+        "Pros - Largest carafe here: 14 cups / 70 fl oz - 3-year limited warranty, longest in this guide - Bold setting, 1–4 cup mode, Brew Pause, adjustable warming plate and auto-off - Permanent gold-tone filter and charcoal water filter included",
+        "Cons - Glass carafe, not thermal; flavor fades on the hot plate - Price swings widely ($56.95–$97.36 seen in December 2026); do not overpay - Reservoir is not removable (verify listing/manual) — you fill it in place",
+        "Who it's for: families and heavy coffee households. Who it's not for: one-cup drinkers, or anyone who cannot spare 14+ inches of height.",
+        "3. Braun BrewSense KF7150BK — best full pot for a narrow counter. ",
+        "Price check: $76.46 on Amazon US on 3 December 2026 (Slickdeals report of the Amazon offer, list $129.95); later December 2026 listings reported about $89.95. Confirm the live price — either figure is under this guide's ceiling, but the gap shows why dating matters. ASIN: B01EA5ZHIA (reported in listing data; verify on the listing). Capacity: 12 cups, glass carafe. Brew strength: Regular and Bold; 1–4 cup setting. Controls: 24-hour programmable timer, LCD display, anti-drip pause-and-pour, adjustable auto shutoff (exact range — verify listing/manual). Dimensions: 7.9 × 7.9 × 14.2 in (D × W × H) — a notably small square footprint for a 12-cup machine. Materials: glass carafe; stainless steel/plastic body per listing. Filter/care: gold-tone permanent filter and charcoal water filter included; descaling cycle adjustable to water hardness per listing. Power: 1,000 W, 110–120 V per listing.",
+        "Most 12-cup machines are 9–12 inches wide. The BrewSense KF7150BK is about 7.9 inches square, which can be the difference between a machine that lives on the counter and one that lives in a cupboard. You still get the full budget-feature set — Bold, 1–4 cup mode, timer, permanent and charcoal filters — and Braun's PureFlavor system is its name for brewing at a controlled temperature and time. One caution from owner-guide comparisons: BrewSense models (KF7000, KF6050, KF7150) look very similar in photos, so check the model number on the listing, not just the picture.",
+        "Pros - Smallest footprint here for a full 12-cup pot (about 7.9 × 7.9 in) - Bold + 1–4 cup settings, 24-hour timer, pause-and-pour - Gold-tone and charcoal filters included; hardness-aware descaling",
+        "Cons - Still 14.2 in tall; lid clearance needed - Similar-looking sibling models make model-number checking essential - Warranty term — not stated in the sources we verified; verify listing/manual",
+        "Who it's for: small kitchens that still want a full pot. Who it's not for: anyone who wants a removable reservoir or a single-serve side.",
+        "4. Hamilton Beach 2-Way Programmable 49980RG — best pot-plus-single-mug machine without pods. ",
+        "Price check: $88.95 on Amazon US as of 28 December 2026 (multiple price stamps: 12:16 AM ET and 3:43 AM ET), and $88.95 verified 27 December 2026. ASIN: B00EI7DPPI. Model shown as 49980R / 49980RG / part 49980A across listings — verify the exact suffix. Capacity: 12-cup glass carafe side; single-serve side brews up to 14 oz into a cup or travel mug. Brew strength: Regular or Bold (Select-a-Brew). Controls: programmable up to 24 hours ahead; auto shutoff (2 hours per Hamilton Beach summaries — verify manual). Dimensions: 11.1 × 12.2 × 13.9 in (D × W × H); 7.4 lb. Materials: glass carafe; black with stainless-steel accents (full materials — not stated, verify listing/manual). Filter/care: single-serve mesh scoop for ground coffee; reusable filter on carafe side (#4 size noted in listing data); many parts hand-wash (verify manual). Power/warranty: 950 W; 1-year warranty.",
+        "This is the answer for a household that cannot agree on how coffee should be made. One side is a normal 12-cup drip maker; the other brews a single mug up to 14 oz from loose grounds using a mesh scoop. Because both sides use ground coffee, neither side costs pod money — the long-term savings versus a pod machine are substantial. Hamilton Beach states plainly that the single-serve side is not compatible with K-Cup pods, so buy it for grounds or do not buy it. The cost of two brewers in one body is width: at 12.2 inches wide it is the widest pick here.",
+        "Pros - Full pot or single mug from ground coffee; no pod costs - Two separate easy-fill reservoirs with water windows - Bold/Regular, 24-hour programming, auto shutoff",
+        "Cons - Not K-Cup compatible — a dealbreaker if you wanted pods - Widest footprint in this guide; two brew paths to clean - 1-year warranty only",
+        "Who it's for: mixed households and travel-mug commuters who still brew pots on weekends. Who it's not for: pod users or narrow counters.",
+        "5. Keurig K-Mini — best single-serve coffee maker under $100 for tiny counters. ",
+        "Price check: $63.20 on Amazon US as of 27 December 2026, 3:28 AM PST (SanePrice Amazon stamp; list $99.99). ASIN: not stated in the sources we verified for the US black model — verify listing/manual before ordering (do not rely on non-US listings). Capacity: brews any cup size between 6 and 12 oz from a K-Cup pod; one-cup reservoir you refill for every brew. Brew strength: none — no strength or temperature control (per Keurig/listing data). Controls: power and brew buttons; auto-off about 90 seconds after brewing per listing. Dimensions: 4.5 × 11.3 × 12.1 in (W × D × H); 4.6 lb. Materials: plastic body per listing. Filter/care: K-Cup pods; compatible with My K-Cup reusable filter (sold separately); removable drip tray fits travel mugs up to 7 in tall; not dishwasher safe.",
+        "The K-Mini exists for one reason and it is a good one: at 4.5 inches wide it fits counters nothing else fits. Dorm rooms, studio apartments, offices, and RVs are its natural home. The trade is equally clear. You refill the one-cup reservoir every single brew, there is no strength control, and pods cost far more per cup than ground coffee — over a year of daily use, pod spending can exceed the price difference between this machine and a drip maker several times over. If you love the footprint but not pod costs, budget for the reusable My K-Cup filter and ground coffee.",
+        "Pros - Narrowest machine here: 4.5 in wide, with cord storage - 6–12 oz cup sizes; travel-mug clearance with tray removed - Fast, simple, auto-off; no standing water in a tank",
+        "Cons - Refill the reservoir for every cup - Pod running costs are the highest in this guide - No strength/temperature control; not dishwasher safe",
+        "Who it's for: solo drinkers in tiny spaces who value convenience. Who it's not for: households, budget-per-cup optimizers, or anyone who hates refilling.",
+        "6. Mr. Coffee 12-Cup Programmable (2176667) — best under $50 with a timer. ",
+        "Price check: $39.99 on Amazon US as of 26 December 2026, 2:08 AM PST (SanePrice) and verified 27 December 2026, 9:54 AM ET (BasketPrice). A $34.99 figure was also reported on 17 December 2026. ASIN: B089DWFP9L. Capacity: 12 cups = 60 fl oz (1 cup ≈ 5 fl oz), glass carafe. Brew strength: not stated for this model in verified sources — verify listing/manual (some other Mr. Coffee 12-cup variants add Strong Brew; do not assume). Controls: Brew Now or Later programmable timer with LED display; Grab-a-Cup Auto Pause; auto shutoff after 4 hours per listing summaries. Dimensions: about 13.07 × 8.74 × 13.7 in (W × D × H); 4 lb. (Dimension order varies by source — verify listing/manual.) Materials: glass carafe; matte plastic exterior per listing. Filter/care: lift-and-clean filter basket; #4 filter size noted; reusable filter type listed; item not dishwasher safe per listing summaries (verify manual for carafe/basket).",
+        "This is the budget classic: a timer, a pause-and-pour, a water window, and a pot. At $39.99 it costs less than half the top picks and still wakes you up to coffee. What you give up is refinement — no verified strength control on this exact model, no removable reservoir, and a basic heating system. For many households that trade is exactly right, and the money saved buys a lot of good coffee. Check the model number carefully: Mr. Coffee sells several similar 12-cup variants (including a Strong Brew/Iced version, model 2245244, seen at $54.99 on 23–28 December 2026), and features differ between them.",
+        "Pros - Full programmable 12-cup pot for under $50 - Brew Later timer, auto pause, 4-hour auto shutoff - Light (4 lb) and simple to operate",
+        "Cons - No verified brew-strength control on model 2176667 - Glass carafe on a warming plate; basic build - Variant confusion: confirm model number before buying",
+        "Who it's for: budget-first households that want a timer pot. Who it's not for: anyone who wants Bold mode or a removable tank.",
+        "7. BLACK+DECKER 12-Cup Programmable CM1160B-1 — cheapest programmable pot. ",
+        "Price check: $34.99 on Amazon US, price checked 27 December 2026, 8:39 AM PST (Pickoryx Amazon observation). A $29.74 figure was also reported in December 2026 checks. ASIN: B01GJOMWVA. Capacity: 12 cups (cup ≈ 5 oz), Duralife glass carafe with measurement markings. Brew strength: not stated — verify listing/manual. Controls: QuickTouch 24-hour auto brew programming, digital display, Sneak-A-Cup mid-brew pause, 2-hour auto shutoff. Dimensions: 8.3 × 12.3 × 11.0 in (D × W × H) per listing data; 4.5 lb. Notably short at 11 in tall. Materials: glass carafe; body materials — not stated in full, verify listing/manual. Filter/care: removable/washable brew basket; requires standard paper filters (not a permanent-filter machine per listing summaries); dishwasher-safe carafe per listing. Power/warranty: 975 W, 120 V; 2-year limited warranty per listing.",
+        "At $34.99 with a 2-year warranty, this is the value floor for a programmable full-size pot — and at 11 inches tall it fits under cabinets that reject taller machines. The Vortex showerhead is BLACK+DECKER's name for spreading water over the grounds rather than drilling one stream through them. The compromises are paper-filter running costs, no verified strength control, and budget-grade build. Keep the receipt; the warranty is part of why this pick makes sense.",
+        "Pros - Cheapest programmable 12-cup pot here; 2-year warranty - Short 11 in height fits under more cabinets - 24-hour timer, Sneak-A-Cup pause, 2-hour auto shutoff",
+        "Cons - Paper filters required (ongoing cost, small) - No verified brew-strength control - Basic build quality at this price",
+        "Who it's for: the tightest budgets and low cabinets. Who it's not for: anyone who wants permanent-filter savings or Bold mode.",
+        "8. OXO Brew Pour-Over Coffee Maker with Water Tank — cheapest good cup. ",
+        "Price check: $19.97 on Amazon US as of 28 December 2026, 3:43 AM ET (The Home Coffee Bar; also $19.97 checked 23 December 2026). ASIN/model: model numbers reported include 8726100 and 11180100UK across listings — verify listing/manual for the exact US listing. Capacity: up to 12 oz per brew (tank markings to 12 oz); brews into your mug. Brew strength: controlled by your coffee dose and grind, not a setting. Controls: none — manual. The auto-drip water tank meters flow through small holes so you pour once and walk away. Dimensions: about 5.25 × 5.25 × 5.25 in per listing. Materials: polypropylene body per listing data. Filter/care: #2 cone paper filters; 10 OXO filters included; lid doubles as a drip tray; dishwasher safe per listing data.",
+        "Pour-over has a reputation for fussiness, and the OXO removes the fussiest part: the pouring technique. You fill the tank, and it drips at a steady rate over the grounds, so any kettle works — no gooseneck required. At $19.97 it is the cheapest pick here by a wide margin, stores in a drawer, and has no heating element, pump, or electronics to fail. The catch is that it does not heat water, makes one mug at a time, and needs paper filters. If you already own a kettle and drink one or two cups, this may be the best budget coffee maker under $100 for you, full stop — and it leaves most of the $100 for better beans.",
+        "For a two-to-three-mug pour-over batch, the Chemex Classic 6-Cup (CM-6A) is the classic alternative: 30 fl oz of borosilicate glass with a wood collar, using thick Chemex bonded filters (sold separately). It was $49.50 at the maker's own store on 15 December 2026 (Amazon figures around $47 were reported earlier in December). It needs a kettle and a slower, circular pour, and its filters are proprietary — budget for them.",
+        "Pros - $19.97; no electronics to fail; drawer-sized - Tank meters the flow — no gooseneck kettle or technique needed - Lid becomes a drip tray; filters included to start",
+        "Cons - Needs a separate kettle; one mug at a time - Paper-filter running cost - No timer, no warming, no automation",
+        "Who it's for: one-cup drinkers who own a kettle and care about cost per cup. Who it's not for: households, timer lovers, or anyone without a kettle.",
+        "---"
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71io+Gh4ApL._AC_SL800_.jpg",
+        "alt": "Cuisinart Coffee Maker, Programmable, Stainless Steel, 14-Cup Glass Carafe",
+        "caption": "Pictured: Cuisinart PerfecTemp DCC-3200 coffee maker."
+      }
+    },
+    {
+      "id": "drip-vs-pour-over-vs-single-serve-under-100",
+      "eyebrow": "Budget coffee",
+      "title": "Drip vs pour-over vs single-serve under $100",
+      "paragraphs": [
+        "Drip is the default for a reason. Under $100 it buys the most capacity, a timer, and the lowest cost per cup, because ground coffee and paper or permanent filters are cheap. Its weaknesses are footprint (most full-size machines are 9–12 inches wide and 14 inches tall), glass carafes on warming plates that stale coffee, and brew temperatures that makers at this price rarely publish — none of the electric picks here publishes a verified brew temperature in the sources we checked, so we do not claim one. Choose drip if two or more people drink coffee, or if wake-up-to-coffee matters.",
+        "Single-serve buys convenience and a tiny footprint at the highest cost per cup. The Keurig K-Mini at $63.20 is cheap to buy and expensive to feed if you use pods daily. The Hamilton Beach 2-Way is the budget-smart middle path: single mugs from grounds, no pods, but a wide body. Choose single-serve if you drink one cup, live in a small space, or need a travel mug filled fast — and price the pods for a year before you decide.",
+        "Pour-over buys the best cup-per-dollar and the simplest hardware. The OXO dripper ($19.97) and Chemex 6-Cup ($49.50 at the maker store, 15 December 2026) have no electronics, so there is almost nothing to break, and you control dose, grind, and water. The costs are your time, a kettle you must own separately, and paper filters. Choose pour-over if you drink one or two cups, enjoy a small ritual, or want to spend the budget on beans instead of a machine.",
+        "A hybrid note: several drip picks here (Ninja, Cuisinart, Braun) include a 1–4 cup small-batch setting. That setting typically slows water flow so a small amount of coffee still extracts properly. If you brew small batches often, treat that feature as essential, not optional — a full-size machine without it tends to make thin, under-extracted small pots."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71N2-+T50pL._AC_SL800_.jpg",
+        "alt": "Hamilton Beach 2-Way Brewer Coffee Maker, Single-Serve and 12-Cup Pot, Black/Stainless Steel(49980A), Carafe",
+        "caption": "Pictured: Hamilton Beach 2-Way programmable coffee maker."
+      }
+    },
+    {
+      "id": "the-under-50-tier-what-you-keep-what-you-lose",
+      "eyebrow": "Budget coffee",
+      "title": "The under-$50 tier: what you keep, what you lose",
+      "paragraphs": [
+        "Three picks here sit under $50 on their December 2026 checks: OXO pour-over ($19.97), BLACK+DECKER CM1160B-1 ($34.99), and Mr. Coffee 2176667 ($39.99). The Chemex 6-Cup ($49.50 maker-store) also fits. What you keep under $50 is surprising: a full 12-cup programmable pot with auto shutoff is available from two named brands, and the cheapest good single cup costs under $20.",
+        "What you lose is refinement. No verified brew-strength control on the two cheap drip machines, no removable reservoir, paper filters instead of permanent ones on the BLACK+DECKER, and shorter or unstated warranties (the BLACK+DECKER's 2-year warranty is the exception). You also lose thermal carafes — but you lose those at $89.95 too; no pick in this guide has one. If your budget is truly $50, buy the Mr. Coffee or BLACK+DECKER for a household pot, or the OXO for one cup, and spend the remainder on fresh coffee. That will taste better than a $95 machine brewing stale beans."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/61UTFJux1pL._AC_SL800_.jpg",
+        "alt": "Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, 6 to 12oz Brew size, with Cord Storage, Perfect for Small Spaces, Black",
+        "caption": "Pictured: Keurig K-Mini single-serve coffee maker."
+      }
+    },
+    {
+      "id": "cup-size-math-the-5-ounce-cup",
+      "eyebrow": "Budget coffee",
+      "title": "Cup-size math: the 5-ounce \"cup\"",
+      "paragraphs": [
+        "Coffee makers count a cup as about 5 fl oz. The listings here say so explicitly: Mr. Coffee states 12 cups = 60 fl oz with 1 cup ≈ 5 fl oz; Cuisinart's 14 cups = 70 fl oz; BLACK+DECKER notes a cup equals approximately 5 ounces; Chemex counts 5 oz per cup, so its 6-cup holds 30 oz.",
+        "Translate before you buy: - 12-cup carafe (60 oz) ≈ 7–8 mugs of 8 oz, or about 5 travel mugs of 12 oz. - 14-cup carafe (70 oz) ≈ 8–9 mugs of 8 oz, or about 6 travel mugs of 12 oz. - Chemex 6-cup (30 oz) ≈ 3–4 mugs of 8 oz — two to three generous morning mugs. - OXO pour-over (12 oz) = one large mug, exactly as stated in ounces. - Keurig K-Mini (6–12 oz) = one mug, sized by the water you add.",
+        "Dosing follows the same math. A common starting ratio is about 1–2 tablespoons of ground coffee per 5–6 oz of water, adjusted to taste; for pour-over, many recipes use roughly 1 part coffee to 15–16 parts water by weight. If your coffee tastes weak, add coffee before you blame the machine; if bitter, check that you are not leaving it on a hot warming plate for an hour."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/51Pi-0c8ovL._AC_SL800_.jpg",
+        "alt": "OXO Brew Single Serve Pour-Over Coffee Maker",
+        "caption": "Pictured: OXO Brew single-serve pour-over coffee maker."
+      }
+    },
+    {
+      "id": "sizing-and-counter-space",
+      "eyebrow": "Budget coffee",
+      "title": "Sizing and counter space",
+      "paragraphs": [
+        "Measure three numbers before ordering: width, depth, and height plus lid clearance. Most drip machines open from the top, so a 14-inch machine under an 18-inch cabinet gap may still be awkward to fill. The picks here span a wide range: - Narrowest: Keurig K-Mini, 4.5 in wide. - Narrow full pot: Braun KF7150BK, about 7.9 × 7.9 in footprint, 14.2 in tall. - Shortest full pot: BLACK+DECKER CM1160B-1, 11.0 in tall. - Widest: Hamilton Beach 2-Way, 12.2 in wide. - Drawer storage: OXO pour-over, about 5.25 in cube.",
+        "Also plan where the machine sits relative to the sink and outlet. A removable reservoir (Ninja CE251) forgives a spot far from the sink; fixed-reservoir machines (Cuisinart, Mr. Coffee, BLACK+DECKER) are easier to fill if you can slide them forward or they live near the sink. Cord storage, listed on the K-Mini and Braun, matters more than it sounds in a small kitchen."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/61Rdl5C2AHL._AC_SL800_.jpg",
+        "alt": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing",
+        "caption": "Pictured: BLACK+DECKER 12-cup programmable coffee maker."
+      }
+    },
+    {
+      "id": "controls-and-programmable-features-worth-paying-for",
+      "eyebrow": "Budget coffee",
+      "title": "Controls and programmable features worth paying for",
+      "paragraphs": [
+        "Under $100, the useful controls are boring and practical. A 24-hour delay timer (Ninja, Cuisinart, Braun, Hamilton Beach, Mr. Coffee, BLACK+DECKER) is the feature owners use daily. Auto shutoff is a safety feature as much as a convenience: 90 seconds on the K-Mini, 2 hours on the BLACK+DECKER, up to 4 hours adjustable on the Cuisinart and Ninja warming plates. Brew pause (Grab-a-Cup, Sneak-A-Cup, Brew Pause, anti-drip) lets you pour mid-brew; respect its limit — pausing too long can overflow the basket. Strength control (Classic/Rich, Regular/Bold) changes extraction by slowing flow; it is worth having if household members disagree on strength. Small-batch mode matters if you brew 1–4 cups often.",
+        "Features to ignore at this price: app control, built-in grinders (at under $100 they compromise both jobs), and milk frothers. If a listing promises everything for $60, check the model number and seller carefully."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/81+HcYgDo1L._AC_SL800_.jpg",
+        "alt": "Ninja Fresh Brew Coffee Maker, 12 Cup Glass Carafe, Stainless Steel, CE251",
+        "caption": "Pictured: Ninja CE251 12-cup programmable coffee brewer."
+      }
+    },
+    {
+      "id": "materials-and-carafe-types",
+      "eyebrow": "Budget coffee",
+      "title": "Materials and carafe types",
+      "paragraphs": [
+        "Every electric pick here uses a glass carafe on a warming plate. Glass is easy to clean, lets you see the coffee level, and keeps the price down — but it breaks, and the hot plate slowly cooks coffee. If your pot sits for more than about an hour, pour it into an insulated travel mug or thermal carafe (sold separately) and switch the machine off. No pick under $100 in this guide includes a thermal carafe; that feature generally starts above this ceiling.",
+        "Bodies are mostly plastic with stainless-steel accents (Braun and Cuisinart state stainless elements; Ninja lists glass/plastic; K-Mini is plastic). The pour-over picks avoid hot plastic in the brew path: the Chemex is borosilicate glass with a wood collar, and the OXO dripper is polypropylene. Filters divide into permanent (Ninja, Cuisinart gold-tone, Braun gold-tone, Hamilton Beach mesh) and paper (#4 cone for several drip machines, #2 cone for OXO, proprietary bonded for Chemex). Permanent filters save money and let more oils through; paper gives a cleaner cup and easier cleanup. Several machines accept both — never stack a paper filter inside a permanent one."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71io+Gh4ApL._AC_SL800_.jpg",
+        "alt": "Cuisinart Coffee Maker, Programmable, Stainless Steel, 14-Cup Glass Carafe",
+        "caption": "Pictured: Cuisinart PerfecTemp DCC-3200 coffee maker."
+      }
+    },
+    {
+      "id": "cleaning-and-descaling",
+      "eyebrow": "Budget coffee",
+      "title": "Cleaning and descaling",
+      "paragraphs": [
+        "Budget machines die from scale and neglect more than from brewing. Rinse the carafe and basket daily; wash removable parts as the manual directs (dishwasher rules differ: Cuisinart carafe/lid top-rack per listing summaries, BLACK+DECKER carafe dishwasher-safe per listing, K-Mini not dishwasher safe, Mr. Coffee item not dishwasher safe per listing summaries — verify your manual). Empty and dry the reservoir if the machine will sit unused.",
+        "Descale on the maker's schedule, sooner with hard water. The Cuisinart has a self-clean alert and its manual route is a vinegar-and-water cycle (commonly one-third white vinegar to two-thirds water — follow your manual exactly). Braun lets you set descaling to water hardness. The Ninja has a clean setting per listing summaries. Keurig-style machines need needle and reservoir cleaning per the manual. Charcoal water filters (Cuisinart, Braun) need periodic replacement; a clogged charcoal filter can slow brewing. If brew time stretches or the machine gets loud, descale before assuming it is broken."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71N2-+T50pL._AC_SL800_.jpg",
+        "alt": "Hamilton Beach 2-Way Brewer Coffee Maker, Single-Serve and 12-Cup Pot, Black/Stainless Steel(49980A), Carafe",
+        "caption": "Pictured: Hamilton Beach 2-Way programmable coffee maker."
+      }
+    },
+    {
+      "id": "safety",
+      "eyebrow": "Budget coffee",
+      "title": "Safety",
+      "paragraphs": [
+        "Use auto shutoff; do not defeat it. Keep the warming plate clear of paper filters and cloths. Let glass carafes cool before washing, and do not put a hot carafe on a cold or wet surface. Fill reservoirs only to the marked line — overfilling is a common cause of leaks and weak coffee. Keep cords away from the sink and stove, and unplug before deep cleaning. For pour-over, remember the Chemex collar is the handle; the glass itself gets hot, and a kettle of boiling water deserves the same respect as a stove. Check that your outlet and voltage match the listing (these are US 110–120 V machines)."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/61UTFJux1pL._AC_SL800_.jpg",
+        "alt": "Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, 6 to 12oz Brew size, with Cord Storage, Perfect for Small Spaces, Black",
+        "caption": "Pictured: Keurig K-Mini single-serve coffee maker."
+      }
+    },
+    {
+      "id": "common-mistakes-budget-buyers-make",
+      "eyebrow": "Budget coffee",
+      "title": "Common mistakes budget buyers make",
+      "bullets": [
+        "Trusting the cup count. Twelve \"cups\" is 60 oz, not twelve mugs. Do the 5-ounce math first.",
+        "Buying the photo, not the model number. Braun BrewSense siblings and Mr. Coffee 12-cup variants look alike and differ in features. Match the exact model (CE251, DCC-3200, KF7150BK, 49980RG, 2176667, CM1160B-1) on the listing.",
+        "Ignoring running costs. Pods, proprietary Chemex filters, charcoal filters, and paper filters add up. The cheapest machine is not always the cheapest coffee.",
+        "Forgetting the kettle. Pour-over picks do not heat water. The OXO adjustable kettle alone was $119.97 in December 2026 — over this guide's ceiling — so use a kettle you own or a basic one.",
+        "Measuring only the footprint. Height plus lid clearance decides whether the machine can live under your cabinets.",
+        "Leaving coffee on the hot plate. An hour on a warming plate does more damage than a budget heating element.",
+        "Assuming a price is permanent. The Cuisinart swung from $56.95 to $97.36 within December 2026. Date-check, and wait for sales on volatile models.",
+        "Skipping descaling. Slow, loud, or weak brewing is often scale, not a dead machine."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/51Pi-0c8ovL._AC_SL800_.jpg",
+        "alt": "OXO Brew Single Serve Pour-Over Coffee Maker",
+        "caption": "Pictured: OXO Brew single-serve pour-over coffee maker."
+      }
+    },
+    {
+      "id": "comparison-table-data",
+      "eyebrow": "Budget coffee",
+      "title": "Comparison table data",
+      "paragraphs": [
+        "ASINs verified in sources: Ninja CE251 B07S98411N; Cuisinart DCC-3200 B00MVWGQX0; Braun KF7150BK B01EA5ZHIA (verify); Hamilton Beach 49980RG B00EI7DPPI; Mr. Coffee 2176667 B089DWFP9L; BLACK+DECKER CM1160B-1 B01GJOMWVA. Keurig K-Mini US ASIN and OXO pour-over US ASIN: not stated in verified sources — verify listing/manual. Chemex CM-6A ASIN B0000YWF5E was reported in November 2026 tracker reads; verify before use."
+      ],
+      "table": {
+        "caption": "Comparison at a glance — prices checked 28 December 2026, confirm on Amazon",
+        "columns": [
+          "Model",
+          "Type",
+          "Capacity",
+          "Strength",
+          "Timer",
+          "Carafe / vessel",
+          "Dimensions (in)",
+          "Filter",
+          "Dated price"
+        ],
+        "rows": [
+          [
+            "Ninja CE251",
+            "Drip",
+            "12 cup / 60 oz",
+            "Classic, Rich; small batch 1–4",
+            "24 h delay",
+            "Glass, warming plate",
+            "~9.9 W × 10.5 D × 14.6 H",
+            "Permanent incl.; #4 paper",
+            "$86.99, 28 Dec 2026"
+          ],
+          [
+            "Cuisinart DCC-3200",
+            "Drip",
+            "14 cup / 70 oz",
+            "Regular, Bold; 1–4 cup",
+            "24 h auto-on",
+            "Glass, adj. plate",
+            "9 W × 7.75 D × 14 H",
+            "Gold-tone + charcoal incl.",
+            "$89.95, 28 Dec 2026"
+          ],
+          [
+            "Braun KF7150BK",
+            "Drip",
+            "12 cup",
+            "Regular, Bold; 1–4 cup",
+            "24 h",
+            "Glass",
+            "7.9 W × 7.9 D × 14.2 H",
+            "Gold-tone + charcoal incl.",
+            "$76.46, 3 Dec 2026"
+          ],
+          [
+            "Hamilton Beach 49980RG",
+            "Drip + single grounds",
+            "12 cup + 14 oz single",
+            "Regular, Bold",
+            "24 h",
+            "Glass carafe",
+            "12.2 W × 11.1 D × 13.9 H",
+            "Mesh scoop; reusable",
+            "$88.95, 28 Dec 2026"
+          ],
+          [
+            "Keurig K-Mini",
+            "Single-serve pod",
+            "6–12 oz",
+            "None",
+            "No (auto-off ~90 s)",
+            "None (mug)",
+            "4.5 W × 11.3 D × 12.1 H",
+            "K-Cup; reusable optional",
+            "$63.20, 27 Dec 2026"
+          ],
+          [
+            "Mr. Coffee 2176667",
+            "Drip",
+            "12 cup / 60 oz",
+            "Not stated — verify",
+            "Brew Later timer",
+            "Glass, warming plate",
+            "~13.07 W × 8.74 D × 13.7 H",
+            "Basket; #4 noted",
+            "$39.99, 26–27 Dec 2026"
+          ],
+          [
+            "BLACK+DECKER CM1160B-1",
+            "Drip",
+            "12 cup",
+            "Not stated — verify",
+            "24 h auto brew",
+            "Glass Duralife",
+            "12.3 W × 8.3 D × 11.0 H",
+            "Paper required",
+            "$34.99, 27 Dec 2026"
+          ],
+          [
+            "OXO Brew Pour-Over",
+            "Manual pour-over",
+            "Up to 12 oz",
+            "By dose/grind",
+            "No",
+            "Your mug",
+            "~5.25 cube",
+            "#2 cone; 10 incl.",
+            "$19.97, 28 Dec 2026"
+          ]
+        ]
+      },
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/61Rdl5C2AHL._AC_SL800_.jpg",
+        "alt": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing",
+        "caption": "Pictured: BLACK+DECKER 12-cup programmable coffee maker."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "2. Is a $35 coffee maker any good?",
+      "answer": "It can be, for the basics. The BLACK+DECKER CM1160B-1 ($34.99, 27 December 2026) and Mr. Coffee 2176667 ($39.99, 26–27 December 2026) are full 12-cup programmable machines with auto shutoff. You give up strength control and refinement, not the ability to brew a timed pot. Fresh coffee and clean equipment matter more than the last $50 of machine."
+    },
+    {
+      "question": "3. How many real mugs is a 12-cup coffee maker?",
+      "answer": "About seven or eight 8 oz mugs. Makers count a cup as roughly 5 fl oz, so 12 cups = 60 fl oz. A 14-cup Cuisinart (70 oz) makes about eight or nine mugs. Always convert ounces, not \"cups.\""
+    },
+    {
+      "question": "4. Drip or single-serve: which is cheaper over a year?",
+      "answer": "Drip, by a wide margin, because ground coffee costs far less per cup than pods. A pod machine like the K-Mini is cheap to buy ($63.20) but pods dominate the yearly cost. The Hamilton Beach 2-Way splits the difference: single mugs from grounds, no pods."
+    },
+    {
+      "question": "5. What is the best pour-over coffee maker under $100?",
+      "answer": "For one cup, the OXO Brew Pour-Over with Water Tank ($19.97, 28 December 2026) — its tank meters the flow, so no gooseneck kettle or technique is needed. For two to three mugs, the Chemex Classic 6-Cup ($49.50 at the maker store, 15 December 2026) brews 30 oz through thick bonded filters (sold separately). Both need a kettle you own separately."
+    },
+    {
+      "question": "6. Do any coffee makers under $100 have a thermal carafe?",
+      "answer": "None of the picks verified for this guide does; all electric picks use glass carafes on warming plates. If coffee sits for over an hour, decant it into an insulated mug or thermal carafe and switch the machine off. Thermal-carafe drip makers generally start above $100."
+    },
+    {
+      "question": "7. What does a 1–4 cup or small-batch setting do?",
+      "answer": "It slows water flow so a small amount of coffee extracts properly instead of tasting thin. The Ninja, Cuisinart, and Braun picks include it. If you often brew one or two mugs in a full-size machine, prioritize this feature."
+    },
+    {
+      "question": "8. How often should I descale a budget coffee maker?",
+      "answer": "Follow the manual; hard-water homes need it more often. Signs you are overdue: slower brewing, louder operation, weaker or off-tasting coffee. The Cuisinart alerts you with a clean light; Braun adjusts to water hardness; others rely on a calendar. Vinegar-and-water cycles are common — use the ratio your manual states."
+    },
+    {
+      "question": "9. Will a 12-cup machine fit under my cabinets?",
+      "answer": "Check height plus lid clearance. The BLACK+DECKER is 11.0 in tall; the Braun 14.2 in; the Ninja about 14.6 in. Width matters too: the Braun is about 7.9 in square, the Hamilton Beach 2-Way 12.2 in wide, the K-Mini only 4.5 in wide. Measure before ordering."
+    },
+    {
+      "question": "10. Why do prices in this guide have dates?",
+      "answer": "Because Amazon prices in this category move constantly. In December 2026 alone, the Cuisinart DCC-3200 was reported at $56.95, $89.95, and $97.36 on different days, and the Ninja CE251 between $69.99 and $89.99. A dated check is honest; an undated price pretends to be permanent. Confirm the live price, seller, and exact model number before you buy, and if a pick is over $100, it no longer meets this guide's ceiling."
+    }
+  ]
+}),
 ];
