@@ -13,6 +13,9 @@ export const metadata: Metadata = {
     "Decision-first kitchen appliance buying guides for air fryers, blenders, coffee makers, rice cookers, vacuum sealers, wine coolers and pizza ovens.",
   verification: {
     google: "TPJQ3AAhOE3MGPQ8eUaA5USsGJGeGnnqg3l5X3qQbe4",
+    other: {
+      "p:domain_verify": "fe7f21393a09739cfcc573a36b218824",
+    },
   },
   openGraph: {
     type: "website",
