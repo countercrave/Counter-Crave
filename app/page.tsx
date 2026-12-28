@@ -8,13 +8,13 @@ import { guides } from "./data/guide-data";
 import { categories, getProduct } from "./data/site-data";
 
 export const metadata: Metadata = {
-  title: { absolute: "Best Kitchen Appliances 2026 | CounterCrave" },
+  title: { absolute: "Best Kitchen Appliances 2027 | CounterCrave" },
   description:
     "Air fryers, blenders, coffee makers and more — compared by portions, space and cleanup, not feature lists.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    title: "Best Kitchen Appliances 2026 | CounterCrave",
+    title: "Best Kitchen Appliances 2027 | CounterCrave",
     description:
       "Air fryers, blenders, coffee makers and more — compared by portions, space and cleanup, not feature lists.",
     url: "/",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Kitchen Appliances 2026 | CounterCrave",
+    title: "Best Kitchen Appliances 2027 | CounterCrave",
     description:
       "Air fryers, blenders, coffee makers and more — compared by portions, space and cleanup, not feature lists.",
     images: ["/countercrave-og.png"],
@@ -164,7 +164,7 @@ export default function Home() {
         <div className="shell hero-layout">
           <div className="hero-copy">
             <span className="eyebrow eyebrow-accent">Kitchen buying guides · {guides.length} guides, {totalCatalogProducts} Amazon listings compared</span>
-            <h1>Best kitchen appliances 2026, matched to your cooking</h1>
+            <h1>Best kitchen appliances 2027, matched to your cooking</h1>
             <p className="hero-lede">
               Buy the appliance that fits your cooking, not the longest feature list. Every guide opens with a straight answer, shows the three models that fit different kitchens,
               then compares the whole field so you can see why the pick is the pick.
