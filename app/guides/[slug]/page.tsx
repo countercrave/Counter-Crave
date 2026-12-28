@@ -246,13 +246,13 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <strong>Jump to</strong>
           <nav>
             <a href="#quick-answer">Quick answer</a>
-            {guide.contentSections?.map((section) => <a href={`#${section.id}`} key={section.id}>{section.eyebrow}</a>)}
             <a href="#top-picks">Top picks</a>
-            {moreModels.length > 0 && <a href="#all-models">All {comparedCount} models</a>}
+            {guide.contentSections?.map((section) => <a href={`#${section.id}`} key={section.id}>{section.eyebrow}</a>)}
             <a href="#how-to-choose">{isEditorial ? "Core principles" : "How to choose"}</a>
             <a href="#decision-rules">Decision rules</a>
             <a href="#mistakes">Mistakes</a>
             <a href="#faq">FAQ</a>
+            {moreModels.length > 0 && <a href="#all-models">All {comparedCount} models</a>}
           </nav>
         </div>
       </div>
@@ -272,7 +272,34 @@ export default async function GuidePage({ params }: GuidePageProps) {
             </div>
           </section>
 
-          <div className="article-prose">
+        </article>
+
+        <section className="article-wide guide-top-picks" id="top-picks">
+          <div className="section-heading section-heading-tight">
+            <div>
+              <span className="eyebrow">Top picks</span>
+              <h2>{guide.picksHeading ?? `Which ${subject} fits which kitchen?`}</h2>
+            </div>
+            <p>
+              {guide.picksIntro ?? "Each card names the kitchen it suits and the one it does not. Prices are left off on purpose; they change weekly, fit does not."}
+            </p>
+          </div>
+          <p className="affiliate-note">As an Amazon Associate, CounterCrave earns from qualifying purchases. Prices change — check Amazon. <Link href="/disclosure">Read our disclosure</Link></p>
+          <div className="pick-grid">
+            {picks.map((pick, index) => <PickCard index={index} pick={pick} key={pick.key} />)}
+          </div>
+        </section>
+
+
+
+        <article className="article-content guide-detail">
+          <div className="guide-detail-divider">
+            <span className="eyebrow">The detail behind the picks</span>
+            <h2>Why these picks, and how to use them well</h2>
+            <p>Short on time? The top picks above are enough. Want the reasoning — method, sizing, controls and ownership — it is all here, in scannable sections.</p>
+          </div>
+
+          <div className="article-prose article-intro-prose">
             {guide.intro.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
 
@@ -280,7 +307,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <section className="editorial-section" id={section.id} key={section.id}>
               <span className="eyebrow">{section.eyebrow}</span>
               <h2>{section.title}</h2>
-              <div className="article-prose">
+              <div className="article-prose section-prose">
                 {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               </div>
               {section.steps && (
@@ -301,6 +328,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {section.table && (
                 <div className="table-scroll">
                   <table className="decision-table" aria-label={section.table.caption}>
+                    <caption>{section.table.caption}</caption>
                     <thead>
                       <tr>
                         {section.table.columns.map((column) => <th scope="col" key={column}>{column}</th>)}
@@ -348,49 +376,6 @@ export default async function GuidePage({ params }: GuidePageProps) {
               <a href="https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely" target="_blank" rel="noopener">FDA storage guidance</a>
             </div>
           )}
-        </article>
-
-        <section className="article-wide" id="top-picks">
-          <div className="section-heading section-heading-tight">
-            <div>
-              <span className="eyebrow">Top picks</span>
-              <h2>{guide.picksHeading ?? `Which ${subject} fits which kitchen?`}</h2>
-            </div>
-            <p>
-              {guide.picksIntro ?? "Each card names the kitchen it suits and the one it does not. Prices are left off on purpose; they change weekly, fit does not."}
-            </p>
-          </div>
-          <p className="affiliate-note">As an Amazon Associate, CounterCrave earns from qualifying purchases. Prices change — check Amazon. <Link href="/disclosure">Read our disclosure</Link></p>
-          <div className="pick-grid">
-            {picks.map((pick, index) => <PickCard index={index} pick={pick} key={pick.key} />)}
-          </div>
-        </section>
-
-        {moreModels.length > 0 && (
-          <section className="article-wide" id="all-models">
-            <div className="section-heading section-heading-tight">
-              <div>
-                <span className="eyebrow">The rest of the field</span>
-                <h2>{moreModels.length} more {subject}s we compared</h2>
-              </div>
-              <p>
-                Listed in the order they appeared in our comparison, with the specs each listing states. Use the
-                format line to skip the ones that do not fit, then open only the two or three that do.
-              </p>
-            </div>
-            <div className="product-grid">
-              {moreModels.map((product, index) => (
-                <ProductCard product={product} index={index} key={product.asin} />
-              ))}
-            </div>
-            <p className="listing-footnote">
-              Specs, pros and watch-outs are drawn from each product&apos;s listing and its format; we have not
-              lab-tested every model. Confirm price, stock, bundle contents and warranty on Amazon before ordering.
-            </p>
-          </section>
-        )}
-
-        <article className="article-content">
           <section id="how-to-choose">
             <span className="eyebrow">{isEditorial ? "Core principles" : "How to choose"}</span>
             <h2>{isEditorial ? "The technique behind a repeatable result" : `What actually decides the right ${subject}`}</h2>
@@ -439,6 +424,33 @@ export default async function GuidePage({ params }: GuidePageProps) {
             </div>
           </section>
 
+        </article>
+
+        {moreModels.length > 0 && (
+          <section className="article-wide" id="all-models">
+            <div className="section-heading section-heading-tight">
+              <div>
+                <span className="eyebrow">The rest of the field</span>
+                <h2>{moreModels.length} more {subject}s we compared</h2>
+              </div>
+              <p>
+                Listed in the order they appeared in our comparison, with the specs each listing states. Use the
+                format line to skip the ones that do not fit, then open only the two or three that do.
+              </p>
+            </div>
+            <div className="product-grid">
+              {moreModels.map((product, index) => (
+                <ProductCard product={product} index={index} key={product.asin} />
+              ))}
+            </div>
+            <p className="listing-footnote">
+              Specs, pros and watch-outs are drawn from each product&apos;s listing and its format; we have not
+              lab-tested every model. Confirm price, stock, bundle contents and warranty on Amazon before ordering.
+            </p>
+          </section>
+        )}
+
+        <article className="article-content guide-closing">
           <aside className="method-note" id="method">
             <strong>How this guide was built.</strong>{" "}
             {isEditorial
@@ -451,7 +463,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <span className="eyebrow eyebrow-light">{isEditorial ? "Ready to use the guide?" : "Ready to narrow it down?"}</span>
             <h2>{isEditorial ? "Follow the principle first. Adjust the exact setting second." : "Choose the format first. Check the current offer second."}</h2>
             <div className="button-row">
-              <a href={guide.contentSections?.[0] ? `#${guide.contentSections[0].id}` : "#top-picks"} className="button button-light">
+              <a href="#top-picks" className="button button-light">
                 {isEditorial ? "Back to the guide" : "Back to the top picks"}
               </a>
               <Link href="/#finder" className="button">Use the match finder</Link>

@@ -2796,3 +2796,28 @@ table a:hover {
   .author-card-links { justify-content: center; }
   .author-verified { white-space: normal; }
 }
+
+/* Guide flow: picks first, detail after (2026-12-28) */
+.article-shell > .article-content { padding-block: 44px 8px; }
+.article-shell > .guide-detail, .article-shell > .guide-closing { padding-top: 18px; }
+.guide-top-picks { margin-top: 34px; }
+.guide-top-picks .affiliate-note { max-width: 760px; margin: 0 0 22px; padding: 12px 16px; background: var(--butter-soft); border: 1px solid var(--line-strong); border-left: 5px solid var(--butter-deep); border-radius: 0 12px 12px 0; color: var(--ink-2); font-size: .92rem; line-height: 1.55; }
+.guide-detail-divider { margin: 56px 0 8px; padding: 30px 32px; background: var(--enamel-deep); border: 2px solid var(--ink); border-radius: var(--radius); box-shadow: 7px 7px 0 var(--butter); color: #fff; }
+.guide-detail-divider .eyebrow { color: var(--butter); }
+.guide-detail-divider h2 { margin: 9px 0 10px; color: #fff; font-size: clamp(1.8rem, 3.6vw, 2.7rem); line-height: 1.08; }
+.guide-detail-divider p { margin: 0; max-width: 640px; color: rgba(255,255,255,.86); font-size: 1.02rem; line-height: 1.65; }
+.article-intro-prose { margin-block: 34px 6px; }
+.section-prose { margin-block: 20px 26px; }
+.section-prose p:first-child::first-letter { float: none; margin: 0; color: inherit; font: inherit; }
+.editorial-section .section-prose > p:first-child { padding-left: 18px; border-left: 4px solid var(--butter-deep); color: var(--ink); font-size: 1.13rem; line-height: 1.68; }
+.editorial-section { margin-block: 58px; }
+.editorial-section > .eyebrow { display: inline-block; padding: 5px 10px; background: var(--enamel-soft); border-radius: 999px; }
+.article-aside { padding: 16px 20px; background: var(--surface); border: 1px solid var(--line-strong); border-left: 5px solid var(--enamel); border-radius: 0 12px 12px 0; }
+.decision-table caption { padding: 14px 22px 4px; text-align: left; color: var(--ink); font-family: var(--display); font-size: 1.05rem; font-weight: 800; }
+@media (max-width: 600px) {
+  .article-shell > .article-content { padding-top: 34px; }
+  .guide-detail-divider { padding: 24px 20px; margin-top: 42px; }
+  .editorial-section { margin-block: 44px; }
+  .editorial-section .section-prose > p:first-child { padding-left: 13px; font-size: 1.05rem; }
+  .guide-top-picks { margin-top: 24px; }
+}
