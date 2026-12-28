@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { HeaderSearch } from "./HeaderSearch";
 
 const primaryLinks = [
   { href: "/recipes", label: "Recipes" },
@@ -28,6 +29,7 @@ export function SiteHeader() {
             <Link key={link.href} href={link.href}>{link.label}</Link>
           ))}
         </nav>
+        <HeaderSearch />
         <Link href="/#finder" className="button button-small header-cta">Find my match</Link>
         <details className="mobile-nav">
           <summary aria-label="Open navigation">Menu</summary>

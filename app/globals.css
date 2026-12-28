@@ -2821,3 +2821,27 @@ table a:hover {
   .editorial-section .section-prose > p:first-child { padding-left: 13px; font-size: 1.05rem; }
   .guide-top-picks { margin-top: 24px; }
 }
+
+/* Header search (2026-12-28) */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.header-search { position: relative; flex: 0 1 230px; min-width: 160px; }
+.header-search form { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink-3); transition: border-color 150ms ease, box-shadow 150ms ease; }
+.header-search form:focus-within { border-color: var(--enamel); box-shadow: 0 0 0 3px var(--enamel-soft); color: var(--enamel); }
+.header-search input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: .92rem; }
+.header-search input::placeholder { color: var(--ink-3); }
+.header-search-results { position: absolute; top: calc(100% + 10px); right: 0; z-index: 120; width: min(380px, calc(100vw - 32px)); max-height: 70vh; overflow-y: auto; padding: 8px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 16px; box-shadow: var(--shadow); }
+.header-search-results a { display: grid; gap: 2px; padding: 11px 13px; border-radius: 10px; text-decoration: none; }
+.header-search-results a:hover, .header-search-results a:focus-visible { background: var(--enamel-soft); }
+.header-search-results span { color: var(--paprika); font-family: var(--mono); font-size: .62rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.header-search-results strong { color: var(--ink); font-size: .95rem; line-height: 1.35; }
+.header-search-results p { margin: 0; padding: 14px; color: var(--ink-2); font-size: .92rem; line-height: 1.5; }
+@media (max-width: 1250px) {
+  .desktop-nav { gap: 15px; font-size: .9rem; }
+  .header-search { flex-basis: 180px; }
+  .brand-logo { max-width: 205px; }
+}
+@media (max-width: 900px) {
+  .header-inner { flex-wrap: wrap; padding-block: 12px; row-gap: 12px; }
+  .header-search { order: 3; flex: 1 1 100%; min-width: 0; }
+  .header-search-results { left: 0; right: auto; width: 100%; }
+}
