@@ -15,6 +15,8 @@ import {
   pickView,
   readMinutes,
   resolvePicks,
+  sectionImagePool,
+  type SectionImage,
 } from "../../data/guide-helpers";
 import { getListing } from "../../data/catalog";
 import { DinnerPage } from "@/components/DinnerPage";
@@ -22,6 +24,43 @@ import { RecipePage } from "@/components/RecipePage";
 import { recipeBySlug, recipes } from "@/content/recipes";
 
 type GuidePageProps = { params: Promise<{ slug: string }> };
+
+/**
+ * One image per section, in its own container under the heading it explains
+ * (Saahil 2026-12-28). Lazy-loaded, fixed 16:9 plate so layout never shifts
+ * and text never overlaps the photo on desktop or mobile.
+ */
+function SectionFigure({
+  image,
+  heading,
+}: {
+  image?: SectionImage | { src: string; alt: string; caption?: string };
+  heading: string;
+}) {
+  if (!image) return null;
+  const name = "name" in image ? image.name : undefined;
+  const caption =
+    "caption" in image && image.caption
+      ? image.caption
+      : name
+        ? `Pictured: ${name} — one of the models compared in this guide.`
+        : undefined;
+  return (
+    <figure className="section-figure">
+      <div className="plate section-plate">
+        <Image
+          src={image.src}
+          alt={name ? `${name} product photo for: ${heading}` : image.alt}
+          fill
+          sizes="(max-width: 800px) 100vw, 760px"
+          loading="lazy"
+          referrerPolicy="no-referrer"
+        />
+      </div>
+      {caption && <figcaption>{caption}</figcaption>}
+    </figure>
+  );
+}
 
 const origin = process.env.NEXT_PUBLIC_SITE_URL || "https://countercrave.com";
 const dinnerSlug = "easy-30-minute-dinner-ideas";
@@ -125,6 +164,12 @@ export default async function GuidePage({ params }: GuidePageProps) {
   const related = guides
     .filter((candidate) => candidate.category === guide.category && candidate.slug !== guide.slug)
     .slice(0, 3);
+  // Section figures draw distinct photos from the guide's own pool, in page
+  // order, so no section repeats another section's image while the pool lasts.
+  const imagePool = sectionImagePool(guide);
+  let imageCursor = 0;
+  const nextSectionImage = (): SectionImage | undefined =>
+    imagePool.length ? imagePool[imageCursor++ % imagePool.length] : undefined;
 
   const authorSchema = {
     "@type": "Person",
@@ -370,6 +415,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <span className="eyebrow">The detail behind the picks</span>
             <h2>Why these picks, and how to use them well</h2>
             <p>Short on time? The top picks above are enough. Want the reasoning — method, sizing, controls and ownership — it is all here, in scannable sections.</p>
+            <SectionFigure image={nextSectionImage()} heading="Why these picks, and how to use them well" />
           </div>
 
           <div className="article-prose article-intro-prose">
@@ -380,6 +426,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <section className="editorial-section" id={section.id} key={section.id}>
               <span className="eyebrow">{section.eyebrow}</span>
               <h2>{section.title}</h2>
+              <SectionFigure image={section.image ?? nextSectionImage()} heading={section.title} />
               <div className="article-prose section-prose">
                 {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               </div>
@@ -452,6 +499,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <section id="how-to-choose">
             <span className="eyebrow">{isEditorial ? "Core principles" : "How to choose"}</span>
             <h2>{isEditorial ? "The technique behind a repeatable result" : `What actually decides the right ${subject}`}</h2>
+            <SectionFigure image={nextSectionImage()} heading={isEditorial ? "Core principles" : `How to choose the right ${subject}`} />
             <div className="criteria-grid">
               {guide.criteria.map((criterion) => (
                 <article className="criterion-card" key={criterion.title}>
@@ -471,6 +519,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <section id="decision-rules">
             <span className="eyebrow">{isEditorial ? "Working rules" : "Decision rules"}</span>
             <h2>{isEditorial ? "Shortcuts to use while you cook or clean" : "Shortcuts to use once you have measured the space"}</h2>
+            <SectionFigure image={nextSectionImage()} heading="Decision rules" />
             <ul className="decision-list">
               {guide.decisionRules.map((rule) => <li key={rule}>{rule}</li>)}
             </ul>
@@ -479,6 +528,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <section id="mistakes">
             <span className="eyebrow">{isEditorial ? "Common process mistakes" : "Common buying mistakes"}</span>
             <h2>{isEditorial ? "Small errors that change the result" : `What makes a good ${subject} the wrong purchase`}</h2>
+            <SectionFigure image={nextSectionImage()} heading="Common mistakes to avoid" />
             <ul className="mistake-list">
               {guide.mistakes.map((mistake) => <li key={mistake}>{mistake}</li>)}
             </ul>
@@ -487,6 +537,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <section id="faq">
             <span className="eyebrow">Questions</span>
             <h2>{isEditorial ? "Short answers before you start" : "Short answers before you buy"}</h2>
+            <SectionFigure image={nextSectionImage()} heading="Frequently asked questions" />
             <div className="faq-list">
               {guide.faqs.map((faq, index) => (
                 <details key={faq.question} open={index === 0}>

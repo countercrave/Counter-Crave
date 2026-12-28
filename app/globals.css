@@ -2877,3 +2877,16 @@ table a:hover {
   .guide-toc-links { gap: 10px; }
   .guide-toc-links a { max-width: 100%; }
 }
+
+/* Section figures: one image per guide section (2026-12-28) */
+.section-figure { margin: 20px 0 26px; }
+.section-plate { aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.section-plate img { padding: 4%; }
+.section-figure figcaption { margin-top: 10px; color: var(--ink-2); font-size: .92rem; line-height: 1.55; }
+.guide-detail-divider .section-figure { margin-top: 24px; }
+@media (max-width: 600px) {
+  .section-figure { margin: 16px 0 22px; }
+  .section-plate { aspect-ratio: 4 / 3; }
+  .section-plate img { padding: 5%; }
+  .section-figure figcaption { font-size: .88rem; }
+}

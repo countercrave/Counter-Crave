@@ -829,6 +829,419 @@ const sourceBackedBuyingGuides: Guide[] = [
       { question: "Do dual baskets cook slower than one large basket?", answer: "Not necessarily, but each zone is narrower, so a large single layer may need two rounds in a dual machine where one wide drawer would do it in one. Compare per-zone floor area, not total capacity." },
     ],
   }),
+  buyingGuide({
+  "audience": "This guide is for shoppers with a hard budget: you want the best air fryer you can actually buy for under $100 in the US, not a list where half the picks quietly cost $120 or $160. Every model below was verified under the ceiling in a dated late-December 2026 price check, and models that failed that test are named in an excluded section rather than smuggled in.",
+  "contentSections": [
+    {
+      "bullets": [
+        "Every price carries its check date — 27 or 28 December 2026.",
+        "Confirm the live Amazon price before ordering; sales end without notice.",
+        "Match the exact model suffix; variants differ in size, controls and price.",
+        "If a pick is back above $100, wait for the sale or take the next pick down."
+      ],
+      "eyebrow": "Price checks",
+      "id": "price-check-method",
+      "image": {
+        "alt": "COSORI TurboBlaze 6-quart air fryer, the top pick verified under $100 in the 28 December 2026 price check",
+        "caption": "Pictured: COSORI TurboBlaze 6-Qt — $89.97 in the 28 December 2026 Amazon US check; list price is above $100, so this pick depends on the sale holding.",
+        "src": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL800_.jpg"
+      },
+      "links": [
+        {
+          "href": "/guides/best-budget-air-fryer",
+          "label": "Best budget air fryer (broader value guide)"
+        },
+        {
+          "href": "/methodology",
+          "label": "How CounterCrave evaluates products"
+        }
+      ],
+      "paragraphs": [
+        "Each pick below carries the price we verified and the date we verified it, in late December 2026. That date is part of the recommendation. Air fryer pricing in the US is sale-driven: the COSORI TurboBlaze and the Ninja models in this guide all carry list prices above $100 and only enter this list when a promotion pulls them under the ceiling. A guide that prints the sale price without the date is quietly lying to you a month later, which is why competitor lists so often rank a $160 glass air fryer as an under-$100 pick.",
+        "So read every price here as a dated snapshot, not a promise. Before ordering, open the Amazon listing and confirm three things: the current price is still under $100, the exact model suffix matches the pick named here, and the seller and bundle are the standard retail offer rather than a marketplace variant with different contents. If the price has risen, the honest options are to wait for the next promotion — these models cycle on sale frequently — or to move to the next pick whose price still holds. Stretching to $119 for a model this guide ranked at $89 is how a budget quietly stops being a budget.",
+        "We also excluded models on price evidence, not on quality. The Ninja Crispi glass system is a good product that was $159.99 in December checks, so it is out. The Philips 3000 Series dual-basket model was $169.99, so it is out. The Instant Vortex Plus XL was above $119, so the XL is out even though its smaller siblings are in. Naming the exclusions matters because those are exactly the models stale lists keep recommending at prices nobody can pay anymore."
+      ],
+      "title": "How the under-$100 prices were checked, and when they expire"
+    },
+    {
+      "eyebrow": "Sizing",
+      "id": "size-by-household",
+      "image": {
+        "alt": "Chefman 8-quart air fryer, the largest basket verified under $100 in this guide",
+        "caption": "Pictured: Chefman 8-Qt — the biggest basket in this guide at $69.98 in the 27 December 2026 check, for family batches.",
+        "src": "https://m.media-amazon.com/images/I/71VzGtbzyFL._AC_SL800_.jpg"
+      },
+      "links": [
+        {
+          "href": "/air-fryer-size-guide",
+          "label": "Air fryer size guide"
+        },
+        {
+          "href": "/guides/best-air-fryer-for-one-person",
+          "label": "Best air fryer for one person"
+        }
+      ],
+      "paragraphs": [
+        "Capacity in quarts describes volume, but dinner cooks on a surface. Fries, wings and vegetables brown evenly when hot air can move around them in a loose single layer, so the basket floor matters more than the headline number. For one person, the COSORI Lite at 2.1 quarts or a compact four-quart model is easier to store, wash and preheat for a single portion. For two people, four to five quarts — the Ninja AF101 or AF141 — covers most mains and shared sides without crowding. For a family of four, start at six quarts: the TurboBlaze's square basket uses its footprint better than a round one, and the Chefman eight-quart drawer is the batch-cooking option when a side dish for everyone has to finish together.",
+        "Bigger is not automatically better value under $100. An eight-quart basket that is only ever filled halfway wastes counter, sink and storage space, takes longer to wash, and does not cook a single portion any better. The Chefman earns its place for households that genuinely cook family batches several times a week; for a couple, the same money buys better controls and an easier wash in a five- or six-quart machine. Judge your normal Tuesday meal, not the largest gathering of the year, and let that meal choose the size.",
+        "Measure before you order, whichever size you choose. Check counter depth with the handle included, height under cabinets with the drawer open, cord reach, and the ventilation clearance the manual requires. Dimensions are not stated in our catalog fields for several picks below — verify listing or manual — and a machine that has to be dragged out from under a cabinet for every meal is a machine that slowly stops being used."
+      ],
+      "table": {
+        "caption": "Under-$100 size ladder by household (prices checked 27–28 December 2026)",
+        "columns": [
+          "Household",
+          "Start with",
+          "Picks in this guide"
+        ],
+        "rows": [
+          [
+            "One person / dorm",
+            "2–4 qt compact",
+            "COSORI Lite 2.1-Qt ($59.99), Instant Vortex Plus Mini 4-Qt ($69.99)"
+          ],
+          [
+            "Two people",
+            "4–5 qt single basket",
+            "Ninja AF101 4-Qt ($89.99), Ninja AF141 5-Qt ($89.99)"
+          ],
+          [
+            "Three to four people",
+            "Wide 6 qt square basket",
+            "COSORI TurboBlaze 6-Qt ($89.97), Instant Vortex Plus 6-Qt ClearCook ($89.99)"
+          ],
+          [
+            "Family batches",
+            "8 qt large drawer",
+            "Chefman 8-Qt ($69.98)"
+          ]
+        ]
+      },
+      "title": "What size air fryer under $100 fits your household?"
+    },
+    {
+      "bullets": [
+        "450°F top temperature: TurboBlaze and Chefman 8-Qt, for deeper browning.",
+        "Widest stated range: TurboBlaze, 90–450°F across nine functions.",
+        "Viewing window: Instant Vortex Plus ClearCook models, for colour checks.",
+        "Simple four-function control: Ninja AF101, 105–400°F, nothing to learn."
+      ],
+      "eyebrow": "Controls",
+      "id": "controls-and-temperature",
+      "image": {
+        "alt": "Instant Vortex Plus 6-quart ClearCook air fryer with viewing window and touchscreen controls",
+        "caption": "Pictured: Instant Vortex Plus 6-Qt ClearCook — the viewing-window pick, $89.99 in late-December 2026 checks.",
+        "src": "https://m.media-amazon.com/images/I/71QM4TEKo8L._AC_SL800_.jpg"
+      },
+      "paragraphs": [
+        "At this price you should expect clear digital time and temperature control, and most picks here deliver it. The TurboBlaze is the control leader under $100: nine functions and a stated 90–450°F range, wide enough at the low end for gentle reheating and dehydrating-style jobs and at the high end for deep browning. The Chefman 8-Qt also reaches a stated 450°F with its Hi-Fry option. The Ninja AF101 runs 105–400°F with four functions, which covers everyday air frying honestly but gives up the high-heat finish. Temperature ranges for the AF141 and the Instant models are not stated in our catalog fields — verify listing or manual before assuming they match the COSORI.",
+        "Presets are shortcuts, not cooking quality. A long preset menu on a budget machine often compensates for a confusing panel, and most meals are really cooked with a temperature, a time and one shake or turn. What matters is whether you can set and adjust those two numbers without thinking, pause to check food, and repeat a setting that worked. A viewing window, like the ClearCook's, genuinely helps beginners judge colour without opening the drawer and dumping heat — but it does not replace a food thermometer for proteins and leftovers.",
+        "Skip connectivity at this price. App control and voice features on a sub-$100 machine usually mean the budget went to electronics instead of basket, coating or support, and they add setup friction that nobody in the household asked for. The picks here spend the money on format and controls you touch every day, which is where budget value actually lives."
+      ],
+      "title": "Controls and temperature range: what $100 should buy"
+    },
+    {
+      "eyebrow": "Materials and care",
+      "id": "materials-and-cleaning",
+      "image": {
+        "alt": "Ninja AF101 4-quart air fryer with ceramic-coated dishwasher-safe basket",
+        "caption": "Pictured: Ninja AF101 4-Qt — ceramic-coated, dishwasher-safe basket and plate; $89.99 in the 27 December 2026 check.",
+        "src": "https://m.media-amazon.com/images/I/71+8uTMDRFL._AC_SL800_.jpg"
+      },
+      "links": [
+        {
+          "href": "/pfas-in-air-fryers",
+          "label": "PFAS in air fryers explained"
+        },
+        {
+          "href": "/guides/best-glass-air-fryer",
+          "label": "Best glass air fryer"
+        }
+      ],
+      "paragraphs": [
+        "Cleaning friction decides whether a budget air fryer stays in daily use, so dishwasher-safe food-contact parts are a ranking factor here, not a footnote. The TurboBlaze lists a dishwasher-safe basket and crisper plate with a PFAS-free ceramic coating; the Ninja AF101 lists dishwasher-safe ceramic-coated parts; the Chefman lists a dishwasher-safe basket. For the remaining picks, dishwasher guidance is not stated in our catalog fields — verify listing or manual, part by part, because a basket can be dishwasher-safe while its plate or handle is not. Even where parts can go in the dishwasher, confirm they physically fit your machine.",
+        "Coating language deserves the same care as price language. PFAS-free ceramic, as stated for the TurboBlaze, is a claim about the cooking surface that you can verify in the manual; a stainless-steel finish, as on some Instant and Chefman models, usually describes the exterior and says nothing about the basket interior. If avoiding a particular coating chemistry is a priority, treat an unstated field as a question to resolve before buying, not as reassurance. Our PFAS explainer walks through the terminology without the marketing.",
+        "Whatever you buy, the routine that keeps it pleasant is cheap: soak the basket and plate in warm soapy water while you eat, wash before grease bakes on, dry thoroughly, and wipe the cavity rim where residue collects. Avoid abrasive tools and metal utensils on coated surfaces unless the exact manual permits them. A budget machine cleaned this way outlasts a premium one that is left greasy, and its coating survives years longer."
+      ],
+      "title": "Coatings, dishwasher-safe parts and the daily wash"
+    },
+    {
+      "eyebrow": "Comparison",
+      "id": "comparison-table",
+      "paragraphs": [
+        "Read this table as a fit comparison with a price snapshot attached, not as a league table. Prices are the dated December 2026 checks explained above; confirm the live price on Amazon before ordering, and treat any model back above $100 as out of the guide until its next sale. Missing specifications are labelled rather than guessed."
+      ],
+      "table": {
+        "caption": "Best air fryers under $100 compared — prices checked 27–28 December 2026, confirm on Amazon",
+        "columns": [
+          "Pick",
+          "Checked price",
+          "Capacity",
+          "Why it is here"
+        ],
+        "rows": [
+          [
+            "COSORI TurboBlaze 6-Qt",
+            "$89.97 (28 Dec)",
+            "6 qt square",
+            "Best overall: 90–450°F, nine functions, PFAS-free ceramic, dishwasher-safe parts"
+          ],
+          [
+            "Ninja AF141 5-Qt",
+            "$89.99 (27 Dec)",
+            "5 qt",
+            "Simple, balanced baseline for one to two people"
+          ],
+          [
+            "Chefman 8-Qt TurboFry",
+            "$69.98 (27 Dec)",
+            "8 qt",
+            "Biggest basket under $100, 450°F Hi-Fry, family batches"
+          ],
+          [
+            "Instant Vortex Plus 6-Qt ClearCook",
+            "$89.99 (26–27 Dec)",
+            "6 qt",
+            "Viewing window for colour checks without opening"
+          ],
+          [
+            "Ninja AF101 4-Qt",
+            "$89.99 (27 Dec)",
+            "4 qt",
+            "Compact classic, 105–400°F, ceramic-coated dishwasher-safe parts"
+          ],
+          [
+            "Instant Vortex Plus Mini 4-Qt",
+            "$69.99 (28 Dec)",
+            "4 qt",
+            "Compact with window, stainless finish"
+          ],
+          [
+            "COSORI Pro LE 5-Qt",
+            "$89.94–$99.99 (Dec checks)",
+            "5 qt",
+            "Nine functions in a mid-size basket; price volatile, verify first"
+          ],
+          [
+            "COSORI Lite 2.1-Qt",
+            "$59.99 (27 Dec)",
+            "2.1 qt",
+            "Smallest footprint for one person or a dorm"
+          ]
+        ]
+      },
+      "title": "The eight picks side by side, with dated prices"
+    },
+    {
+      "bullets": [
+        "Ninja Crispi glass: $159.99 in December checks — good product, wrong list.",
+        "Philips 3000 dual-basket: $169.99 — dual zones do not fit this ceiling.",
+        "Instant Vortex Plus XL: above $119 — the smaller Vortex models are the picks.",
+        "Philips 3000 window model: Amazon US price not verified under $100 — watch list only."
+      ],
+      "eyebrow": "Excluded",
+      "id": "excluded-models",
+      "image": {
+        "alt": "COSORI Lite 2.1-quart small air fryer for one person, the cheapest pick in this guide",
+        "caption": "Pictured: COSORI Lite 2.1-Qt — $59.99 in the 27 December 2026 check, the one-person pick that stayed under the ceiling.",
+        "src": "https://m.media-amazon.com/images/I/71ZnPeu+5wL._AC_SL800_.jpg"
+      },
+      "paragraphs": [
+        "The Ninja Crispi glass system appears on under-$100 lists all over the web, and it should not: December 2026 checks put it at $159.99 on Amazon. It is a genuinely appealing format — glass containers, easy washing, visible food — and our glass air fryer guide covers it properly. But recommending it here would break the only promise this page makes. If glass food contact matters more than the ceiling, buy it with open eyes from that guide; if the ceiling is real, it is out.",
+        "The same logic removed the Philips 3000 Series dual-basket model at $169.99 in December checks, the Instant Vortex Plus XL above $119, and every dual-basket machine we checked, none of which held under $100 on check day. Dual baskets are a weekly-need feature, not a budget feature: two zones, two baskets to wash and a wide footprint cost money that this budget spends better on one good drawer. The Philips 3000 Series single-basket window model sat at $99.99 on manufacturer listings, but we could not verify an Amazon US price at or under $100, so it stays on the watch list rather than in the ranking.",
+        "Exclusions are also a warning about variant names. Instant sells several Vortex Plus 6-quart variants at different prices on the same day, and a search result for the cheapest one does not make the XL cheap. COSORI and Ninja run the same playbook with suffixes. The discipline that protects your budget is boring and total: exact model, exact suffix, live price, then order."
+      ],
+      "title": "Popular models we excluded, and why"
+    },
+    {
+      "eyebrow": "Ownership",
+      "id": "safety-and-ownership",
+      "links": [
+        {
+          "href": "/guides/top-20-air-fryers",
+          "label": "Top 20 air fryers of 2027"
+        },
+        {
+          "href": "/disclosure",
+          "label": "Affiliate disclosure"
+        }
+      ],
+      "paragraphs": [
+        "Placement is a safety decision, not a storage decision. Keep the ventilation clearance the manual specifies, do not push the machine against a wall or under low cabinets while it runs, and give the hot drawer a heat-safe landing spot with room for steam to escape away from your hands and cabinets. Wattage is stated for some picks — the AF101 at 1,550W, the Lite at 900W — and not stated in our catalog fields for others; verify listing or manual, especially in older kitchens where a microwave and an air fryer might share a circuit. A tripped breaker mid-dinner is a budget problem no sale price fixes.",
+        "Food safety does not get cheaper either. Use a food thermometer for poultry and reheated leftovers — 165°F is the USDA minimum — rather than trusting colour through a window or a preset's confidence. Do not cook loose wet batter, soups or oversized roasts that block airflow or sit against the element, and keep light foods weighted so they cannot lift into the fan. These rules cost nothing and prevent the failures people blame on the machine.",
+        "Finally, protect the purchase itself. Check warranty length, manual availability and replacement basket and plate support for the exact model before ordering, and save the manual at purchase time. A budget air fryer is only cheap while its wear parts can be replaced; a model whose basket is still sold in year three is worth more than a slightly cheaper one that becomes landfill over a dropped plate. That support check is the last step of every pick in this guide, and it should be the last step of your order too."
+      ],
+      "steps": [
+        {
+          "body": "Open the Amazon listing and check the price is still under $100 for the exact model suffix named here.",
+          "title": "Confirm the live price"
+        },
+        {
+          "body": "Counter depth with handle, cabinet height, cord reach and manual clearance, before ordering.",
+          "title": "Measure the space"
+        },
+        {
+          "body": "Replacement basket and plate availability, warranty length and the manual for the exact model.",
+          "title": "Check parts and warranty"
+        },
+        {
+          "body": "Confirm dishwasher guidance per part and that the basket fits your dishwasher or sink.",
+          "title": "Plan the wash"
+        }
+      ],
+      "title": "Safety, wattage and making a budget machine last"
+    }
+  ],
+  "criteria": [
+    {
+      "body": "Every pick was verified under $100 on Amazon US on a stated December 2026 date. A model above the ceiling on check day is excluded, however good it is.",
+      "title": "Hard ceiling, dated price"
+    },
+    {
+      "body": "Usable single-layer surface for your normal meal decides the size; headline volume alone misleads, especially in round baskets.",
+      "title": "Basket floor before quarts"
+    },
+    {
+      "body": "Clear time and temperature setting, pause-and-check workflow and a useful temperature range outrank preset counts and connectivity.",
+      "title": "Controls you will touch daily"
+    },
+    {
+      "body": "Dishwasher-safe basket and plate where stated, and replacement parts still sold for the exact model, decide year-three value.",
+      "title": "Washable, replaceable parts"
+    },
+    {
+      "body": "Coating and food-contact claims count only where the listing or manual states them; unstated fields are labelled, never assumed.",
+      "title": "Materials stated, not implied"
+    },
+    {
+      "body": "Warranty, manual and electrical documentation for the exact suffix, checked before ordering, not after a problem.",
+      "title": "Exact-model support"
+    }
+  ],
+  "decisionLens": "Under $100, the honest ranking is by fit first and price second: basket floor for your normal meal, controls you will use daily, parts you can wash without thinking, and only then the dated price. A $60 machine that forces two batches is worse value than an $90 machine that cooks dinner in one layer.",
+  "decisionRules": [
+    "Confirm the live Amazon price is under $100 before anything else; sales end.",
+    "One person: start at 2–4 quarts. Two people: 4–5. Family of four: wide 6 or the 8-quart Chefman.",
+    "Choose 450°F models (TurboBlaze, Chefman) if deep browning is a weekly need.",
+    "Choose a window model only if you will actually watch colour instead of opening.",
+    "Match the exact model suffix; variants of the same name price $30 apart.",
+    "Check replacement basket availability before ordering, not after a drop.",
+    "If your pick is back above $100, wait for its sale cycle or take the next pick down."
+  ],
+  "description": "Eight air fryers verified under $100 on Amazon US in late-December 2026 price checks, ranked by household size, basket shape, controls and cleanup — with the check date on every price.",
+  "eyebrow": "Budget air fryer guide · hard $100 ceiling",
+  "faqs": [
+    {
+      "answer": "Under $100 is genuinely good territory in 2027 if you buy on sale: the TurboBlaze at $89.97 (checked 28 December 2026) matches machines that cost far more on format and controls. Spend more only for a specific need this ceiling cannot meet — dual baskets, glass containers, or a premium build — not for preset counts.",
+      "question": "Are air fryers under $100 any good, or should I spend more?"
+    },
+    {
+      "answer": "Start with a wide six-quart square basket like the TurboBlaze for mains and generous sides, and consider the eight-quart Chefman at $69.98 (checked 27 December 2026) if a side dish for everyone must finish in one batch. Judge the single-layer floor, not quarts alone.",
+      "question": "What size air fryer does a family of four need under $100?"
+    },
+    {
+      "answer": "In our December 2026 checks, the Chefman 8-Qt TurboFry at $69.98 was the largest basket verified under the ceiling, with a stated 450°F Hi-Fry option. Confirm the live price and your counter and sink space before ordering.",
+      "question": "What is the biggest air fryer under $100?"
+    },
+    {
+      "answer": "Because several picks carry list prices above $100 and only enter this guide on promotion. The TurboBlaze and Ninja models cycle on sale frequently. Every price here carries its check date for exactly this reason: if the live price is back above $100, wait or choose the next pick.",
+      "question": "Why do prices keep jumping above $100?"
+    },
+    {
+      "answer": "The COSORI TurboBlaze states a PFAS-free ceramic coating on its dishwasher-safe basket and plate, and the Ninja AF101 states ceramic-coated dishwasher-safe parts. For other picks, coating is not stated in our catalog fields — verify listing or manual rather than assuming.",
+      "question": "Which under-$100 air fryer has a PFAS-free or ceramic basket?"
+    },
+    {
+      "answer": "For deep browning on wings, potatoes and breaded foods, the extra heat helps, and both the TurboBlaze and Chefman 8-Qt state a 450°F maximum. For everyday reheating and vegetables, a 400°F machine like the Ninja AF101 is entirely sufficient.",
+      "question": "Is 450°F worth it versus 400°F at this price?"
+    },
+    {
+      "answer": "Some do and some do not, and dimensions are not stated in our catalog fields for several picks — verify listing or manual, including handle depth and drawer-open height, plus the ventilation clearance the manual requires. Never run the machine pushed under a low cabinet.",
+      "question": "Do under-$100 air fryers fit under kitchen cabinets?"
+    },
+    {
+      "answer": "The COSORI Lite 2.1-Qt at $59.99 (checked 27 December 2026) has the smallest footprint for single portions. Check dorm rules on wattage and appliances first; the Lite is stated at 900W, and the Instant Vortex Plus Mini 4-Qt at $69.99 suits one person who wants a window and more room.",
+      "question": "Which model is best for a dorm or one person under $100?"
+    },
+    {
+      "answer": "Only from a source with a clear warranty and return policy, after confirming the exact model, manual, replacement parts and that the unit is not subject to a recall. With new models verified at $59.99–$89.99 in December 2026 checks, refurbished rarely wins on value.",
+      "question": "Should I buy a refurbished air fryer to stay under $100?"
+    },
+    {
+      "answer": "A four-quart basket suits one to two people cooking a main or shared side in one layer. A wide six-quart basket suits three to four for most mains, though a full family meal of protein plus sides may still need the eight-quart Chefman or a second batch. Surface area, not volume, is the limit.",
+      "question": "4-quart versus 6-quart: how many people does each feed?"
+    }
+  ],
+  "introExtra": [
+    "Prices checked 28 December 2026 (individual check dates are stated with each pick; some were verified on 27 December). Amazon prices change constantly, sometimes within a day, so confirm the current price on Amazon before you order — and treat any pick that has risen above $100 as temporarily out of this guide, not as a reason to stretch. That discipline is the whole point of a hard-ceiling list: the ceiling only means something if we enforce it when prices move.",
+    "This page is deliberately different from our broader best budget air fryer guide. That guide judges value across the whole affordable field and prints no prices, because value there is about format and ownership. This guide answers the narrower, more common search — best air fryers under $100 — with a dated price on every pick, a comparison table, and an excluded-models section showing the popular names that did not make the ceiling on check day. If you are still deciding what size or format you need, read the budget guide first; if the $100 ceiling is fixed, you are in the right place.",
+    "We have not lab-tested these models, and we will not pretend otherwise. The ranking comes from catalog-verified format facts, manufacturer-stated specifications, and the ownership trade-offs in our methodology: usable basket surface rather than headline quarts, temperature range and control clarity rather than preset counts, dishwasher-safe parts and replacement support rather than launch-day features. Where a specification is not stated in our catalog fields — wattage, dimensions or coating on some picks — it is labelled not stated, verify listing or manual, instead of being filled in from a similar model."
+  ],
+  "mistakes": [
+    "Trusting a stale list that ranks a $160 glass model as under $100.",
+    "Printing a sale price in your head as permanent and stretching when it ends.",
+    "Buying eight quarts for two people because the price gap looked small.",
+    "Confusing a stainless exterior with a stainless or uncoated basket interior.",
+    "Assuming dishwasher-safe covers every part; check plate and handle separately.",
+    "Ignoring wattage and circuit load in an older kitchen.",
+    "Ordering a similar-looking variant with different size, controls or warranty."
+  ],
+  "picks": [
+    {
+      "asin": "B0C33CHG99",
+      "award": "#1 Best overall under $100",
+      "reason": "Six-quart square basket, nine functions, 90–450°F and a PFAS-free ceramic-coated dishwasher-safe basket and plate. Checked at $89.97 on Amazon US on 28 December 2026; list price is above $100, so buy only while the sale holds.",
+      "watchout": "the live price has climbed back above $100 — wait for the next sale instead of stretching."
+    },
+    {
+      "asin": "B0CSZ7WBYW",
+      "award": "#2 Best simple baseline",
+      "reason": "Ninja's five-quart single basket covers common one- and two-person meals in one layer with straightforward controls. Checked at $89.99 on 27 December 2026.",
+      "watchout": "you need family-size batches or a viewing window."
+    },
+    {
+      "asin": "B08DKYBTPH",
+      "award": "#3 Biggest basket under $100",
+      "reason": "Eight-quart drawer with a stated 450°F Hi-Fry option and dishwasher-safe basket, for households that cook family portions. Checked at $69.98 on 27 December 2026.",
+      "watchout": "your counter, sink or storage cannot spare the footprint a large basket needs."
+    },
+    {
+      "asin": "B096N3FTZP",
+      "award": "#4 Best with a viewing window",
+      "reason": "Six-quart ClearCook window lets you judge colour without opening the drawer and losing heat. Checked at $89.99 in 26–27 December 2026 checks; confirm the exact variant, as Vortex Plus variants price differently.",
+      "watchout": "you are looking at the XL variant, which was above $119 and is not this pick."
+    },
+    {
+      "asin": "B07FDJMC9Q",
+      "award": "#5 Best compact classic",
+      "reason": "Four-quart Ninja with 105–400°F control, four functions and ceramic-coated dishwasher-safe parts — the simple machine for one or two people. Checked at $89.99 on 27 December 2026.",
+      "watchout": "you want 450°F browning or a six-quart family basket."
+    },
+    {
+      "asin": "B08R6KMBQT",
+      "award": "#6 Best compact with window",
+      "reason": "Four-quart Vortex Plus Mini with six functions and a ClearCook window in a stainless finish, for small kitchens that still want to watch food cook. Checked at $69.99 on 28 December 2026.",
+      "watchout": "you regularly cook for three or more in one layer."
+    },
+    {
+      "asin": "B0936FGLQS",
+      "award": "#7 Best mid-size function count",
+      "reason": "COSORI Pro LE five-quart with nine functions for buyers who want preset variety in a mid-size basket. December 2026 checks put it between $89.94 and $99.99 — the most volatile price here, so verify before anything else.",
+      "watchout": "the live price is at or above $100 on the day you check."
+    },
+    {
+      "asin": "B0BDFRZX3F",
+      "award": "#8 Best for one person or a dorm",
+      "reason": "The 2.1-quart Lite is the smallest footprint in this guide, with four functions and a 400°F maximum for single portions and snacks. Checked at $59.99 on 27 December 2026.",
+      "watchout": "you cook shared sides or family meals even occasionally."
+    }
+  ],
+  "slug": "best-air-fryers-under-100",
+  "title": "Best Air Fryers Under $100 in 2027: 8 Picks With Dated Price Checks",
+  "updated": "December 28, 2026",
+  "updatedIso": "2026-12-28",
+  "verdict": "The COSORI TurboBlaze 6-Qt is the best air fryer under $100 for most households — while its sale price holds.",
+  "verdictReason": "It was $89.97 in our 28 December 2026 Amazon US price check, and it is the rare sub-$100 machine that does not feel like a compromise: a wide square six-quart basket, nine functions, a 90–450°F range and a PFAS-free ceramic-coated basket and plate that are dishwasher-safe. The Ninja AF141 at $89.99 (checked 27 December) is the simpler five-quart alternative, the Chefman 8-Qt at $69.98 (checked 27 December) is the biggest basket in this guide, and the COSORI Lite 2.1-Qt at $59.99 (checked 27 December) is the pick for one person or a dorm. Every price in this guide carries its check date because several of these models sit above $100 at list price — if the live Amazon price has climbed back over the ceiling, wait for the next sale or choose the next pick down the list."
+}),
 ];
 
 const editorialGuides: Guide[] = [

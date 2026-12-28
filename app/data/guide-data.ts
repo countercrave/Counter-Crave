@@ -28,6 +28,10 @@ export type GuideContentSection = {
   id: string;
   eyebrow: string;
   title: string;
+  /** Optional explicit section image (Saahil 2026-12-28: every section gets an
+   * image that explains its heading). When omitted, the guide template assigns
+   * a distinct product photo from the guide's own picks/listing pool. */
+  image?: { src: string; alt: string; caption?: string };
   paragraphs?: string[];
   bullets?: string[];
   steps?: { title: string; body: string }[];

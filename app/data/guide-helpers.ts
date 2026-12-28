@@ -80,6 +80,39 @@ export function guideLeadImage(guide: Guide): { src: string; alt: string; count:
   return { src: first.product.image, alt: first.product.imageAlt, count };
 }
 
+export type SectionImage = { src: string; name: string; alt: string };
+
+/** Amazon CDN size suffixes let us request a lighter copy of the same photo.
+ * Section figures render at most ~760px wide, so SL800 is plenty and keeps
+ * pages light while the image optimizer is bypassed (Vercel quota stopgap). */
+function lightImage(src: string): string {
+  return src.replace(/\._AC_SL\d+_\./, "._AC_SL800_.");
+}
+
+/**
+ * Distinct product photos for section figures (Saahil 2026-12-28: an image in
+ * every section, explaining the heading, as many as relevant). The pool is the
+ * guide's own top picks first (skipping the hero pick, which already leads the
+ * page), then the rest of the compared listing — so every section image is a
+ * real model from this guide, never a repeated stock shot. Explicit
+ * section.image values in the data always take precedence in the template.
+ */
+export function sectionImagePool(guide: Guide): SectionImage[] {
+  const seen = new Set<string>();
+  const pool: SectionImage[] = [];
+  const add = (src: string, name: string, alt: string) => {
+    if (!src || seen.has(src)) return;
+    seen.add(src);
+    pool.push({ src: lightImage(src), name, alt });
+  };
+  const picks = resolvePicks(guide).map(pickView);
+  for (const pick of picks.slice(1)) add(pick.image, pick.name, pick.imageAlt);
+  for (const product of getListing(guide.slug)) add(product.image, product.name, product.title);
+  for (const pick of picks.slice(0, 1)) add(pick.image, pick.name, pick.imageAlt);
+  if (pool.length === 0 && guide.image) add(guide.image, guide.title, guide.imageAlt);
+  return pool;
+}
+
 export const categoryNames: Record<Guide["category"], string> = {
   "air-fryers": "Air fryers",
   blenders: "Blenders",
