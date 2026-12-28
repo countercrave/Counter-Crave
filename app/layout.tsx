@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
+    siteName: "CounterCrave",
+    locale: "en_US",
     title: "CounterCrave Kitchen Guides",
     description: "Choose kitchen appliances by portions, space, cleanup and the food you actually make.",
     images: [{ url: "/countercrave-og.png", width: 1200, height: 630, alt: "CounterCrave kitchen buying guides" }],

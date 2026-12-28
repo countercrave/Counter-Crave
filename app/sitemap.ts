@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { categories } from "./data/site-data";
 import { guides } from "./data/guide-data";
+import { guideLeadImage } from "./data/guide-helpers";
 import { recipes } from "@/content/recipes";
 
 const origin = process.env.NEXT_PUBLIC_SITE_URL || "https://countercrave.com";
@@ -44,6 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: guide.updatedIso ? new Date(`${guide.updatedIso}T00:00:00Z`) : updated,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+      images: [guideLeadImage(guide).src],
     })),
     {
       url: `${origin}/guides/easy-30-minute-dinner-ideas`,

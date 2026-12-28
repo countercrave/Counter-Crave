@@ -80,10 +80,14 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
     alternates: { canonical: `/guides/${guide.slug}` },
     openGraph: {
       type: "article",
+      siteName: "CounterCrave",
+      locale: "en_US",
+      url: `/guides/${guide.slug}`,
       title: guide.title,
       description: guide.description,
       images: [{ url: lead.src, alt: lead.alt }],
       modifiedTime: guide.updatedIso ? `${guide.updatedIso}T00:00:00Z` : "2026-08-22T00:00:00Z",
+      authors: ["Saahil"],
     },
     twitter: {
       card: "summary_large_image",
@@ -138,7 +142,14 @@ export default async function GuidePage({ params }: GuidePageProps) {
     dateModified: guide.updatedIso ?? "2026-08-22",
     datePublished: "2026-08-22",
     author: authorSchema,
-    publisher: { "@type": "Organization", name: "CounterCrave" },
+    publisher: {
+      "@type": "Organization",
+      name: "CounterCrave",
+      url: origin,
+      logo: { "@type": "ImageObject", url: `${origin}/countercrave-og.png` },
+    },
+    inLanguage: "en-US",
+    url: `${origin}/guides/${guide.slug}`,
     mainEntityOfPage: `${origin}/guides/${guide.slug}`,
   };
   const faqSchema = {
@@ -150,9 +161,23 @@ export default async function GuidePage({ params }: GuidePageProps) {
       acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
   };
+  // Editorial list markup only: ListItem urls point at the pick anchors on this
+  // page, never at affiliate links. No Product/Offer/rating markup — this is a
+  // comparison list, not a merchant listing, and we do not invent prices or
+  // star ratings to chase product-snippet eligibility.
   const schemaProducts = [
-    ...picks.map((pick) => ({ name: pick.name, image: pick.image, description: pick.reason, url: pick.buyUrl })),
-    ...moreModels.map((product) => ({ name: product.title, image: product.image, description: product.fit, url: product.amazonUrl })),
+    ...picks.map((pick, index) => ({
+      name: pick.name,
+      image: pick.image,
+      description: pick.reason,
+      url: `${origin}/guides/${guide.slug}#pick-${index + 1}`,
+    })),
+    ...moreModels.map((product) => ({
+      name: product.title,
+      image: product.image,
+      description: product.fit,
+      url: `${origin}/guides/${guide.slug}#model-${product.asin.toLowerCase()}`,
+    })),
   ];
   const productListSchema = {
     "@context": "https://schema.org",
@@ -162,7 +187,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
     itemListElement: schemaProducts.map((product, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      item: { "@type": "Product", name: product.name, image: product.image, description: product.description, url: product.url },
+      name: product.name,
+      url: product.url,
+      item: { "@type": "Thing", name: product.name, image: product.image, description: product.description, url: product.url },
     })),
   };
   const recipeIngredients = guide.contentSections?.find((section) => section.id === "ingredients")?.bullets ?? [];
@@ -200,13 +227,23 @@ export default async function GuidePage({ params }: GuidePageProps) {
         "@type": "VideoObject",
         name: guide.videoTitle ?? guide.title,
         description: guide.description,
-        thumbnailUrl: [`https://i.ytimg.com/vi/${guide.videoId}/hqdefault.jpg`],
+        thumbnailUrl: [`https://i.ytimg.com/vi/${guide.videoId}/maxresdefault.jpg`, `https://i.ytimg.com/vi/${guide.videoId}/hqdefault.jpg`],
+        inLanguage: "en-US",
         embedUrl: `https://www.youtube-nocookie.com/embed/${guide.videoId}`,
         contentUrl: `https://www.youtube.com/watch?v=${guide.videoId}`,
         publisher: { "@type": "Organization", name: "CounterCrave" },
       }
     : null;
-  const schemas = [articleSchema, faqSchema, productListSchema, specialGuideSchema, videoSchema].filter(Boolean);
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: origin },
+      { "@type": "ListItem", position: 2, name: categoryName, item: `${origin}/categories/${guide.category}` },
+      { "@type": "ListItem", position: 3, name: guide.title, item: `${origin}/guides/${guide.slug}` },
+    ],
+  };
+  const schemas = [articleSchema, breadcrumbSchema, faqSchema, productListSchema, specialGuideSchema, videoSchema].filter(Boolean);
 
   return (
     <main id="main-content">

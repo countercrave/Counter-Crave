@@ -1,6 +1,6 @@
 # CounterCrave
 
-> CounterCrave Kitchen Guides — decision-first kitchen appliance buying guides. Every guide opens with a straight answer, names three picks with a reason to skip each one, then compares the whole field. As an Amazon Associate, CounterCrave earns from qualifying purchases.
+> CounterCrave Kitchen Guides — decision-first kitchen appliance buying guides for US households. Every guide opens with a quick answer and a ranked table of contents, shows the top picks first with honest tradeoffs (who each pick is for, who should skip it), then the detail behind the picks: sizing, controls, cooking, ownership, decision rules, mistakes and FAQs. Guides compare the whole field, not just three models. We do not claim lab testing we have not done, and we do not publish star ratings. As an Amazon Associate, CounterCrave earns from qualifying purchases; affiliate links are disclosed on every guide.
 
 ## Category hubs
 
@@ -12,29 +12,51 @@
 - Wine & Beverage Coolers: https://countercrave.com/categories/wine-coolers
 - Pizza Ovens: https://countercrave.com/categories/pizza-ovens
 
+## Latest ranked guides (2027)
+
+- Top 20 Air Fryers of 2027: https://countercrave.com/guides/top-20-air-fryers
+- Top 10 Wine Coolers of 2027: https://countercrave.com/guides/top-10-wine-coolers
+- Top 10 Rice Cookers of 2027: https://countercrave.com/guides/top-10-rice-cookers
+- Top 20 Espresso Machines: https://countercrave.com/guides/top-20-espresso-machines
+- Top 20 Blenders: https://countercrave.com/guides/top-20-blenders
+- Top 10 Pizza Ovens: https://countercrave.com/guides/top-10-pizza-ovens
+
 ## Top guides
 
-- Best Air Fryers 2026: https://countercrave.com/guides/best-air-fryers-2026
-- Best Pizza Oven for Home: https://countercrave.com/guides/best-pizza-oven-for-home
-- Best Blender for Smoothies: https://countercrave.com/guides/best-blender-for-smoothies
+- Best Air Fryers: https://countercrave.com/guides/best-air-fryers-2026
+- Best Blenders for Smoothies (20 picks): https://countercrave.com/guides/best-blender-for-smoothies
+- Best Small Coffee Maker: https://countercrave.com/guides/best-small-coffee-maker
 - Best Single-Serve Coffee Maker: https://countercrave.com/guides/best-single-serve-coffee-maker
+- Best Vacuum Sealer: https://countercrave.com/guides/best-vacuum-sealer
+- Best Pizza Oven for Home: https://countercrave.com/guides/best-pizza-oven-for-home
 - Best Wine Cooler for the Kitchen: https://countercrave.com/guides/best-wine-cooler-for-the-kitchen
-- Best Built-In Wine and Beverage Fridge: https://countercrave.com/guides/best-built-in-wine-and-beverage-fridge
-- Best Non-Toxic Air Fryer: https://countercrave.com/guides/best-non-toxic-air-fryer
 - Best Glass Air Fryer: https://countercrave.com/guides/best-glass-air-fryer
+- Best Non-Toxic Air Fryer: https://countercrave.com/guides/best-non-toxic-air-fryer
 - Best Toaster Oven Air Fryer: https://countercrave.com/guides/best-toaster-oven-air-fryer
-- Best Air Fryer for Two People: https://countercrave.com/guides/best-air-fryer-for-two-people
-- Best 5-Quart Air Fryer: https://countercrave.com/guides/best-5-quart-air-fryer
-- Best Small Air Fryer: https://countercrave.com/guides/best-small-air-fryer
-- Best Air Fryer Crispy Tofu Recipe: https://countercrave.com/guides/best-air-fryer-crispy-tofu-recipe
+- Best Immersion Blenders for Soups and Sauces: https://countercrave.com/guides/best-immersion-blenders-for-soups-and-sauces
+- Best Portable Blenders for Smoothies: https://countercrave.com/guides/best-portable-blenders-for-smoothies
+- Best Blenders for Protein Shakes: https://countercrave.com/guides/best-blenders-for-protein-shakes
+- Best Air Fryer for One Person: https://countercrave.com/guides/best-air-fryer-for-one-person
+- Best Things to Cook in an Air Fryer: https://countercrave.com/guides/best-things-to-cook-in-air-fryer
+- How to Clean an Air Fryer: https://countercrave.com/guides/best-way-to-clean-air-fryer
+
+## Videos
+
+CounterCrave on YouTube (@CounterCraveKitchen) publishes short US product-comparison videos; matching guides embed the video and link back here.
+- Channel: https://www.youtube.com/@CounterCraveKitchen
+- Rice cookers video + guide: https://countercrave.com/guides/top-10-rice-cookers
+- Wine coolers video + guide: https://countercrave.com/guides/top-10-wine-coolers
+- Small coffee makers video + guide: https://countercrave.com/guides/best-small-coffee-maker
+- Blenders for frozen fruit video + guide: https://countercrave.com/guides/best-blender-for-smoothies
 
 ## About this site
 
+- All guides: https://countercrave.com/guides
 - How we choose: https://countercrave.com/about
-- How we test & choose: https://countercrave.com/methodology
+- Methodology — how we research and rank: https://countercrave.com/methodology
 - PFAS in air fryers explained: https://countercrave.com/pfas-in-air-fryers
 - What size air fryer do you need: https://countercrave.com/air-fryer-size-guide
 - Air fryer vs convection oven vs toaster oven: https://countercrave.com/air-fryer-vs-oven
 - Affiliate disclosure: https://countercrave.com/disclosure
 - Recipes: https://countercrave.com/recipes
-- All guides: https://countercrave.com/guides
+- Sitemap: https://countercrave.com/sitemap.xml
