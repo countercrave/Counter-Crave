@@ -273,6 +273,10 @@ export default async function GuidePage({ params }: GuidePageProps) {
         name: guide.videoTitle ?? guide.title,
         description: guide.description,
         thumbnailUrl: [`https://i.ytimg.com/vi/${guide.videoId}/maxresdefault.jpg`, `https://i.ytimg.com/vi/${guide.videoId}/hqdefault.jpg`],
+        // Google requires uploadDate on VideoObject; without it Search Console
+        // flags the video item invalid. Use the video's actual publish date,
+        // falling back to the guide's own update date.
+        uploadDate: guide.videoUploadDate ?? guide.updatedIso ?? "2026-12-28",
         inLanguage: "en-US",
         embedUrl: `https://www.youtube-nocookie.com/embed/${guide.videoId}`,
         contentUrl: `https://www.youtube.com/watch?v=${guide.videoId}`,

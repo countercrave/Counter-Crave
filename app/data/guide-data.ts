@@ -71,6 +71,8 @@ export type Guide = {
       (published or final scheduled copy) — never a pending-replacement ID. */
   videoId?: string;
   videoTitle?: string;
+  /** Actual YouTube publish date (ISO 8601) for VideoObject schema. */
+  videoUploadDate?: string;
 };
 
 const updated = "August 22, 2026";
@@ -4220,49 +4222,58 @@ function withAmazonImage(guide: Guide): Guide {
  * Do NOT add pending-replacement or not-yet-uploaded videos here: their IDs
  * change or do not exist yet. See video-article-mapping in the goal workspace.
  */
-const guideVideos: Record<string, { videoId: string; videoTitle: string }> = {
+const guideVideos: Record<string, { videoId: string; videoTitle: string; videoUploadDate: string }> = {
   "top-10-rice-cookers": {
     videoId: "JcHs_UlBNR4",
     videoTitle: "Watch: Rice Cookers for a Family of 4 (2027)",
+    videoUploadDate: "2026-12-27T17:00:00-05:00",
   },
   "best-blender-for-smoothies": {
     videoId: "ZVxpX3xaRJQ",
     videoTitle: "Watch: Blenders for Frozen Fruit Under $50 (2027)",
+    videoUploadDate: "2026-12-27T21:00:00-05:00",
   },
   "best-small-coffee-maker": {
     videoId: "OhV79k1tBL8",
     videoTitle: "Watch: Small Coffee Makers (2027)",
+    videoUploadDate: "2026-12-28T17:00:00-05:00",
   },
   "top-10-wine-coolers": {
     videoId: "ThfeEe2NYHU",
     videoTitle: "Watch: Small Wine Coolers (2027)",
+    videoUploadDate: "2026-12-28T21:00:00-05:00",
   },
   "best-vacuum-sealer": {
     videoId: "BPwyKVtD1VY",
     videoTitle: "Watch: Top 3 Best Vacuum Sealers for Home Use (2027)",
+    videoUploadDate: "2026-12-28T12:00:00-05:00",
   },
   "top-10-pizza-ovens": {
     videoId: "hMH8PuzMsJs",
     videoTitle: "Watch: Top 3 Best Indoor Electric Pizza Ovens (2027)",
+    videoUploadDate: "2026-12-29T12:00:00-05:00",
   },
   "best-immersion-blenders-for-soups-and-sauces": {
     videoId: "vWzgIYiJZmE",
     videoTitle: "Watch: Top 3 Best Immersion Blenders for Soups (2027)",
+    videoUploadDate: "2026-12-29T17:00:00-05:00",
   },
   "top-20-espresso-machines": {
     videoId: "Kmlxi2nTPDU",
     videoTitle: "Watch: Top 3 Best Espresso Machines for Beginners (2027)",
+    videoUploadDate: "2026-12-29T21:00:00-05:00",
   },
   "best-toaster-oven-air-fryer": {
     videoId: "5kg0DKsG1Oc",
     videoTitle: "Watch: Top 3 Best Toaster Oven Air Fryer Combos (2027)",
+    videoUploadDate: "2026-12-30T12:00:00-05:00",
   },
 };
 
 function withVideo(guide: Guide): Guide {
   const video = guideVideos[guide.slug];
   if (!video || guide.videoId) return guide;
-  return { ...guide, videoId: video.videoId, videoTitle: video.videoTitle };
+  return { ...guide, videoId: video.videoId, videoTitle: video.videoTitle, videoUploadDate: video.videoUploadDate };
 }
 
 export const guides: Guide[] = [
