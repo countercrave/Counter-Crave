@@ -22,6 +22,7 @@ export function PickCard({ index, pick }: { index: number; pick: PickView }) {
         <span className="pick-number" aria-label={`Pick ${index + 1}`}>{index + 1}</span>
         <span className="award-sticker">{pick.award}</span>
         <ProductPlate src={pick.image} alt={pick.imageAlt} size="lg" priority />
+        <BuyButton href={pick.buyUrl} />
       </div>
       <div className="pick-card-body">
         <span className="brand-line">{pick.brandLine}</span>
@@ -30,7 +31,6 @@ export function PickCard({ index, pick }: { index: number; pick: PickView }) {
         <p className="pick-reason">{pick.reason}</p>
         <ProsCons pros={pick.pros.slice(0, 2)} cons={pick.cons.slice(0, 2)} compact />
         <p className="pick-watchout"><strong>Skip it if</strong> {pick.watchout}</p>
-        <BuyButton href={pick.buyUrl} />
       </div>
     </article>
   );

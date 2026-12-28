@@ -7,6 +7,7 @@ export function ProductCard({ product, index }: { product: CatalogProduct; index
       <div className="product-card-media">
         <span className="product-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
         <ProductPlate src={product.image} alt={product.title} size="lg" />
+        <BuyButton href={product.amazonUrl} />
       </div>
       <div className="product-card-body">
         <span className="brand-line">
@@ -21,7 +22,6 @@ export function ProductCard({ product, index }: { product: CatalogProduct; index
             Also sold in {product.variants} other {product.variants === 1 ? "finish" : "finishes"}; the link opens this one.
           </p>
         )}
-        <BuyButton href={product.amazonUrl} />
       </div>
     </article>
   );
