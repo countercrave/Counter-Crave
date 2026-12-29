@@ -111,7 +111,7 @@ function RichParagraph({ text }: { text: string }) {
       </>
     );
   }
-  const label = text.match(/^([A-Z][^:.]{2,42}):\s+(.+)$/s);
+  const label = text.match(/^([A-Z][^:.]{2,42}):\s+([\s\S]+)$/);
   if (label) {
     return (
       <p>
