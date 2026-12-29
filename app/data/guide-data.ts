@@ -53,6 +53,8 @@ export type Guide = {
   imageAlt: string;
   updated: string;
   updatedIso?: string;
+  /** Actual first-publish date (YYYY-MM-DD) when known; schema datePublished. */
+  publishedIso?: string;
   readTime: string;
   verdict: string;
   verdictReason: string;

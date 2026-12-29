@@ -8,7 +8,7 @@ const origin = process.env.NEXT_PUBLIC_SITE_URL || "https://countercrave.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const updated = new Date("2026-08-26T00:00:00Z");
-  const homeUpdated = new Date("2026-12-28T00:00:00Z");
+  const homeUpdated = new Date("2026-12-29T00:00:00Z");
   const vsUpdated = new Date("2026-12-27T00:00:00Z");
   const sizingUpdated = new Date("2026-12-16T00:00:00Z");
   const pfasUpdated = new Date("2026-12-09T00:00:00Z");
