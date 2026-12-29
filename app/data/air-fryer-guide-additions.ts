@@ -2074,6 +2074,374 @@ const editorialGuides: Guide[] = [
     }
   ]
 },
+{
+  "slug": "quietest-air-fryers",
+  "title": "Quietest Air Fryers of 2027: Decibel Claims, Quiet Mark Picks and Beep-Mute Models",
+  "category": "air-fryers",
+  "eyebrow": "Quiet air fryer guide · decibels, certification and beeps",
+  "description": "Compare 6 quiet air fryers for US apartments, dorms and open-plan kitchens in 2027: maker decibel claims labelled by method, Quiet Mark certified Instant models with beep mute, fan-speed control and honest spec conflicts.",
+  "image": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL1500_.jpg",
+  "imageAlt": "COSORI TurboBlaze 6-Quart air fryer, the family-size quiet pick with five fan speeds",
+  "updated": "December 29, 2026",
+  "updatedIso": "2026-12-29",
+  "readTime": "22 min read",
+  "verdict": "For one person, the COSORI Lite 2.1-Quart Mini carries the lowest maker claim (under 48 dB). For families, the COSORI TurboBlaze 6-Quart is the quietest-leaning all-rounder, and the Quiet Mark certified Instant Vortex Plus ClearCook is the pick if beeps bother you more than fan hum.",
+  "verdictReason": "Noise evidence comes in three kinds that cannot be ranked against each other: maker decibel claims (usually no distance or setting stated), Quiet Mark certification (no public decibel figure), and features like fan-speed control or a beep sound-off. This guide labels every figure with its source and method, flags conflicts instead of smoothing them over, and was checked against maker pages, manuals and listings on 29 December 2026. Confirm the exact model and live Amazon price before ordering.",
+  "intro": [
+    "The quietest air fryer claim we could verify from a maker in December 2026 belongs to the COSORI Lite 2.1-Quart Mini (CAF-LI211): COSORI states noise levels lower than 48 dB and calls it quieter than any other COSORI model. That is a manufacturer claim, not our measurement — COSORI does not state the distance, weighting or setting behind the number, and neither do most rivals. If you cook for one person, a dorm room or a studio apartment, start there. If you need family capacity, the COSORI TurboBlaze 6-Quart is the quietest-leaning all-rounder: COSORI's listing claims under 53 dB even at the top of its five fan speeds, and the gentler functions run the fan slower still. If you would rather trust an independent label than a maker's number, the Instant Vortex Plus 6QT ClearCook is Quiet Mark certified and lets you switch regular beeps off, though Instant publishes no decibel figure at all.",
+    "That split — maker decibel claim, independent certification, or a noise-reducing feature like fan-speed control or a beep mute — is how this guide is organized, because those three kinds of evidence are not interchangeable. A 48 dB claim measured who-knows-where cannot be ranked against a 51 dB claim measured somewhere else, and a Quiet Mark badge is a pass/fail certification, not a decibel reading. We have not lab-tested these air fryers and we do not claim hands-on testing; every noise figure below is labelled with who said it and what method, if any, was stated. Prices mentioned were checked in December 2026 and can change, so confirm the live Amazon price and exact model before ordering."
+  ],
+  "picks": [
+    {
+      "productId": "cosori-lite-mini-21",
+      "award": "Quietest claim for one person, dorms and studios",
+      "reason": "COSORI states noise lower than 48 dB, quieter than any other COSORI model; 2.1 qt, 900W, 170–400°F, 4.87 lb.",
+      "watchout": "Maker claim with no distance or setting stated; single portions only, 400°F ceiling."
+    },
+    {
+      "productId": "cosori-turboblaze",
+      "award": "Best quiet all-rounder for families",
+      "reason": "Under-53 dB maker claim at top fan speed, five function-tied fan speeds, 6 qt square basket, 90–450°F, PFAS-free ceramic basket.",
+      "watchout": "Independent readings have run higher (about 60–68 dB by other methods); fan speed cannot be set directly."
+    },
+    {
+      "productId": "instant-vortex-plus",
+      "award": "Best Quiet Mark pick with beep mute and window",
+      "reason": "Quiet Mark certified, documented sound-off for routine beeps, ClearCook window and light, 6 qt, 1,700W.",
+      "watchout": "Instant publishes no decibel figure; safety alerts still sound; 400°F ceiling."
+    },
+    {
+      "productId": "instant-vortex-plus-odor",
+      "award": "Best for open-plan apartments and cooking smells",
+      "reason": "Same Quiet Mark certified ClearCook platform plus replaceable OdorErase filters and beep sound-off.",
+      "watchout": "Filters are consumables that saturate; deeper and heavier than the plain ClearCook; verify 400°F vs listing copies."
+    },
+    {
+      "productId": "typhur-dome",
+      "award": "Best premium wide-basket pick with fan control",
+      "reason": "51 dB maker claim on Typhur US page, app Low/Medium/High fan speeds in Air Fry mode, 5.6 qt wide flat basket, dual heating, PFAS-free ceramic.",
+      "watchout": "Some Typhur pages say 55 dB; 19.7 x 15.6 in footprint, about 20 lb, premium price, no tall foods."
+    },
+    {
+      "productId": "cosori-pro-le-5qt",
+      "award": "Best mid-size pick with a published figure",
+      "reason": "5 qt, 1,500W, 170–450°F per listing, Air Whisper noise figure published by COSORI.",
+      "watchout": "Wording conflicts: \"as low as 55 dB\" vs FAQ \"under 55 dB\", no method stated; loudest claim here."
+    }
+  ],
+  "picksHeading": "6 quiet air fryers matched to your home",
+  "picksIntro": "Start with household size, then decide which evidence you trust: a maker decibel claim, Quiet Mark certification, or a feature like fan control or beep mute. Prices move; confirm the live Amazon price and exact model before ordering.",
+  "contentSections": [
+    {
+      "id": "how-we-chose-only-models-with-noise-evidence",
+      "eyebrow": "Quiet air fryers",
+      "title": "How we chose: only models with noise evidence",
+      "paragraphs": [
+        "Most air fryers say nothing about noise, and \"quiet operation\" with no number, no certification and no feature behind it is marketing, not evidence. So this shortlist has a hard entry rule: a model only qualifies if it has at least one of four things — a decibel figure published by the maker, Quiet Mark certification, genuine fan-speed control that lets you run the fan slower, or a documented way to silence the beeps. Plenty of popular machines fail that test and are excluded here even when they are excellent cookers; if noise is not your deciding factor, our small, one-person and under-$100 guides cover the wider field.",
+        "Within the qualifiers we then checked the things that decide whether a quiet claim survives real life: usable capacity for your household, footprint and clearance, temperature range, wattage on a standard US circuit, basket coating and cleaning, and whether the exact Amazon listing matches the exact model the claim was made for. Model names in this category are reused across sizes and finishes, so every pick below names its model code and ASIN. Where a specification was not stated by the maker or listing, we say \"not stated — verify listing/manual\" instead of filling the gap, and where sources conflict we print the conflict rather than quietly choosing the nicer number."
+      ],
+      "bullets": [
+        "Maker decibel claim: a number the brand publishes, usually without distance, weighting or fan setting. Useful for ranking within one brand, shaky across brands.",
+        "Quiet Mark certification: an independent quiet-product label. Instant is the only air fryer brand we found with Quiet Mark certified models in December 2026, and the badge does not come with a public decibel figure.",
+        "Fan-speed control: the ability to run the fan slower, which lowers noise in practice even when no decibel figure is published for the slower setting.",
+        "Beep mute: a sound-off setting for routine alerts. On the Instant models below, safety alerts still sound — that limit is stated in the manual and we repeat it wherever it matters."
+      ],
+      "image": {
+        "src": "https://cosori.com/cdn/shop/products/CAF-LI211_Grey.png?v=1762457654&width=800",
+        "alt": "COSORI Lite 2.1-Quart Mini Air Fryer CAF-LI211 in grey",
+        "caption": "Pictured: COSORI Lite 2.1-Quart Mini — lowest maker noise claim, under 48 dB."
+      },
+      "links": [
+        {
+          "label": "How CounterCrave evaluates products",
+          "href": "/methodology"
+        },
+        {
+          "label": "Affiliate disclosure",
+          "href": "/disclosure"
+        },
+        {
+          "label": "Browse air fryers",
+          "href": "/categories/air-fryers"
+        }
+      ]
+    },
+    {
+      "id": "the-six-quiet-picks-at-a-glance",
+      "eyebrow": "Quiet air fryers",
+      "title": "The six quiet picks at a glance",
+      "paragraphs": [
+        "Two more quiet-leaning models deserve an honest mention without a buy button. The Instant Vortex Slim 6QT (140-3100-01) is also Quiet Mark certified and Instant markets it as its quietest fryer, in a narrow 10.2-inch-wide body — but we could not verify a current US Amazon ASIN for it in December 2026, so we will not link a guess. The Dreame AF60 publishes the cleanest method in the category — maximum 50 dB(A) in Air Fry mode, measured 1 m away after stable operation, from a third-party laboratory per Dreame — but it is a large 7-quart steam model and we likewise could not verify a US Amazon ASIN, so it stays a facts-only mention until that changes. If either listing is confirmed, both belong in this guide's next update."
+      ],
+      "table": {
+        "caption": "Six quiet air fryers compared — noise evidence labelled by type, specs checked 29 December 2026, confirm exact model on Amazon",
+        "columns": [
+          "Air fryer",
+          "Noise evidence (type)",
+          "Capacity",
+          "Power",
+          "Temperature",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "COSORI Lite 2.1-Quart Mini CAF-LI211",
+            "Under 48 dB (maker claim, no method stated)",
+            "2.1 qt",
+            "900W",
+            "170–400°F",
+            "Solo, dorm and studio cooking"
+          ],
+          [
+            "COSORI TurboBlaze 6-Quart CAF-DC601-KUS",
+            "Under 53 dB at top fan speed (maker claim); 5 fan speeds",
+            "6 qt",
+            "1,725W",
+            "90–450°F",
+            "Families who want the quietest all-rounder"
+          ],
+          [
+            "Instant Vortex Plus 6QT ClearCook",
+            "Quiet Mark certified; beep sound-off; no maker dB",
+            "6 qt",
+            "1,700W",
+            "95–400°F",
+            "Window watchers who hate beeps"
+          ],
+          [
+            "Instant Vortex Plus 6QT ClearCook + OdorErase",
+            "Quiet Mark certified; beep sound-off; odor filters",
+            "6 qt",
+            "1,700W",
+            "95–400°F",
+            "Open-plan and small apartments"
+          ],
+          [
+            "Typhur Dome 2 AF05",
+            "51 dB (maker claim; some Typhur pages say 55 dB)",
+            "5.6 qt wide basket",
+            "1,750W",
+            "105–450°F (verify; one Typhur page says 100–450°F)",
+            "Flat foods in one layer, premium budget"
+          ],
+          [
+            "COSORI Pro LE 5-Quart CAF-L501-KUS",
+            "Air Whisper: \"as low as 55 dB\" / FAQ \"under 55 dB\" (maker claim, wording conflicts)",
+            "5 qt",
+            "1,500W",
+            "170–450°F per listing",
+            "Couples and small families"
+          ]
+        ]
+      },
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL1500_.jpg",
+        "alt": "COSORI TurboBlaze 6-Quart Air Fryer",
+        "caption": "Pictured: COSORI TurboBlaze 6-Quart — five fan speeds, under-53 dB maker claim."
+      }
+    },
+    {
+      "id": "pick-by-pick-what-the-noise-claim-does-and-does-not-prove",
+      "eyebrow": "Quiet air fryers",
+      "title": "Pick by pick: what the noise claim does and does not prove",
+      "paragraphs": [
+        "COSORI Lite 2.1-Quart Mini — the lowest maker claim, for one person. ",
+        "COSORI's own product page says the Lite Mini cooks \"with noise levels lower than 48dB\" and its Amazon listing adds that this is quieter than any other COSORI model. No distance, weighting or setting is stated, so treat 48 as a within-brand ranking rather than a laboratory result. The rest of the spec sheet is unusually complete for a mini: 2.1 quarts (2.0 L), 900W, 170–400°F, four functions (Air Fry, Roast, Bake, Reheat), a 1–60 minute timer, 10.1 x 8.3 x 10.5 inches including the handle, and 4.87 lb, so it stores in a cupboard instead of living on the counter. The basket and crisper plate are described as nonstick ceramic-coated and dishwasher-safe; unlike the TurboBlaze, COSORI does not use PFAS-free wording for this model in the sources we checked, so do not assume it.",
+        "Who it suits: one person cooking sides, snacks, wings and single portions, especially in a dorm, studio or shared flat where a hair-dryer fan at midnight is a genuine problem — and where housing rules allow a countertop cooker at all, which many dorms do not. Who should skip it: anyone who regularly cooks for two or more, wants a 450°F ceiling, or needs dehydrate and proofing modes. It was observed at $61.93 on Amazon on 25 December 2026 against a $59.99 COSORI list price; confirm the live price before ordering, and check the ASIN is B0C4D9XDRF, because COSORI sells several lookalike Lite models.",
+        "COSORI TurboBlaze 6-Quart — five fan speeds, family size. ",
+        "The TurboBlaze is our default recommendation for most households that care about noise, because it combines a published claim with a mechanism. COSORI's Amazon listing claims under 53 dB even at the highest fan speed, with listing imagery giving a 27–53 dB range across speeds. Independent readings have come in higher — about 60 dB in one review's cooking measurement and 68 dB on a phone app at maximum fan and temperature in another — which is exactly why method matters: different tools, distances and settings produce different numbers, and none of those readings used COSORI's unstated setup. The honest summary is that the claim is optimistic, the DC motor and slower functions are genuinely quieter than a fixed-speed fan, and your kitchen will land somewhere in between.",
+        "The mechanism is five fan speeds tied to the nine functions: Air Fry, Roast, Broil and Frozen run at speed 5, Reheat lower, Bake lower still, and Dry and Proof at speed 1. You cannot set the fan speed directly — the manual says it is not customizable — so choosing a gentler function is how you choose a quieter cook, which suits reheating, baking and proofing far more than crisping fries. Capacity is 6 quarts in a wide square basket, power 1,725W, range 90–450°F, dimensions 11.8 x 14.4 x 11.9 inches including the handle, weight 13.2 lb, with a PFAS-free ceramic-coated basket and plate that COSORI states are dishwasher-safe. It was observed at $89.97–$89.98 on Amazon on 24–26 December 2026 against a $119.99 list; sale pricing moves, so check before you rely on it.",
+        "Instant Vortex Plus 6QT ClearCook — certified quiet, mutable beeps, no number. ",
+        "Instant takes the opposite approach: no decibel figure anywhere, but Quiet Mark certification on the Vortex Plus ClearCook and a documented sound-off setting. The manual's method is to press and hold Temp/Time and Light for five seconds in Standby until the display shows Sound Off; audible safety alerts cannot be turned off, and the food-ready reminder beeps still exist within that safety framing, so read the manual for your exact unit. For many apartment cooks the beeps, not the fan, are the noise that wakes a partner or a baby, and this is the pick that addresses them directly. Outside fan readings conflict — about 52 dB in one review, around 64–66 dB on other meters and tests — so we will not print a single number as fact.",
+        "As a cooker it is a 6-quart, 1,700W, six-function basket (air fry, roast, broil, bake, reheat, dehydrate) with a 95–400°F range, a ClearCook window and interior light so you can check browning without pulling the drawer, and dishwasher-safe basket and tray per Instant. Manual dimensions for the ClearCook are about 14.92 D x 11.81 W x 12.99 H inches at 11.35 lb; the OdorErase sibling below is deeper and heavier, so measure for the exact variant. The 400°F ceiling is the main cooking trade-off against the COSORI picks. It was observed at $89.99 on Amazon on 27 December 2026; confirm the live price and that the listing is the ClearCook (ASIN B096N3FTZP), not a windowless Vortex Plus.",
+        "Instant Vortex Plus 6QT ClearCook + OdorErase — the open-plan variant. ",
+        "This is the same Quiet Mark certified 6-quart platform with two replaceable OdorErase filters added, aimed at the other half of apartment cooking: smell that shares air with the sofa. The filters reduce lingering odors rather than eliminating them, they are consumables that saturate and need replacing (Instant sells a four-pack), and ventilation still matters more than any filter for fish or bacon in a small flat. The sound-off beep setting and safety-alert limit are the same as the plain ClearCook. Manual figures for this variant (140-3089-01 / AFB6112SS) are 1,700W, 95–400°F, about 15.43 D x 11.81 W x 12.99 H inches and 13.11 lb; one Amazon listing copy states a 450°F maximum, which conflicts with the manual-based 400°F — treat 400°F as the working maximum and verify the listing before ordering.",
+        "Choose this over the plain ClearCook only if odor control in an open-plan or studio kitchen is worth filter upkeep to you; otherwise the plain version cooks identically without a consumable. Either way, do not confuse the two ASINs: B096N28SZP is the OdorErase model, B096N3FTZP is ClearCook without filters, and Instant reuses the Vortex Plus name across windowless and oven-style machines that are not part of this guide.",
+        "Typhur Dome 2 AF05 — premium, wide and shallow, 51 dB claim. ",
+        "Typhur rates the Dome 2's brushless motor at 51 dB on its US product page, with app-based Low, Medium and High fan speeds in Air Fry mode on the AF05 version — real fan control, unlike the TurboBlaze's function-tied speeds. Two conflicts need flagging: some Typhur pages (including its EU store and an older explore article) say 55 dB instead, and the temperature floor is given as 105°F in US listing summaries but 100–450°F on a Typhur specifications page. We print both and recommend verifying against the manual for the exact unit; the 450°F ceiling, 1,750W rating and 5.6-quart capacity are consistent across sources.",
+        "The shape is the real decision. The basket spreads 139.5 square inches wide and only about 2.3 inches tall, fits a 12-inch pizza, heats from top and bottom elements, and carries a PFAS-free ceramic coating on aluminum alloy, dishwasher-safe per Typhur, plus a high-heat self-cleaning mode for the top cavity. In exchange it measures 19.7 x 15.6 x 10.3 inches, weighs about 20 lb, cannot take a whole chicken or other tall foods, and costs premium money — observed at $299.95 on Amazon in late December 2026 checks against higher list prices. It suits open-plan cooks who mostly cook flat foods in a single layer and will use the app fan control; it does not suit shallow counters, cupboard storage or tight budgets.",
+        "COSORI Pro LE 5-Quart — Air Whisper, with a wording conflict. ",
+        "The Pro LE is the mid-size COSORI option: 5 quarts, 1,500W, 170–450°F per the Amazon listing, seven presets with preheat and keep warm in the listing title, and a ceramic-coated basket. Its noise evidence is COSORI's Air Whisper Technology, and the wording genuinely conflicts on COSORI's own page: the feature section says \"noise levels as low as 55dB,\" while the FAQ on the same page says Air Whisper \"keeps noise levels under 55dB during operation,\" and the Amazon description repeats \"under 55dB.\" \"As low as\" and \"under\" are different promises, no method is stated for either, and 55 dB is in any case a louder claim than the Lite Mini's or TurboBlaze's. We include it because a published figure plus a 450°F ceiling at this size is still useful evidence — just do not rank it above the quieter-claimed COSORIs.",
+        "Dimensions also need care: COSORI's product page lists 10.7 x 10.8 x 11.9 inches and 10 lb, while the Amazon listing gives 14.4 D x 10.8 W x 12.1 H inches including the handle (11.7 inches deep without it). Measure with the handle figure. COSORI's page showed $89.99 against a $99.99 list in late December 2026; confirm the live Amazon price for ASIN B0936FGLQS and model CAF-L501-KUS before ordering."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/71QM4TEKo8L._AC_SL1500_.jpg",
+        "alt": "Instant Vortex Plus 6QT ClearCook air fryer with viewing window",
+        "caption": "Pictured: Instant Vortex Plus 6QT ClearCook — Quiet Mark certified, beep sound-off."
+      }
+    },
+    {
+      "id": "what-decibels-actually-mean-in-a-kitchen",
+      "eyebrow": "Quiet air fryers",
+      "title": "What decibels actually mean in a kitchen",
+      "paragraphs": [
+        "A decibel is a logarithmic unit, which is why small number gaps matter more than they look and big marketing gaps matter less. As a rule of thumb, a change of about 3 dB is a small but noticeable step, and about 10 dB is perceived as roughly twice as loud. So the difference between a true 48 dB and a true 58 dB would be dramatic — and the difference between two makers' claims of 51 and 53 dB, measured in unknown rooms at unknown distances, is noise about noise. Readings written dB(A) are A-weighted, adjusted to approximate human hearing; a plain \"dB\" claim with no weighting stated, which is what most air fryer makers publish, is already one step less precise.",
+        "Distance is the silent variable in almost every claim. Sound drops by roughly 6 dB each time the distance from the source doubles, so a fryer measured at 1 m (about 39 inches, the Dreame AF60's stated method) will read far louder with a phone held at the vent and far quieter from the sofa. Fan setting matters just as much: a TurboBlaze proofing at fan speed 1 and the same machine air frying at speed 5 are different appliances acoustically, and a single headline number hides which one was measured. Load, temperature, room surfaces and the meter itself — a calibrated meter versus a phone app — each move the result again. That is why this guide labels every figure with its source and method, and why you should distrust any ranking that lines up five makers' numbers as if they came from one test bench.",
+        "For a practical sense of scale in a US kitchen: the high-40s dB range is around refrigerator-hum and quiet-room territory, the low-to-mid 50s is a soft conversation you can talk over without raising your voice, and the 60s is where a fan starts competing with television dialogue and video calls in an open-plan room. Most ordinary air fryers, measured by reviewers at around a metre, land somewhere in the 50s to 60s — which is precisely why a verified sub-55 claim, a Quiet Mark badge, or a slower fan setting is worth paying attention to, and why beeps and relay clicks deserve their own line in the decision: a short, sharp beep at the end of a cook can carry further through a flat than twenty minutes of steady fan hum."
+      ],
+      "bullets": [
+        "Ask who measured it: maker claim, independent certification, or a named reviewer's meter — and whether the method is stated.",
+        "Ask at what distance and setting: 1 m in Air Fry mode after stable operation (Dreame's wording) is a method; \"under 53 dB\" with nothing else is a slogan with a number in it.",
+        "Ask what else makes noise: end-of-cook beeps, shake reminders, relay clicks and basket rattle are separate from fan noise, and only some models let you mute the beeps.",
+        "Ask where it will sit: hard counters, corners and under-cabinet spots reflect and resonate; a level, stable surface away from walls sounds quieter than the same machine wedged in a corner."
+      ],
+      "image": {
+        "src": "https://m.media-amazon.com/images/I/6154mct-b7L._AC_SL1500_.jpg",
+        "alt": "Typhur Dome 2 wide shallow air fryer",
+        "caption": "Pictured: Typhur Dome 2 — 51 dB maker claim, wide flat basket."
+      }
+    },
+    {
+      "id": "apartment-dorm-and-open-plan-guidance",
+      "eyebrow": "Quiet air fryers",
+      "title": "Apartment, dorm and open-plan guidance",
+      "paragraphs": [
+        "In a studio or open-plan apartment, the kitchen is the living room, so choose for the whole cook, not the first minute: a family-size pick with a slower function for reheating (TurboBlaze), a certified model with beeps you can switch off (either Instant), or the OdorErase variant if cooking smells are the complaint that follows you to the sofa. Keep the clearance the manuals ask for — Instant and COSORI both call for about 5 inches (13 cm) above and around the unit — both for airflow and because a fryer pushed against a wall or under a low cabinet sounds louder and vents worse. Wattage matters in older buildings too: the 1,700–1,750W family models draw close to a standard 15-amp circuit's practical limit, so avoid running them alongside a microwave or kettle on the same circuit, while the 900W Lite Mini is far gentler on shared wiring.",
+        "Dorms need a rule check before a product check: many residence halls ban countertop cooking appliances outright or restrict them to common kitchens, and no decibel claim overrides a housing contract. Where they are allowed, the Lite Mini's size, weight and low wattage are the fit, and its single-portion basket is the honest limit. For shared houses and thin walls, timing beats technology at the margin — a quiet-claimed machine at 7 p.m. is neighbourly, while any fryer, however quiet, plus a shake-reminder beep at 1 a.m. is a story your housemates will retell. If a sleeping baby or a night-shift partner is the real constraint, prioritize the beep mute and the lowest fan setting you will actually use, and place the machine as far from the bedroom door as the counter allows."
+      ],
+      "image": {
+        "src": "https://cosori.com/cdn/shop/files/81vP0uyTkcL._AC_SL1500.jpg?v=1770088189&width=800",
+        "alt": "COSORI Pro LE 5.0-Quart Air Fryer CAF-L501-KUS",
+        "caption": "Pictured: COSORI Pro LE 5-Quart — Air Whisper 55 dB wording, see conflict note."
+      }
+    },
+    {
+      "id": "sizing-controls-materials-care-and-safety",
+      "eyebrow": "Quiet air fryers",
+      "title": "Sizing, controls, materials, care and safety",
+      "paragraphs": [
+        "Size by portions first and noise second, because an undersized quiet fryer run twice is louder, longer and more annoying than a right-sized one run once. The 2.1-quart Lite Mini is one person; the 5-quart Pro LE suits couples and small families; the 6-quart TurboBlaze and Instant models serve three to five per their makers; the Dome 2's 5.6 quarts are spread flat, so it wins on single-layer area and loses on height. Controls differ in ways that affect noise: the TurboBlaze ties fan speed to function, the Dome 2 lets you set Low, Medium or High in the app in Air Fry mode, the Instants offer a sound-off setting buried in a button hold you should learn once and note down, and the Lite Mini and Pro LE give you no fan or beep control that we could verify — for those, check the manual rather than assuming a hidden mute exists.",
+        "Materials and care decide whether the basket stays pleasant. The TurboBlaze and Dome 2 state PFAS-free ceramic coatings; the Lite Mini and Pro LE are described as ceramic-coated without the same PFAS-free wording in the sources we checked; the Instant baskets are nonstick, and Instant's own listing carries a PTFE/PFAS disclosure for the OdorErase model, which we repeat rather than soften. Dishwasher-safe claims vary by part and manual revision — the Instant windowed basket is the classic example, where newer guidance permits dishwasher cleaning of basket and tray and older booklets said hand-wash — so follow the manual in your box, use non-abrasive tools, and keep grease from building up under the crisper plate, since old grease is what smokes and smells. Safety basics are unchanged by quiet marketing: stable heat-resistant surface, stated clearances, no blocked vents, unplug before cleaning, never leave a high-heat self-clean cycle unattended beyond what the manual allows, and treat safety alerts that cannot be muted as a feature, not a flaw."
+      ],
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0560/3599/9767/files/Group_427322265.jpg?v=1&width=800",
+        "alt": "Typhur Dome 2 air fryer large capacity cooking area",
+        "caption": "Pictured: Typhur Dome 2 cooking area — flat foods in a single layer."
+      }
+    },
+    {
+      "id": "who-each-pick-is-for-and-who-should-skip-it",
+      "eyebrow": "Quiet air fryers",
+      "title": "Who each pick is for — and who should skip it",
+      "bullets": [
+        "COSORI Lite 2.1-Quart Mini: for solo cooks, dorms where allowed, studios and anyone whose top priority is the lowest maker claim. Skip if you cook for two or more, want 450°F, or need dehydrate/proof modes.",
+        "COSORI TurboBlaze 6-Quart: for families and couples who want one capable machine with a quieter claim and gentler functions. Skip if you need direct fan-speed control, a viewing window, or two cooking zones.",
+        "Instant Vortex Plus ClearCook: for window watchers and beep-sensitive homes that value certification over a number. Skip if you want 450°F, a published decibel figure, or the widest low-temperature range.",
+        "Instant Vortex Plus ClearCook + OdorErase: for open-plan and small apartments where smell travels. Skip if you will not replace filters, or if the plain ClearCook is cheaper — it cooks the same.",
+        "Typhur Dome 2 AF05: for flat-food cooks with counter space and a premium budget who will use app fan control. Skip if your counter is shallow, you roast whole chickens, or value matters most.",
+        "COSORI Pro LE 5-Quart: for couples and small families who want 450°F and a published, if conflicted, noise figure. Skip if the lowest noise claim is the point — its 55 dB wording is the loudest here."
+      ],
+      "image": {
+        "src": "https://cosori.com/cdn/shop/products/CAF-LI211_Grey.png?v=1762457654&width=800",
+        "alt": "COSORI Lite 2.1-Quart Mini Air Fryer CAF-LI211 in grey",
+        "caption": "Pictured: COSORI Lite 2.1-Quart Mini — lowest maker noise claim, under 48 dB."
+      },
+      "links": [
+        {
+          "label": "Best small air fryer",
+          "href": "/guides/best-small-air-fryer"
+        },
+        {
+          "label": "Best air fryer for one person",
+          "href": "/guides/best-air-fryer-for-one-person"
+        },
+        {
+          "label": "Best air fryers under $100",
+          "href": "/guides/best-air-fryers-under-100"
+        }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "title": "Evidence type, labelled",
+      "body": "Maker decibel claim, Quiet Mark certification, fan-speed control or beep mute — never ranked as if they were one measurement."
+    },
+    {
+      "title": "Method stated or not",
+      "body": "Distance, weighting, fan setting and load change every reading. No method stated means a slogan with a number in it."
+    },
+    {
+      "title": "Capacity for your household",
+      "body": "An undersized quiet fryer run twice is louder and longer than a right-sized one run once."
+    },
+    {
+      "title": "Beeps and clicks, not just fan hum",
+      "body": "End-of-cook beeps carry through flats; only the Instant picks here document a sound-off, and safety alerts always sound."
+    },
+    {
+      "title": "Footprint, clearance and circuit",
+      "body": "Measure depth with the handle, keep about 5 inches of clearance, and mind 1,700W-class loads on older wiring."
+    },
+    {
+      "title": "Coating and cleaning honesty",
+      "body": "PFAS-free wording, ceramic-coated and nonstick are different claims; dishwasher-safe varies by part and manual revision."
+    }
+  ],
+  "decisionRules": [
+    "One person or dorm (where allowed): COSORI Lite 2.1-Quart Mini.",
+    "Family all-rounder: COSORI TurboBlaze 6-Quart.",
+    "Beeps wake the house: Instant Vortex Plus ClearCook, sound-off set once.",
+    "Open-plan smells: the OdorErase variant, if you will replace filters.",
+    "Flat foods, big counter, premium budget: Typhur Dome 2 AF05.",
+    "Mid-size with 450°F: COSORI Pro LE 5-Quart, accepting its louder, conflicted 55 dB wording.",
+    "If a claim conflict is flagged, verify the listing/manual before ordering — do not assume the quieter number."
+  ],
+  "mistakes": [
+    "Ranking makers' decibel claims as if they shared one test bench.",
+    "Ignoring beeps and shake reminders while shopping only for fan noise.",
+    "Buying a dorm fryer before checking housing rules.",
+    "Confusing ClearCook, ClearCook + OdorErase and windowless Vortex Plus listings.",
+    "Wedging the fryer into a corner and blaming the machine for resonance.",
+    "Assuming a beep mute exists on models where none is documented."
+  ],
+  "faqs": [
+    {
+      "question": "### What is the quietest air fryer you can buy in 2027?",
+      "answer": "By maker claim, the COSORI Lite 2.1-Quart Mini, stated at lower than 48 dB with no method published. By independent certification, the Quiet Mark Instant Vortex Plus ClearCook models and the Vortex Slim. By stated method, the Dreame AF60's maximum 50 dB(A) at 1 m is the cleanest figure, though we could not verify a US Amazon listing for it. Those are three different kinds of \"quietest,\" and this guide keeps them separate on purpose."
+    },
+    {
+      "question": "How loud is an air fryer in decibels?",
+      "answer": "Reviewer measurements of ordinary models commonly land in the 50s to 60s dB at around a metre, roughly conversation level, with larger and dual-basket machines at the louder end. Makers' claims for the quiet-leaning models here run from under 48 dB to about 55 dB, but distances and settings are usually unstated, so compare claims only within the same brand or method."
+    },
+    {
+      "question": "Is 50 dB quiet for an air fryer?",
+      "answer": "Yes, if it is real and measured at a sensible distance: around 50 dB is soft-conversation territory you can talk over. The catch is verification — a 50 dB(A) maximum at 1 m in Air Fry mode after stable operation, as Dreame states for the AF60, means something; a bare \"50 dB\" with no distance or setting could have been measured almost anywhere."
+    },
+    {
+      "question": "Which quiet air fryer is best for an apartment?",
+      "answer": "For a studio or open-plan flat, the Instant Vortex Plus ClearCook + OdorErase if smells are the issue, the plain ClearCook if they are not, and the COSORI TurboBlaze if you want 450°F and gentler reheating functions. All three are 6-quart family machines; measure depth and clearance first, and check your circuit if the building is older."
+    },
+    {
+      "question": "Can I use a quiet air fryer in a dorm room?",
+      "answer": "Only if your housing rules allow countertop cooking appliances — many dorms ban them or limit them to common kitchens, and that rule comes before any product choice. Where allowed, the 900W, 4.87 lb COSORI Lite Mini is the practical fit; its basket is single-portion, so expect snacks and sides rather than shared meals."
+    },
+    {
+      "question": "What does Quiet Mark certified mean?",
+      "answer": "Quiet Mark is an independent certification label for quieter products. Instant's Vortex Plus ClearCook, the OdorErase variant and the Vortex Slim carry it; no public decibel figure comes with the badge, so it tells you a model passed a quiet standard, not exactly how loud it is in your kitchen."
+    },
+    {
+      "question": "Can I turn off air fryer beeps?",
+      "answer": "On the Instant Vortex Plus ClearCook models, yes for routine sounds: in Standby, hold Temp/Time and Light for five seconds until Sound Off appears. Audible safety alerts cannot be turned off, per the manual. For the COSORI and Typhur picks here, we could not verify a beep mute — check the manual for your exact model rather than assuming one exists."
+    },
+    {
+      "question": "Does fan speed control make an air fryer quieter?",
+      "answer": "Yes — a slower fan moves less air and makes less noise, which is why the TurboBlaze's lower functions and the Dome 2's Low app setting matter. The trade-off is cooking: gentler airflow suits reheating, baking and proofing, while crisping usually wants the fastest, loudest setting, so fan control helps most for the cooks that were never the loudest problem."
+    },
+    {
+      "question": "Why do maker decibel claims and review measurements disagree?",
+      "answer": "Because distance, weighting, fan setting, load, room and meter all change the result, and makers rarely publish their setup. The TurboBlaze is the clearest example here: under 53 dB claimed at top fan speed, about 60 dB in one review's cooking measurement, 68 dB on a phone app at maximum settings in another. None of those numbers is necessarily fabricated; they are simply not the same measurement."
+    },
+    {
+      "question": "Are smaller air fryers quieter than larger ones?",
+      "answer": "Generally, smaller fans and lower wattage tend toward the quiet end, and the lowest claim here belongs to the smallest machine. But design beats size alone: a 6-quart model with a DC motor and slower functions can run gentler than a cheap fixed-speed compact, and beeps do not scale with basket size at all. Judge the evidence for the exact model, not the quart count."
+    }
+  ],
+  "contentType": "buying",
+  "videoId": "c-j6L5RYE00",
+  "videoTitle": "Top 3 Quietest Air Fryers in the USA (2027)",
+  "videoUploadDate": "2026-12-27T12:00:00-05:00"
+},
 ];
 
 export const airFryerGuideAdditions: Guide[] = [

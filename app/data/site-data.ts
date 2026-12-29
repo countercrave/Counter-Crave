@@ -1057,6 +1057,81 @@ export const products: Product[] = [
   "sourceUrl": "https://www.oxo.com/adjustable-temperature-kettle.html",
   "sourceName": "OXO"
 },
+{
+  "id": "cosori-lite-mini-21",
+  "asin": "B0C4D9XDRF",
+  "name": "COSORI Lite 2.1-Quart Mini Air Fryer",
+  "category": "air-fryers",
+  "image": "https://cosori.com/cdn/shop/products/CAF-LI211_Grey.png?v=1762457654&width=800",
+  "imageAlt": "COSORI Lite 2.1-Quart Mini Air Fryer CAF-LI211 in grey",
+  "capacity": "2.1 qt",
+  "power": "900W",
+  "format": "Compact mini basket",
+  "bestFor": "One person, dorms where allowed, and studios where the lowest noise claim matters.",
+  "skipIf": "You cook for two or more or want a 450°F ceiling.",
+  "features": [
+    "Under 48 dB maker claim, quietest COSORI model per COSORI",
+    "170–400°F, 4 functions, 1–60 min timer",
+    "4.87 lb, dishwasher-safe basket and crisper plate stated"
+  ],
+  "cons": [
+    "Maker claim, no distance/setting stated",
+    "Single portions only; PFAS-free wording not stated — verify listing/manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0C4D9XDRF?tag=countercrav0a-20",
+  "sourceUrl": "https://cosori.com/collections/air-fryers/products/lite-2-1-quart-mini-air-fryer",
+  "sourceName": "COSORI"
+},
+{
+  "id": "instant-vortex-plus-odor",
+  "asin": "B096N28SZP",
+  "name": "Instant Vortex Plus 6QT ClearCook + OdorErase",
+  "category": "air-fryers",
+  "image": "https://m.media-amazon.com/images/I/71+28qprSOL._AC_SL1500_.jpg",
+  "imageAlt": "Instant Vortex Plus 6QT ClearCook air fryer with OdorErase filters and viewing window",
+  "capacity": "6 qt",
+  "power": "1700W",
+  "format": "Single basket with window and odor filters",
+  "bestFor": "Open-plan and small apartments where cooking smells share air with living space.",
+  "skipIf": "You will not replace filters, or the plain ClearCook is cheaper.",
+  "features": [
+    "Quiet Mark certified; beep sound-off (safety alerts stay on)",
+    "ClearCook window and interior light",
+    "Replaceable OdorErase filters"
+  ],
+  "cons": [
+    "Filters saturate and need replacing",
+    "No maker decibel figure; 400°F ceiling per manual — verify listing"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B096N28SZP?tag=countercrav0a-20",
+  "sourceUrl": "https://instantpot.com/products/instant-pot-vortex-plus-6qt-clearcook-air-fryer",
+  "sourceName": "Instant Pot"
+},
+{
+  "id": "cosori-pro-le-5qt",
+  "asin": "B0936FGLQS",
+  "name": "COSORI Pro LE 5.0-Quart Air Fryer",
+  "category": "air-fryers",
+  "image": "https://cosori.com/cdn/shop/files/81vP0uyTkcL._AC_SL1500.jpg?v=1770088189&width=800",
+  "imageAlt": "COSORI Pro LE 5.0-Quart Air Fryer CAF-L501-KUS",
+  "capacity": "5 qt",
+  "power": "1500W",
+  "format": "Mid-size single basket",
+  "bestFor": "Couples and small families who want 450°F with a published noise figure.",
+  "skipIf": "The lowest noise claim is your priority.",
+  "features": [
+    "Air Whisper figure published by COSORI",
+    "170–450°F per listing, ceramic-coated basket",
+    "Compact 5-quart footprint for its class"
+  ],
+  "cons": [
+    "55 dB wording conflicts (\"as low as\" vs \"under\"), no method stated",
+    "Dimensions differ between maker page and listing — measure with handle"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0936FGLQS?tag=countercrav0a-20",
+  "sourceUrl": "https://cosori.com/products/pro-le-5-0-quart-air-fryer",
+  "sourceName": "COSORI"
+},
 ];
 
 export const getCategory = (slug: string) =>
