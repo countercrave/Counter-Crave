@@ -34,7 +34,7 @@ export type Product = {
   id: string;
   asin: string;
   name: string;
-  category: "air-fryers" | "blenders" | "electric-kettles";
+  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers";
   image: string;
   imageAlt: string;
   capacity: string;
@@ -1131,6 +1131,156 @@ export const products: Product[] = [
   "buyUrl": "https://www.amazon.com/dp/B0936FGLQS?tag=countercrav0a-20",
   "sourceUrl": "https://cosori.com/products/pro-le-5-0-quart-air-fryer",
   "sourceName": "COSORI"
+},
+{
+  "id": "oxo-cold-brew-32",
+  "asin": "B00JVSVM36",
+  "name": "OXO Good Grips Cold Brew Coffee Maker 32 oz",
+  "category": "coffee-makers",
+  "image": "https://m.media-amazon.com/images/I/41oVcckWTQL._AC_SL1500_.jpg",
+  "imageAlt": "OXO Good Grips Cold Brew Coffee Maker with glass carafe",
+  "capacity": "24–28 oz concentrate",
+  "power": "No electricity — manual steep",
+  "format": "Drain-down concentrate brewer",
+  "bestFor": "Daily cold brew drinkers who want concentrate with clean, switch-controlled draining.",
+  "skipIf": "Counter height is tight or you want ready-to-drink coffee.",
+  "features": [
+    "Rainmaker top for even saturation",
+    "Brew-release switch, auto-stop drain",
+    "Borosilicate carafe, stainless mesh, optional paper"
+  ],
+  "cons": [
+    "14.7 in tall assembled",
+    "Hand-wash parts other than carafe — verify manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B00JVSVM36?tag=countercrav0a-20",
+  "sourceUrl": "https://www.oxo.com/blog/coffee-and-beverages/how-to-use-the-oxo-cold-brew-coffee-maker",
+  "sourceName": "OXO"
+},
+{
+  "id": "takeya-deluxe-1qt",
+  "asin": "B00FFLY64U",
+  "name": "Takeya Deluxe Cold Brew Coffee Maker 1 Quart",
+  "category": "coffee-makers",
+  "image": "https://brewingcoffees.com/wp-content/uploads/2026/08/takeya-deluxe-cold-brew-maker-product-img.webp",
+  "imageAlt": "Takeya Deluxe Cold Brew Coffee Maker 1 quart Tritan pitcher",
+  "capacity": "1 qt pitcher",
+  "power": "No electricity — manual steep",
+  "format": "Fridge-door immersion pitcher",
+  "bestFor": "One or two people who want the cheapest simple weekly routine.",
+  "skipIf": "You want glass or big concentrate batches.",
+  "features": [
+    "BPA-free Tritan, shatter-resistant per Takeya",
+    "Airtight leakproof lid, silicone grip",
+    "Permanent fine-mesh filter, dishwasher safe stated"
+  ],
+  "cons": [
+    "Exact finished yield not stated — verify listing/manual",
+    "Dimension listings conflict — measure shelf"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B00FFLY64U?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B00FFLY64U",
+  "sourceName": "Amazon listing (maker page not found Dec 2026)"
+},
+{
+  "id": "toddy-home-thm",
+  "asin": "B0006H0JVW",
+  "name": "Toddy Home Cold Brew System",
+  "category": "coffee-makers",
+  "image": "https://berksbeans.com/wp-content/uploads/2025/11/IMG_3475.jpeg",
+  "imageAlt": "Toddy Home Cold Brew System brewing container and glass decanter",
+  "capacity": "About 40 oz concentrate",
+  "power": "No electricity — manual steep",
+  "format": "Felt-filter bucket and decanter",
+  "bestFor": "Households that want one big weekly concentrate batch with clean filtration.",
+  "skipIf": "You dislike consumable filters or lack counter space.",
+  "features": [
+    "Manual recipe: 12 oz coffee, 8 cups water, 8–24 h",
+    "Felt plus optional paper dual filtration",
+    "Glass decanter, made in Colorado per manual"
+  ],
+  "cons": [
+    "Felt filters up to 10 uses, discard after 3 months",
+    "Yield and height figures conflict between Toddy pages"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0006H0JVW?tag=countercrav0a-20",
+  "sourceUrl": "https://toddycafe.com/downloads/THMBGN-brewing-instructions.pdf",
+  "sourceName": "Toddy manual"
+},
+{
+  "id": "hario-mizudashi-1000",
+  "asin": "B001VPXEBU",
+  "name": "Hario Mizudashi Cold Brew Coffee Pot 1000 ml",
+  "category": "coffee-makers",
+  "image": "https://brewingcoffees.com/wp-content/uploads/2026/08/hario-mizudashi-cold-brew-pot-product-img.webp",
+  "imageAlt": "Hario Mizudashi cold brew coffee pot 1000 ml glass",
+  "capacity": "1,000 ml ready-to-drink",
+  "power": "No electricity — manual steep",
+  "format": "Slim glass immersion pot",
+  "bestFor": "Glass lovers who pour straight over ice and have a tall fridge shelf.",
+  "skipIf": "You want concentrate or fear glass breakage.",
+  "features": [
+    "Heatproof borosilicate glass, made in Japan",
+    "About 8 hour refrigerated steep",
+    "Slim 3.7 in depth for fridge doors"
+  ],
+  "cons": [
+    "11.57 in tall — check shelf height",
+    "Dishwasher guidance conflicts — hand-wash"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B001VPXEBU?tag=countercrav0a-20",
+  "sourceUrl": "https://nestfindsau.com/p/hario-mizudashi-cold-brew/",
+  "sourceName": "Hario specs via guide"
+},
+{
+  "id": "primula-burke-16qt",
+  "asin": "B0711WZ7S7",
+  "name": "Primula Burke Deluxe Cold Brew Coffee Maker 1.6 Quart",
+  "category": "coffee-makers",
+  "image": "https://d3gqasl9vmjfd8.cloudfront.net/2faf87cb-18ca-4bf4-85e2-b9959ba2c3bc.jpg",
+  "imageAlt": "Primula Burke Deluxe Cold Brew Coffee Maker glass carafe",
+  "capacity": "1.6 qt carafe",
+  "power": "No electricity — manual steep",
+  "format": "Glass carafe immersion pitcher",
+  "bestFor": "Budget glass buyers who want a bigger ready-to-drink batch.",
+  "skipIf": "You need a leakproof seal for a crowded door.",
+  "features": [
+    "Borosilicate glass carafe, comfort grip",
+    "Removable fine-mesh filter, removable bottom",
+    "Shortest height here, about 7.68 in per listing"
+  ],
+  "cons": [
+    "Acidity and freshness claims unverified/conflicting",
+    "Exact model code not stated — verify listing/manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0711WZ7S7?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0711WZ7S7",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "county-line-64oz",
+  "asin": "B07VJJJ764",
+  "name": "County Line Kitchen Cold Brew Mason Jar 64 oz",
+  "category": "coffee-makers",
+  "image": "https://m.media-amazon.com/images/I/71mF0+FTWJL._AC_SL1500_.jpg",
+  "imageAlt": "County Line Kitchen 64 oz cold brew mason jar with flip-cap lid",
+  "capacity": "64 oz jar",
+  "power": "No electricity — manual steep",
+  "format": "Wide-mouth mason jar infuser",
+  "bestFor": "Households that drink a lot of cold brew and want glass with replaceable parts.",
+  "skipIf": "Lifting a full half-gallon jar is a problem.",
+  "features": [
+    "Wide-mouth soda lime glass jar",
+    "Stainless mesh filter, flip-cap lid",
+    "Replacement jars, lids and filters sold separately"
+  ],
+  "cons": [
+    "No warm or boiling water — thermal shock risk",
+    "Finished yield and dose not stated — verify listing/manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B07VJJJ764?tag=countercrav0a-20",
+  "sourceUrl": "https://nofussdeal.com/county-line-kitchen-cold-brew-coffee-maker-review",
+  "sourceName": "Listing specs via review"
 },
 ];
 
