@@ -71,8 +71,19 @@ function SectionFigure({
 /* internal-link cards and decorative wave dividers between sections.  */
 /* ------------------------------------------------------------------ */
 
-const STAT_PATTERN =
-  /(\$[\d,]+(?:\.\d{2})?|\b\d+(?:\.\d+)?\s?(?:dB\(A\)|dB|W|kW|°F|°C|quarts?|qt|litres?|liters?|cups?|bottles?|minutes?|mins?|seconds?|hours?|inches|inch|cm|mm|kg|lbs?|oz|ml)\b|\b\d+-quart\b|\b\d+-cup\b)/g;
+const STAT_UNITS =
+  "dB\\(A\\)|dB|kW|W|°F|°C|quarts?|qt|litres?|liters?|cups?|bottles?|minutes?|mins?|seconds?|hours?|inches|inch|cm|mm|kg|lbs?|oz|ml|amps?";
+// Ranges first ("1,700-1,750W", "$50-$100") so a range chips as one whole
+// stat — never half a number (Saahil screenshot 2026-12-29). The lookbehind
+// stops a chip starting mid-number after a comma or hyphen.
+const STAT_PATTERN = new RegExp(
+  "(\\$[\\d,]+(?:\\.\\d{2})?\\s?[-–]\\s?\\$?[\\d,]+(?:\\.\\d{2})?" +
+    "|(?<![\\d,])\\d[\\d,]*(?:\\.\\d+)?\\s?[-–]\\s?\\d[\\d,]*(?:\\.\\d+)?\\s?(?:" + STAT_UNITS + ")\\b" +
+    "|\\$[\\d,]+(?:\\.\\d{2})?" +
+    "|(?<![\\d,])\\d+(?:\\.\\d+)?\\s?(?:" + STAT_UNITS + ")\\b" +
+    "|\\b\\d+(?:\\.\\d+)?-(?:quart|cup|amp|inch)\\b)",
+  "g",
+);
 
 function highlightStats(text: string) {
   const parts = text.split(STAT_PATTERN);
@@ -82,6 +93,73 @@ function highlightStats(text: string) {
     ) : (
       part
     ),
+  );
+}
+
+/* Readability (Saahil 2026-12-29): no wall-of-text paragraphs. Long copy is
+   split on sentence boundaries into 2-3 sentence / ~75-word chunks at render
+   time — wording and meaning untouched. Decimals, abbreviations and model
+   numbers are protected so "5 inches (13 cm)" or "2.1-quart" never split. */
+const DOT = "\u0001";
+function splitSentences(text: string): string[] {
+  const protectedText = text
+    .replace(/(\d)\.(\d)/g, `$1${DOT}$2`)
+    .replace(/\b(e\.g|i\.e|vs|approx|Dr|Mr|Mrs|Ms|No|U\.S|U\.K|a\.m|p\.m)\./gi, (m) => m.replace(/\./g, DOT))
+    .replace(/\b([A-Z])\./g, `$1${DOT}`);
+  return protectedText
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9"“'(])/)
+    .map((sentence) => sentence.split(DOT).join(".").trim())
+    .filter(Boolean);
+}
+
+function chunkParagraph(text: string): string[] {
+  const sentences = splitSentences(text.trim());
+  if (sentences.length <= 1) return sentences.length ? sentences : [text.trim()];
+  const chunks: string[] = [];
+  let current: string[] = [];
+  let words = 0;
+  for (const sentence of sentences) {
+    const count = sentence.split(/\s+/).length;
+    if (current.length && (current.length >= 3 || words + count > 78)) {
+      chunks.push(current.join(" "));
+      current = [];
+      words = 0;
+    }
+    current.push(sentence);
+    words += count;
+  }
+  if (current.length) chunks.push(current.join(" "));
+  return chunks;
+}
+
+/** Chunked paragraphs; a safe semicolon list becomes bullets instead. */
+function ChunkedText({ text, leadLabel }: { text: string; leadLabel?: string }) {
+  const chunks = chunkParagraph(text);
+  return (
+    <>
+      {chunks.map((chunk, chunkIndex) => {
+        const segments = chunk.split(/;\s+/).map((part) => part.trim()).filter(Boolean);
+        const isList =
+          segments.length >= 3 &&
+          segments.every((part) => part.split(/\s+/).length <= 26) &&
+          !/[.!?]\s/.test(chunk.slice(0, chunk.indexOf(";")));
+        if (isList) {
+          return (
+            <ul className="key-bullets" key={chunkIndex}>
+              {segments.map((segment) => (
+                <li key={segment}>{highlightStats(segment.replace(/\.$/, ""))}</li>
+              ))}
+            </ul>
+          );
+        }
+        return (
+          <p key={chunkIndex}>
+            {chunkIndex === 0 && leadLabel && <strong className="lead-label">{leadLabel}: </strong>}
+            {highlightStats(chunk)}
+          </p>
+        );
+      })}
+    </>
   );
 }
 
@@ -95,31 +173,58 @@ function RichParagraph({ text }: { text: string }) {
     const skip = text.slice(skipAt).replace(/^who should skip it:\s*/i, "").trim();
     return (
       <>
-        {before && <p>{highlightStats(before)}</p>}
+        {before && <ChunkedText text={before} />}
         <div className="suits-skip-grid">
           <div className="suits-frame">
             <span className="frame-icon" aria-hidden="true">✓</span>
             <strong>Who it suits</strong>
-            <p>{highlightStats(suits)}</p>
+            <ChunkedText text={suits} />
           </div>
           <div className="skip-frame">
             <span className="frame-icon" aria-hidden="true">!</span>
             <strong>Who should skip it</strong>
-            <p>{highlightStats(skip)}</p>
+            <ChunkedText text={skip} />
           </div>
         </div>
       </>
     );
   }
   const label = text.match(/^([A-Z][^:.]{2,42}):\s+([\s\S]+)$/);
-  if (label) {
-    return (
-      <p>
-        <strong className="lead-label">{label[1]}:</strong> {highlightStats(label[2])}
-      </p>
-    );
+  if (label && !/^(https?|note|warning)$/i.test(label[1])) {
+    return <ChunkedText text={label[2]} leadLabel={label[1]} />;
   }
-  return <p>{highlightStats(text)}</p>;
+  return <ChunkedText text={text} />;
+}
+
+/* "Did you know?" pinned fact frames (Saahil 2026-12-29). Every fact is a
+   sentence lifted verbatim from this guide's own content — nothing invented.
+   Candidates are scored for a stat / mechanism / caution, spread across
+   sections, and capped at four per guide. */
+function factCandidates(paragraphs: string[]): string[] {
+  const scored: { sentence: string; score: number }[] = [];
+  for (const paragraph of paragraphs) {
+    for (const sentence of splitSentences(paragraph)) {
+      const words = sentence.split(/\s+/).length;
+      if (words < 11 || words > 40) continue;
+      if (/who it suits|who should skip|ASIN|commission|affiliate|confirm the|check the listing/i.test(sentence)) continue;
+      let score = 0;
+      if (/\d/.test(sentence)) score += 3;
+      if (/because|actually|certified|manual|claim|never|always|instead|rather than|the reason/i.test(sentence)) score += 2;
+      if (/quiet|noise|heat|power|size|fit|clean|care|safety|price|budget/i.test(sentence)) score += 1;
+      if (score >= 3) scored.push({ sentence, score });
+    }
+  }
+  return scored.sort((a, b) => b.score - a.score).map((item) => item.sentence);
+}
+
+function DidYouKnowFrame({ fact }: { fact: string }) {
+  return (
+    <aside className="did-you-know-frame">
+      <span className="pin-dot" aria-hidden="true" />
+      <strong>Did you know?</strong>
+      <p>{highlightStats(fact)}</p>
+    </aside>
+  );
 }
 
 function WaveDivider() {
@@ -281,6 +386,32 @@ export default async function GuidePage({ params }: GuidePageProps) {
   const comparedCount = listing.length;
   const minutes = readMinutes(guide, comparedCount);
   const lead = guideLeadImage(guide);
+  const didYouKnowBySection = new Map<number, string>();
+  {
+    const explicit = (guide as { didYouKnow?: string[] }).didYouKnow ?? [];
+    const used = new Set<string>();
+    const sections = guide.contentSections ?? [];
+    const slots = sections.length
+      ? [...new Set([0, Math.floor(sections.length / 3), Math.floor((2 * sections.length) / 3), sections.length - 1])]
+      : [];
+    for (const slot of slots) {
+      const fromSection = factCandidates(sections[slot]?.paragraphs ?? []).find((fact) => !used.has(fact));
+      const fact = explicit.find((item) => !used.has(item)) ?? fromSection;
+      if (fact) { didYouKnowBySection.set(slot, fact); used.add(fact); }
+    }
+    if (didYouKnowBySection.size < 2) {
+      const fallback = factCandidates([
+        ...guide.intro,
+        ...guide.criteria.map((criterion) => criterion.body),
+        ...guide.decisionRules,
+        ...guide.mistakes,
+      ]).filter((fact) => !used.has(fact));
+      for (const slot of slots) {
+        if (didYouKnowBySection.size >= 2 || !fallback.length) break;
+        if (!didYouKnowBySection.has(slot)) didYouKnowBySection.set(slot, fallback.shift() as string);
+      }
+    }
+  }
   const related = guides
     .filter((candidate) => candidate.category === guide.category && candidate.slug !== guide.slug)
     .slice(0, 3);
@@ -628,6 +759,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
                   </div>
                 </div>
               )}
+              {didYouKnowBySection.has(sectionIndex) && (
+                <DidYouKnowFrame fact={didYouKnowBySection.get(sectionIndex) as string} />
+              )}
               {sectionIndex === 0 && guide.decisionRules[0] && (
                 <TipFrame title="Kitchen idea" body={guide.decisionRules[0]} />
               )}
@@ -674,7 +808,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {guide.criteria.map((criterion) => (
                 <article className="criterion-card" key={criterion.title}>
                   <h3>{criterion.title}</h3>
-                  <p>{highlightStats(criterion.body)}</p>
+                  <ChunkedText text={criterion.body} />
                 </article>
               ))}
             </div>
@@ -721,7 +855,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {guide.faqs.map((faq, index) => (
                 <details key={faq.question} open={index === 0}>
                   <summary>{faq.question}</summary>
-                  <p>{highlightStats(faq.answer)}</p>
+                  <RichParagraph text={faq.answer} />
                 </details>
               ))}
             </div>

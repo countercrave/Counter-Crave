@@ -3100,3 +3100,40 @@ table a:hover {
   border-radius: var(--radius-sm); padding: 10px 14px; line-height: 1.6; color: var(--ink);
 }
 .pick-watchout strong { color: #7c3a10; }
+
+
+/* Readability + Did-you-know pinned frames (Saahil 2026-12-29) */
+.article-prose p, .faq-list p, .criterion-card p { max-width: 72ch; line-height: 1.78; margin: 0 0 1.05em; }
+.editorial-section > h2 { margin-bottom: 20px; line-height: 1.12; }
+.section-prose { margin-block: 18px 24px; }
+.key-bullets { margin: 10px 0 20px; padding-left: 22px; max-width: 72ch; }
+.key-bullets li { line-height: 1.7; margin-bottom: 8px; color: var(--ink); }
+.key-bullets li::marker { color: var(--butter-deep); font-weight: 800; }
+.did-you-know-frame {
+  position: relative;
+  margin: 30px 6px;
+  padding: 24px 26px 14px;
+  background: #fff8e6;
+  border: 1.5px solid var(--butter);
+  border-radius: 6px 18px 6px 18px;
+  box-shadow: 0 10px 24px rgba(20,26,24,.14);
+  transform: rotate(-.6deg);
+  max-width: 640px;
+}
+.did-you-know-frame .pin-dot {
+  position: absolute; top: -11px; left: 50%; margin-left: -11px;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffe9a8, var(--butter-deep) 70%);
+  border: 2px solid var(--ink);
+  box-shadow: 0 3px 6px rgba(20,26,24,.3);
+}
+.did-you-know-frame strong {
+  display: block; color: #6b4e00; font-size: .85rem; font-weight: 800;
+  letter-spacing: .1em; text-transform: uppercase; margin-bottom: 6px;
+}
+.did-you-know-frame p { color: var(--ink); line-height: 1.7; margin: 0 0 10px; font-size: 1.02rem; }
+.suits-frame p, .skip-frame p { margin-bottom: 10px; }
+@media (max-width: 700px) {
+  .did-you-know-frame { transform: rotate(-.4deg); margin: 26px 2px; padding: 22px 18px 12px; }
+  .article-prose p, .faq-list p { line-height: 1.72; }
+}
