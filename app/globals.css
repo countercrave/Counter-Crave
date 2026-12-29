@@ -2964,3 +2964,17 @@ table a:hover {
 .brand-light small { color: rgba(255, 255, 255, 0.85); }
 .header-search-results a:hover span,
 .header-search-results a:focus-visible span { color: var(--paprika-deep); }
+
+/* Quick Answer verdict at readable body size (Saahil 2026-12-29:
+   "yeh itne bade font m kyu rakha ha" — the verdict h2 was
+   clamp(1.75rem, 4vw, 2.65rem) and filled the whole box).
+   Template-level, so every article gets the smaller size. */
+.verdict-box h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: normal;
+}
+@media (max-width: 600px) {
+  .verdict-box h2 { font-size: 1.05rem; line-height: 1.55; }
+}
