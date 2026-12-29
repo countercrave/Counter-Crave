@@ -1443,6 +1443,7 @@ export const kitchenGuideAdditions: Guide[] = [
   ],
   "contentType": "buying",
   "videoId": "F0AqxzjuJmA",
-  "videoTitle": "Top 3 Best Electric Kettles in the USA (2026): Budget, Tea & Pour-Over Picks"
+  "videoTitle": "Top 3 Best Electric Kettles in the USA (2026): Budget, Tea & Pour-Over Picks",
+  "videoUploadDate": "2026-12-27T12:00:00-05:00"
 },
 ];
