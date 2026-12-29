@@ -38,6 +38,7 @@ type BuyingGuideConfig = {
   picksIntro?: string;
   videoId?: string;
   videoTitle?: string;
+  didYouKnow?: string[];
   extraSections?: GuideContentSection[];
   criteria: GuideCriterion[];
   decisionRules: string[];
@@ -101,64 +102,350 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
     faqs: config.faqs,
     contentType: "buying",
     ...(config.videoId ? { videoId: config.videoId, videoTitle: config.videoTitle } : {}),
+    ...(config.didYouKnow?.length ? { didYouKnow: config.didYouKnow } : {}),
   };
 }
 
 export const smallApplianceGuideAdditions: Guide[] = [
   buyingGuide({
     slug: "best-small-rice-cooker",
-    title: "Best Small Rice Cooker: 19 Compact Models Compared",
+    title: "Best Small Rice Cookers for 2027: 3-Cup Picks for One or Two People",
     category: "rice-cookers",
-    eyebrow: "Compact rice-cooker guide",
-    description:
-      "Compare 19 small rice cookers by uncooked capacity, minimum batch, fuzzy-logic control, keep-warm behavior, pot care and the counter space they actually require.",
-    verdict: "The Toshiba 3-cup fuzzy-logic cooker is the best starting point for most one-to-three-person kitchens.",
-    verdictReason:
-      "Its three-cup uncooked capacity is small enough for everyday batches but more flexible than a one-button mini pot. Choose the Zojirushi Micom when control refinement and portability matter more than price, or the BLACK+DECKER when simple rice and steaming are the whole job.",
+    eyebrow: "Small-batch rice, sized honestly",
+    description: "The best small rice cooker for 2027 depends on uncooked capacity, minimum batch, and control style. Compare a 3-cup fuzzy-logic model, a premium Micom, and a simple cook-and-warm option for one or two people.",
+    updated: "December 29, 2026",
+    updatedIso: "2026-12-29",
+    readTime: "16 min read",
+    verdict: "Start with 3 cups uncooked and fuzzy logic",
+    verdictReason: "For most one-to-two-person kitchens, the Toshiba Mini is the sensible starting point: 3 cups uncooked, fuzzy logic, a 24-hour delay timer, automatic keep warm, and a steamer. Choose the Zojirushi Micom for multiple settings and tidy storage, or the BLACK+DECKER for simple cook-and-warm rice.",
     intro: [
-      "A small rice cooker should improve the batch you make most often, not merely occupy less counter space. The useful number is uncooked capacity and minimum reliable batch—not a vague serving claim. One cup of uncooked rice produces several cooked portions, so a three-cup cooker can already cover a small household and leftovers.",
-      "Control style changes the experience. Basic switch cookers are fast to understand and inexpensive, while micom or fuzzy-logic models adjust heat and timing when water ratio or grain type varies. The smarter model is worth paying for when you rotate among white rice, brown rice, mixed grains or porridge; it is unnecessary when the same white-rice batch appears every evening.",
-      "Pot shape, lid access and keep-warm quality matter after the cycle ends. Check whether the inner lid removes, whether condensation collects in an accessible area and whether replacement pots remain available. A compact cooker that is awkward to wash or dries rice during a long keep-warm period is not a good daily fit.",
+      "The best small rice cooker is not simply the smallest box on the shelf. It is the one whose uncooked capacity matches the batch you actually make most evenings, without wasting counter space or forcing leftovers you never wanted.",
+      "That distinction matters because rice expands as it cooks. A 3-cup cooker is measured in uncooked rice, yet it produces far more cooked rice than the number suggests, which is why this size suits one or two people so well. It also leaves headroom for steaming vegetables above the rice.",
+      "Control style is the second decision. A basic one-switch cooker is predictable, while fuzzy logic adjusts heat and timing as conditions change. Which suits you depends on how many grains you cook, not on which sounds smarter. A rice cooker for 1-2 people should disappear into the routine, not demand attention nightly.",
+      "This guide was refreshed on December 29, 2026, for shoppers planning into 2027. Every pick below is traced to catalog facts, and anything the catalog does not state is labelled as such rather than filled in with a guess.",
+      "One honesty note before the picks: we have not lab-tested these cookers. Minimum batch, wattage, dimensions, pot coating, and dishwasher safety are not stated in catalog for these models, so verify the listing or manual before ordering."
     ],
-    picksHeading: "Three small rice cookers for different budgets and routines",
+    picksHeading: "Our picks for small households",
+    picksIntro: "Each pick leads a different routine: flexible fuzzy logic, premium Micom control with tidy storage, or simple cook-and-warm. Read the watch-outs before ordering, especially the cup-measure warning on the value pick.",
     picks: [
-      { asin: "B091TW6ND5", award: "Best overall small rice cooker", reason: "Three-cup uncooked capacity, fuzzy logic, delay timing and automatic keep warm create a flexible compact package for one to three people.", watchout: "The feature set adds more controls and a higher price than a basic one-switch cooker." },
-      { asin: "B01EVHWNVG", award: "Best premium compact pick", reason: "The Zojirushi Micom combines a three-cup format with multiple settings, a carrying handle and retractable cord for tidy storage.", watchout: "Premium control is hard to justify if you make only occasional plain white rice." },
-      { asin: "B016Y8JSK4", award: "Best simple value pick", reason: "A direct cook-and-warm workflow plus a steaming basket suits buyers who want basic rice without a dense program panel.", watchout: "It offers less grain-specific control and adjustment than fuzzy-logic models." },
+      {
+        "asin": "B091TW6ND5",
+        "award": "Best overall small rice cooker for one to three people",
+        "reason": "The Toshiba Mini cooks 3 cups uncooked with fuzzy logic, and its listing positions it for 1-3 people with one-touch operation. A 24-hour delay timer, automatic keep warm, and an included steamer make it the most flexible compact package here.",
+        "watchout": "Exact menu list, minimum batch, wattage, dimensions, pot coating, and dishwasher safety are not stated in catalog — verify listing/manual. More controls also mean a learning curve a one-switch cooker avoids."
+      },
+      {
+        "asin": "B01EVHWNVG",
+        "award": "Best premium compact pick with tidy storage",
+        "reason": "The Zojirushi Micom is a 3-cup model with multiple settings for households that rotate grains and textures. A carrying handle and retractable cord make it unusually tidy to move, store, and keep on a small counter between uses.",
+        "watchout": "Exact settings, minimum batch, wattage, dimensions, pot coating, and dishwasher safety are not stated in catalog — verify listing/manual. Premium control is hard to justify for occasional plain white rice."
+      },
+      {
+        "asin": "B016Y8JSK4",
+        "award": "Best simple value pick for cook-and-warm basics",
+        "reason": "The BLACK+DECKER keeps things direct: a cook-and-warm workflow plus a steaming basket for vegetables alongside rice. If plain rice and simple steaming are the whole job, there is no dense program panel to learn or ignore.",
+        "watchout": "It is listed as 6-cup, which likely refers to cooked measure rather than uncooked — the catalog does not confirm, so verify listing/manual before comparing capacity. Minimum batch and pot details are also not stated."
+      }
     ],
-    formatTitle: "Choose capacity by uncooked rice—not by the word ‘mini’",
-    formatIntro: "Rice-cooker labels mix uncooked cups, cooked cups and servings. Compare the measurement printed in the manual and plan around your normal batch, including whether you want leftovers.",
+    formatTitle: "Capacity first: uncooked cups, not servings",
+    formatIntro: "Rice cooker labels mix uncooked cups, cooked cups, and servings, sometimes on the same shelf. Compare only uncooked capacity, then check the minimum batch, because a cooker too big for your smallest portion cooks unevenly.",
     formatBullets: [
-      "One- to two-cup mini cookers suit a solo portion but offer little room for meal prep.",
-      "Three cups uncooked is the most flexible compact size for one to three people.",
-      "Five- or six-cup models are no longer truly small for many counters, even when marketed as compact.",
-      "A fuzzy-logic model helps when grain type and water absorption change from meal to meal.",
-      "A one-switch cooker is the easier value choice for one repeatable rice-and-water routine.",
+      "3 cups uncooked is the flexible compact size: dinner for two, plus leftovers when you want them.",
+      "A 1- to 2-cup mini suits a solo portion but leaves little room for meal prep or guests.",
+      "Cooked-cup labels flatter capacity; a listed 6-cup model may hold far less uncooked rice.",
+      "Minimum batch matters as much as maximum: too little rice in a big pot can scorch or dry.",
+      "Fuzzy logic helps when grain type and water absorption change from meal to meal.",
+      "One-switch control is the easier value choice for one repeatable rice-and-water routine."
     ],
-    ownershipTitle: "Check the pot, lid and keep-warm routine before buying",
-    ownershipIntro: "The daily difference is often cleaning and holding quality rather than cooking speed. Check the exact manual for removable pieces and safe utensil use.",
+    ownershipTitle: "Owning a small rice cooker: pot, lid, and habits",
+    ownershipIntro: "Daily satisfaction usually comes from cleaning and holding quality, not cooking speed. A compact cooker that is awkward to wash, or dries rice on keep warm, quietly stops being used.",
     ownershipBullets: [
-      "Confirm whether the inner lid and steam vent detach for washing.",
-      "Use the included measuring cup because rice-cooker cups can differ from a US cup.",
-      "Protect a coated inner pot from metal utensils and abrasive pads.",
-      "Choose delay start only for ingredients the manufacturer permits to sit before cooking.",
-      "If rice stays on keep warm for hours, prioritize a model known for moisture control over extra menu buttons.",
+      "Use the included measuring cup; a rice cup is about 180 ml, not a US cup.",
+      "Check whether the inner lid and steam vent detach, since starch film builds there first.",
+      "Protect the inner pot from metal utensils and abrasive pads, whatever its coating.",
+      "Use delay start only for ingredients the manufacturer permits to sit before cooking.",
+      "Rinse rice to remove surface starch when you want separate, less sticky grains.",
+      "Confirm replacement pot availability before paying a premium for any compact model."
+    ],
+    extraSections: [
+      {
+        "id": "who-its-for-and-size",
+        "eyebrow": "Fit check",
+        "title": "Who a small rice cooker suits, and size by household",
+        "paragraphs": [
+          "Who it suits: solo cooks, couples, students, and small kitchens that eat rice several times a week and value leftovers. Who should skip it: households regularly feeding four or more, or anyone whose normal batch already fills a large pot.",
+          "Size by your ordinary Tuesday, not your biggest dinner. A 3-cup uncooked cooker covers one or two people comfortably and still stretches to a third portion or tomorrow's lunch, which is exactly why it anchors this guide.",
+          "Go smaller only if you truly cook single portions and never want leftovers. Go larger if rice anchors family meals, meal prep, or frequent guests, because back-to-back small batches erase the convenience you bought.",
+          "Couples on different schedules get a quieter benefit: one batch, held briefly on keep warm, covers two arrivals. That only works when the second person eats soon after, so plan holding time honestly rather than stretching it."
+        ],
+        "bullets": [
+          "One person, no leftovers: a mini can work; check minimum batch.",
+          "Two people most nights: 3 cups uncooked is the sweet spot.",
+          "Two people plus lunch leftovers: stay at 3 cups uncooked.",
+          "Three or more, often: compare larger models in our rice cooker roundup."
+        ],
+        "table": {
+          "caption": "Household size versus sensible uncooked capacity",
+          "columns": [
+            "Household",
+            "Uncooked capacity",
+            "Why"
+          ],
+          "rows": [
+            [
+              "1 person",
+              "1-3 cups",
+              "Single portions, or leftovers with a 3-cup model"
+            ],
+            [
+              "2 people",
+              "3 cups",
+              "Dinner plus a spare portion without a huge pot"
+            ],
+            [
+              "3 people or leftovers",
+              "3 cups minimum",
+              "Full batches; consider larger if this is nightly"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Top 10 rice cookers compared",
+            "href": "/guides/top-10-rice-cookers"
+          }
+        ]
+      },
+      {
+        "id": "rice-cup-math",
+        "eyebrow": "Measuring honestly",
+        "title": "The rice cup is not a US cup: 180 ml versus 237 ml",
+        "paragraphs": [
+          "Most rice cookers ship with their own measuring cup, and it is typically about 180 ml. A US measuring cup holds about 237 ml, so swapping one for the other adds roughly a third more rice than the recipe intends.",
+          "That single swap explains many complaints about mushy, overflowing, or undercooked rice. The water lines inside the pot assume the included cup, so measure rice with it and add water to the matching line.",
+          "Yield follows from the same math. Three uncooked rice cups typically produce about 6 cups of cooked rice, roughly double, though grain type and water ratio move the result. Treat that figure as approximate, not a promise.",
+          "Use the yield backwards when meal planning. If a recipe needs about 4 cups cooked, start near 2 rice cups uncooked, then adjust next time based on the grain you actually cooked and how firm you like it."
+        ],
+        "bullets": [
+          "Rice cup: typically about 180 ml, roughly 3/4 of a US cup.",
+          "US cup: about 237 ml; using one overfills the intended batch.",
+          "Water lines inside the pot assume the included rice cup.",
+          "3 cups uncooked yields about 6 cups cooked, approximately."
+        ]
+      },
+      {
+        "id": "fuzzy-vs-one-switch",
+        "eyebrow": "Control styles",
+        "title": "Fuzzy logic versus one-switch: what the extra control buys",
+        "paragraphs": [
+          "A one-switch cooker heats until the water is absorbed, then clicks to warm. Fuzzy logic instead monitors conditions and adjusts heat and timing during cooking, which helps when grain type, batch size, or water ratio varies.",
+          "Who it suits: cooks rotating white rice, brown rice, and mixed grains who want the machine to absorb small measuring errors. Who should skip it: anyone making the same plain white rice nightly, where one-switch simplicity wins.",
+          "Neither style fixes wrong measuring. Fuzzy logic forgives small variation; it cannot rescue a US cup of rice paired with water lines meant for a 180 ml rice cup, so measuring discipline still comes first.",
+          "Timers separate the styles further. The Toshiba Mini adds a 24-hour delay timer, so rice can finish when you walk in, while one-switch models generally start the moment you press the lever and need you present."
+        ],
+        "bullets": [
+          "One-switch: cheapest, simplest, best for one repeatable routine.",
+          "Fuzzy logic: adjusts heat and timing as conditions change.",
+          "Micom models add multiple settings for different grains and textures.",
+          "Exact menus per pick are not stated in catalog — verify listing/manual."
+        ],
+        "table": {
+          "caption": "Fuzzy logic compared with one-switch control",
+          "columns": [
+            "Control",
+            "How it cooks",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "One-switch",
+              "Heats, then clicks to warm",
+              "Same white-rice batch, lowest friction"
+            ],
+            [
+              "Fuzzy logic",
+              "Adjusts heat and timing",
+              "Varied grains, batches, and water ratios"
+            ],
+            [
+              "Micom, multiple settings",
+              "Programs per grain or texture",
+              "Frequent cooks who rotate grains often"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grains-beyond-white-rice",
+        "eyebrow": "Beyond white rice",
+        "title": "Brown rice, mixed grains, porridge, and oatmeal caution",
+        "paragraphs": [
+          "Brown and mixed grains absorb water more slowly than white rice, so they benefit most from fuzzy logic or dedicated settings. The Zojirushi Micom's multiple settings suit that rotation, though exact programs are not stated in catalog.",
+          "Porridge and oatmeal need extra caution. Foaming grains expand and can boil over in a small pot, so only attempt them when the manual gives a method, capacity limit, and water guidance for your exact model.",
+          "Steaming is the safer second job. The Toshiba Mini includes a steamer and the BLACK+DECKER a steaming basket, so vegetables can cook above the rice, provided pieces are cut evenly and the lid stays closed.",
+          "Quinoa and other small grains sit in between: many cookers handle them, but water ratios differ from rice and foaming varies. Check the manual for a stated method instead of borrowing white-rice lines and hoping for the best."
+        ],
+        "bullets": [
+          "Brown rice: slower absorption; dedicated settings help most here.",
+          "Mixed grains: expect texture variation; fuzzy logic forgives more.",
+          "Oatmeal and porridge: only with a manual-approved method and limits.",
+          "Steaming vegetables: even pieces, lid closed, check basket fit first."
+        ]
+      },
+      {
+        "id": "keep-warm-and-food-safety",
+        "eyebrow": "Holding safely",
+        "title": "Keep warm is a bridge, not storage",
+        "paragraphs": [
+          "Automatic keep warm, as on the Toshiba Mini, is designed to hold rice ready for a meal that is running late. It is not indefinite storage, and texture slowly dries and firms the longer rice sits warm.",
+          "Treat leftovers as perishable food. Refrigerate cooked rice promptly once the meal ends rather than leaving it warm for hours, and follow current USDA guidance or your manual for storage and reheating specifics.",
+          "The 24-hour delay timer needs the same judgement. Delay start suits ingredients the manufacturer permits to sit in water before cooking; perishable additions belong in the pot only when the manual explicitly allows them.",
+          "Reheating deserves the same care as holding. Chill leftovers in shallow portions so they cool evenly, then reheat until steaming throughout, adding a spoon of water if the grains have firmed up in the fridge."
+        ],
+        "bullets": [
+          "Keep warm bridges a late meal; it does not store rice safely forever.",
+          "Refrigerate leftovers promptly after eating; reheat thoroughly later.",
+          "Check USDA guidance or the manual for exact storage limits.",
+          "Delay timer: only ingredients the manufacturer permits to sit."
+        ],
+        "links": [
+          {
+            "label": "How we research guides",
+            "href": "/methodology"
+          },
+          {
+            "label": "Affiliate disclosure",
+            "href": "/disclosure"
+          }
+        ]
+      },
+      {
+        "id": "cleaning-and-pot-care",
+        "eyebrow": "Care routine",
+        "title": "Cleaning and pot care that keeps rice tasting clean",
+        "paragraphs": [
+          "Starch film is the enemy of good rice. It collects on the inner lid, steam vent, and pot rim, then flavours the next batch and can make lids seal poorly if it is allowed to harden.",
+          "Pot coating material and dishwasher safety are not stated in catalog for these picks, so verify the listing or manual. Until confirmed, hand washing with a soft sponge is the safer routine for any coated pot.",
+          "A two-minute routine after each use beats a monthly deep clean. Rinse while the pot is still warm, wipe the lid and vent, and let everything dry open so trapped moisture does not turn musty.",
+          "Once a month, check the parts you ignore: the cord, the hinge area, and any condensation collector your model may have. Whether those parts remove for washing is not stated in catalog, so follow the manual exactly."
+        ],
+        "bullets": [
+          "Wash the pot with a soft sponge; skip abrasive pads and metal tools.",
+          "Wipe inner lid, steam vent, and rim where starch film collects.",
+          "Dry parts open and unlatched to prevent musty odours.",
+          "Dishwasher safety is not stated in catalog — verify listing/manual."
+        ],
+        "steps": [
+          {
+            "title": "Rinse while warm",
+            "body": "Once serving is done and the cooker is unplugged and cool enough to handle, rinse the inner pot promptly so starch does not bake on."
+          },
+          {
+            "title": "Wash gently",
+            "body": "Use warm water, mild detergent, and a soft sponge on the pot, lid, and steamer or basket, avoiding abrasive pads entirely."
+          },
+          {
+            "title": "Clear the vent",
+            "body": "Wipe the steam vent and inner lid, checking for trapped grains or film that could block steam or spoil the seal."
+          },
+          {
+            "title": "Dry open",
+            "body": "Leave the lid open or parts separated until fully dry, then store the measuring cup inside so it never goes missing."
+          }
+        ]
+      }
     ],
     criteria: [
-      { title: "Minimum reliable batch", body: "A compact cooker should handle the smallest portion you actually make without scorching or producing an uneven layer." },
-      { title: "Uncooked capacity", body: "Compare the same unit across products; cooked-cup marketing can make two similar cookers look very different." },
-      { title: "Grain programs", body: "Brown rice, porridge and mixed grains benefit more from dedicated control than standard white rice." },
-      { title: "Keep-warm behavior", body: "Good holding matters when dinner timing moves; poor holding dries edges and changes texture." },
-      { title: "Cleaning access", body: "A removable inner lid, accessible steam vent and easy condensation path reduce odor and starch buildup." },
+      {
+        "title": "Uncooked capacity",
+        "body": "We compare uncooked cups only, because cooked-cup labels inflate size. Three cups uncooked is our compact benchmark; a listed 6-cup figure is flagged until the manual confirms which measure it uses."
+      },
+      {
+        "title": "Minimum reliable batch",
+        "body": "A small cooker must handle your smallest real portion without scorching or drying. Minimum batch is not stated in catalog for these picks, so verify the listing or manual before assuming single portions work."
+      },
+      {
+        "title": "Control style",
+        "body": "Fuzzy logic and Micom settings earn their place when grains and batches vary. One-switch control wins on simplicity and value when the same white-rice routine repeats every evening without change."
+      },
+      {
+        "title": "Keep warm and delay",
+        "body": "Automatic keep warm should bridge a late meal without drying rice quickly, and a 24-hour delay timer only helps for manufacturer-approved ingredients. Holding quality matters more than extra buttons."
+      },
+      {
+        "title": "Steaming and storage",
+        "body": "A steamer or steaming basket adds a genuine second job for vegetables. Carrying handles and retractable cords, as on the Zojirushi Micom, matter in kitchens where appliances move daily."
+      },
+      {
+        "title": "Verified facts only",
+        "body": "Wattage, dimensions, exact menus, pot coating, and dishwasher safety are labelled not stated in catalog where listings omit them. We would rather flag a gap than invent a specification."
+      }
     ],
-    decisionRules: ["Choose three cups uncooked for the broadest small-household fit.", "Choose fuzzy logic for mixed grains and variable batches.", "Choose one-switch control for lowest friction and cost.", "Prioritize a removable inner lid when rice is cooked frequently.", "Confirm replacement-pot availability before paying a premium."],
-    mistakes: ["Comparing cooked cups with uncooked cups.", "Buying too small for leftovers or meal prep.", "Using a household cup instead of the cooker cup.", "Scratching the inner pot with metal tools.", "Leaving the steam vent or inner lid unwashed."],
+    decisionRules: [
+      "Kitchen idea: cook a full 3-cup batch on Sunday, refrigerate portions promptly, and reheat through the week instead of running small batches nightly.",
+      "If one or two people eat rice most nights, choose 3 cups uncooked with fuzzy logic, as on the Toshiba Mini.",
+      "If you rotate brown rice, mixed grains, and textures, choose multiple settings, as on the Zojirushi Micom.",
+      "If plain rice and steamed vegetables are the whole job, choose simple cook-and-warm, as on the BLACK+DECKER.",
+      "If counter space is tight and the cooker moves daily, prioritise a carrying handle and retractable cord.",
+      "If a capacity claim does not say cooked or uncooked, verify the manual before comparing it with rivals.",
+      "If a specification you care about is not stated in catalog, verify the listing or manual before buying."
+    ],
+    mistakes: [
+      "Warning: comparing cooked cups against uncooked cups makes similar cookers look wildly different; always convert to uncooked capacity first.",
+      "Using a 237 ml US cup instead of the included 180 ml rice cup, then blaming the cooker for overflow.",
+      "Buying too small for leftovers, then cooking back-to-back batches that erase the convenience.",
+      "Leaving cooked rice on keep warm indefinitely instead of refrigerating leftovers promptly after the meal.",
+      "Trying oatmeal or porridge without a manual-approved method, inviting foam boil-over in a small pot.",
+      "Scratching the inner pot with metal utensils or abrasive pads before checking the coating guidance.",
+      "Skipping the inner lid and steam vent when washing, letting starch film flavour every later batch."
+    ],
     faqs: [
-      { question: "What size rice cooker is best for one person?", answer: "A one- to three-cup uncooked model works. Three cups is more flexible if you want leftovers, mixed grains or occasional extra portions." },
-      { question: "Is fuzzy logic worth it in a small cooker?", answer: "It is useful when you cook several grain types or your water ratio varies. A basic switch cooker remains sensible for consistent white-rice batches." },
-      { question: "How much cooked rice does three cups make?", answer: "Yield varies by grain and measuring system. Use the exact cooker manual, but three uncooked rice-cooker cups generally produce several cooked servings." },
-      { question: "Can a small rice cooker make oatmeal?", answer: "Only when the model instructions provide a suitable porridge or oatmeal method. Foaming grains need correct capacity and water guidance." },
-      { question: "Can I wash the inner pot in a dishwasher?", answer: "Follow the exact manual. Hand washing with a soft sponge is often the safer routine for preserving a nonstick coating." },
+      {
+        "question": "What size rice cooker is best for one person?",
+        "answer": "A 3-cup uncooked model like the Toshiba Mini or Zojirushi Micom is the flexible choice, covering single dinners plus leftovers. A smaller mini suits strict single portions, but minimum batch is not stated in catalog, so verify before assuming."
+      },
+      {
+        "question": "What size rice cooker is best for two people?",
+        "answer": "Three cups uncooked is the sweet spot for two people, with a spare portion for lunch or a third plate. It yields about 6 cups cooked, approximately, so most couples will rarely need a larger pot."
+      },
+      {
+        "question": "How much cooked rice do 3 cups make?",
+        "answer": "Typically about 6 cups cooked, roughly double the uncooked volume, though grain type and water ratio shift the result. Remember the 3 cups are 180 ml rice cups, not US cups, so measure with the included cup."
+      },
+      {
+        "question": "Is fuzzy logic worth it in a small rice cooker?",
+        "answer": "Yes, if you rotate grains or batch sizes, because fuzzy logic adjusts heat and timing as conditions change. If you make identical plain white rice nightly, a one-switch cooker does the job with less cost and complexity."
+      },
+      {
+        "question": "Can a small rice cooker make brown rice?",
+        "answer": "Brown rice absorbs water slowly, so fuzzy logic or dedicated settings help, as on the Toshiba Mini and Zojirushi Micom. Exact programs are not stated in catalog, so verify the listing or manual for your grain."
+      },
+      {
+        "question": "Can I make oatmeal in a small rice cooker?",
+        "answer": "Only when the manual provides a porridge or oatmeal method with capacity and water limits. Oats foam and expand, and a small pot boils over easily, so never improvise quantities in a cooker without guidance."
+      },
+      {
+        "question": "Can I steam vegetables while rice cooks?",
+        "answer": "Yes, where a steamer or basket is included: the Toshiba Mini has a steamer and the BLACK+DECKER a steaming basket. Cut pieces evenly, keep the lid closed, and expect firmer vegetables to need the full cycle."
+      },
+      {
+        "question": "How long can rice stay on keep warm?",
+        "answer": "Keep warm is a bridge to a late meal, not storage. Refrigerate leftovers promptly after eating, and check USDA guidance or your manual for exact limits rather than leaving rice warm for hours."
+      },
+      {
+        "question": "Can the inner pot go in the dishwasher?",
+        "answer": "Dishwasher safety and pot coating are not stated in catalog for these picks, so verify the listing or manual. Until confirmed, hand wash with a soft sponge to protect any coating from abrasion."
+      },
+      {
+        "question": "What if I lose the measuring cup?",
+        "answer": "Replace it with a 180 ml measure, about 3/4 of a US cup, and keep using the pot's water lines. A full 237 ml US cup adds roughly a third too much rice and skews every batch."
+      }
+    ],
+    didYouKnow: [
+      "A rice cooker cup is typically about 180 ml, while a US cup holds about 237 ml, so swapping them adds roughly a third more rice.",
+      "Three uncooked rice cups typically yield about 6 cups of cooked rice, roughly double, although grain type and water ratio move the result.",
+      "Fuzzy logic cookers adjust heat and timing during cooking in response to conditions, rather than simply heating until the water disappears.",
+      "Rinsing rice before cooking washes away loose surface starch, which is why rinsed grains cook up more separate and less sticky."
     ],
   }),
   buyingGuide({
@@ -343,46 +630,351 @@ export const smallApplianceGuideAdditions: Guide[] = [
   }),
   buyingGuide({
     slug: "best-grind-and-brew-coffee-maker",
-    title: "Best Grind-and-Brew Coffee Maker: 58 Machines Compared",
+    title: "Best Grind-and-Brew Coffee Makers for 2027: Burr, Blade, or Single-Cup?",
     category: "coffee-makers",
-    eyebrow: "Bean-to-brew coffee guide",
-    description:
-      "Compare 58 grind-and-brew coffee makers by grinder type, bean path, batch flexibility, bypass mode, carafe format and the cleaning needed between hopper and brew basket.",
-    verdict: "A burr-grinder drip system is the best starting format when fresh full-carafe coffee is the priority.",
-    verdictReason:
-      "The Gevi 10-cup burr model aligns grinding and carafe brewing in one machine. Cuisinart's DGB-450 is the more established blade-grinder comparison, while the DGB-30 serves buyers who want a freshly ground single cup instead of a full pot.",
+    eyebrow: "Bean-to-brew coffee, without the stale grounds",
+    description: "Find the best grind and brew coffee maker for 2027: a 10-cup burr carafe model, a programmable blade coffee maker with grinder, and a single serve grind and brew with 6 cup sizes. Burr vs blade, cleaning, clogging, and decaf explained.",
+    updated: "December 29, 2026",
+    updatedIso: "2026-12-29",
+    readTime: "16 min read",
+    verdict: "Choose the grinder first, then the pot size",
+    verdictReason: "For a shared morning pot, the Gevi 10-cup burr model is the strongest starting point in this guide. Choose the Cuisinart DGB-450NAS for a programmable glass-carafe routine with a grind-off option, or the Cuisinart DGB-30 for one freshly ground cup at a time.",
     intro: [
-      "A grind-and-brew machine saves counter space and removes the transfer from grinder to filter, but convenience depends on how easily coffee travels through the machine. Beans, grounds, oils and steam occupy different areas; a design that is difficult to brush out or dry can make stale flavor and clogs more likely.",
-      "Grinder type matters. Burr systems aim for more even particles and usually offer grind adjustment. Blade systems are simpler and can cost less but create a broader particle range. Neither design is useful if the grinder holds old grounds or the brew basket cannot be cleaned without disassembling half the machine.",
-      "Decide whether the household makes one cup, a half carafe or a full pot. Check whether grind amount tracks selected water volume, whether pre-ground coffee can bypass the grinder and whether oily beans are permitted. Thermal carafes preserve heat without a hot plate; glass carafes make volume visible and require active warming.",
+      "A coffee maker with grinder promises one simple upgrade: beans ground seconds before brewing. No separate grinder to store. No stale pre-ground coffee sitting open for weeks. When the bean path stays clean and dry, that promise is real.",
+      "The catch hides between the hopper and the brew basket. Grounds, coffee oils, and steam all travel through the same narrow chute. If old grounds collect there, fresh beans land on stale residue, and flavor and clogging problems follow.",
+      "That is why choosing the best grind and brew coffee maker for 2027 starts with two questions. First, burr or blade grinding? Second, a full 10-cup carafe or a single fresh cup? Brand names matter less than those two answers.",
+      "This guide compares a 10-cup burr carafe machine, a programmable 10-cup blade model with a glass carafe, and a single-serve burr machine with 6 cup sizes. Each suits a different household rhythm, which our methodology page explains how we screen.",
+      "One honesty note before the picks: we have not lab-tested these machines. Specs below come from catalog listings only. Where a detail is not stated in catalog, we say so plainly, so you can verify the listing or manual before ordering."
     ],
-    picksHeading: "Three Amazon grind-and-brew picks for carafes and single cups",
+    picksHeading: "Our picks: burr carafe, blade carafe, and single-cup",
+    picksIntro: "Read each award as a routine match, not a league table. Check the watch-outs closely, especially anything marked not stated in catalog, because hopper size, wattage, and dimensions decide real counter fit.",
     picks: [
-      { asin: "B0GCLCWD7W", award: "Best burr grind-and-brew starting point", reason: "The Gevi combines a built-in burr grinder with a 10-cup drip format for buyers focused on fresh carafe coffee.", watchout: "Integrated grinders need regular chute and hopper cleaning, and the newer model deserves careful warranty checking." },
-      { asin: "B08DCPFJP6", award: "Best familiar carafe alternative", reason: "Cuisinart's 10-cup DGB-450 combines automatic grinding, programmability, a glass carafe and a grind-off option.", watchout: "Its blade-grinder approach offers less grind uniformity and adjustment than a burr system." },
-      { asin: "B0FNXPWVD8", award: "Best grind-and-brew for one cup", reason: "The Cuisinart DGB-30 pairs a stainless burr mill with six cup sizes, strength control and an over-ice option.", watchout: "Single-serve convenience is a different workflow from filling a shared carafe." },
+      {
+        "asin": "B0GCLCWD7W",
+        "award": "Best burr grind-and-brew for a shared carafe",
+        "reason": "The Gevi combines a built-in burr grinder with a 10-cup drip format, so a full pot starts with freshly ground beans in one machine. Burr grinding generally gives a more even particle range than blade grinding, which supports steadier extraction.",
+        "watchout": "Carafe type, hopper size, wattage, dimensions, filter type, timer details, auto shut-off, and warranty length are not stated in catalog — verify listing/manual, including how the chute opens for cleaning."
+      },
+      {
+        "asin": "B08DCPFJP6",
+        "award": "Best programmable blade option with grind-off",
+        "reason": "The Cuisinart DGB-450NAS is a 10-cup programmable coffee maker with grinder, a glass carafe, and a grind-off option for pre-ground coffee. That bypass makes decaf nights and guest coffee easier without emptying beans from the hopper.",
+        "watchout": "Its blade grinder gives a broader particle range and less grind adjustment than burr systems. Hopper size, wattage, dimensions, filter type, and warranty length are not stated in catalog — verify listing/manual."
+      },
+      {
+        "asin": "B0FNXPWVD8",
+        "award": "Best single serve grind and brew for one person",
+        "reason": "The Cuisinart DGB-30 pairs a stainless burr mill with 6 cup sizes, strength control, and an over-ice option. It grinds for one fresh cup instead of a pot, so solo drinkers waste less coffee and skip stale carafe leftovers.",
+        "watchout": "It will not fill a shared carafe for guests. Hopper size, wattage, dimensions, filter type, timer details, auto shut-off, and warranty length are not stated in catalog — verify listing/manual."
+      }
     ],
-    formatTitle: "Separate grinder quality from brewing capacity",
-    formatIntro: "An integrated appliance still contains two systems. Compare the grinder and the brewer independently before deciding whether combining them is worth the maintenance tradeoff.",
-    formatBullets: ["Burr grinders emphasize particle consistency and adjustment.", "Blade grinders favor simplicity and lower entry cost.", "Carafe systems fit shared morning coffee and scheduled brewing.", "Single-cup systems reduce waste when only one person drinks at a time.", "A pre-ground bypass is useful for decaf or an occasional different coffee."],
-    ownershipTitle: "The hidden work is between the beans and the basket",
-    ownershipIntro: "Steam and coffee oils can collect in chutes and grinders. Easy access is more valuable than a long menu of strength labels.",
-    ownershipBullets: ["Empty or close the hopper before changing coffee when possible.", "Brush the grinder path according to the manual; never introduce water where it is prohibited.", "Dry the brew basket and adjacent chute areas before reassembly.", "Avoid beans the manufacturer identifies as too oily or flavored.", "Use the grind-off function correctly when brewing pre-ground coffee."],
+    formatTitle: "Burr, blade, carafe, or single-cup: the formats",
+    formatIntro: "A grind-and-brew machine is really two appliances sharing a housing. Judge the grinder and the brewer separately first. Then decide whether combining them helps your mornings or just combines the cleaning.",
+    formatBullets: [
+      "Burr grinders crush beans between two surfaces, aiming for a narrower, more even particle range.",
+      "Blade grinders chop with a spinning blade, simpler and often cheaper, with wider particle variation.",
+      "10-cup carafe models suit households drinking together or refilling through the morning.",
+      "Single-serve burr models suit one drinker who wants fresh grounds without a leftover pot.",
+      "A grind-off or bypass mode lets pre-ground decaf brew without disturbing hopper beans.",
+      "Programmable brewing helps scheduled mornings, but only if grinding noise will not wake the house."
+    ],
+    ownershipTitle: "Owning one: the chute decides whether you love it",
+    ownershipIntro: "Ownership is mostly dry-path housekeeping. Steam rises from the brew basket, oils coat the chute, and fine particles stick. A two-minute brush-out habit prevents most stale flavor and most clogs owners blame on the beans.",
+    ownershipBullets: [
+      "Brush the grinder chute and hopper area on the manual schedule, more often with darker roasts.",
+      "Keep water out of the grinder path unless the manual explicitly allows washing a part.",
+      "Let the brew basket and chute area dry fully before reassembling after cleaning.",
+      "Avoid oily or flavored beans if the manual warns against them; oils accelerate build-up.",
+      "Empty beans you will not use soon; a warm hopper beside steam is poor storage.",
+      "Descale the brewer side on schedule, especially with hard water, to protect flow and temperature."
+    ],
+    extraSections: [
+      {
+        "id": "who-it-suits",
+        "eyebrow": "Fit check",
+        "title": "Who a grind-and-brew machine suits, and who should skip it",
+        "paragraphs": [
+          "Who it suits: daily bean drinkers who want fresh grinding without a second appliance, households making a morning pot, and solo drinkers choosing single serve. Who should skip it: anyone unwilling to brush a chute, households switching beans constantly, and espresso drinkers needing fine, precise grinding.",
+          "Counter space cuts both ways here. One combined machine can replace a grinder plus brewer, yet hoppers add height under cabinets. Dimensions for all three picks are not stated in catalog, so measure your cabinet clearance and verify the listing before ordering.",
+          "Think about your second cup, not just your first. A 10-cup pot refills easily but sits and stales. A single fresh cup tastes best immediately, yet guests mean repeated cycles. Your honest refill pattern points to the right format quickly."
+        ],
+        "bullets": [
+          "Fresh beans daily, one appliance preferred: strong fit.",
+          "Shared morning pot: 10-cup carafe models lead.",
+          "One drinker, varied times: single serve leads.",
+          "Frequent bean switching: separate grinder is easier.",
+          "No cleaning patience: expect stale flavor and clogs."
+        ],
+        "links": [
+          {
+            "label": "Best drip coffee machine guide",
+            "href": "/guides/best-drip-coffee-machine"
+          },
+          {
+            "label": "Best small coffee maker guide",
+            "href": "/guides/best-small-coffee-maker"
+          }
+        ]
+      },
+      {
+        "id": "burr-vs-blade",
+        "eyebrow": "Grinder deep dive",
+        "title": "Burr vs blade: why particle range changes the cup",
+        "paragraphs": [
+          "Extraction is a race between particle sizes. Fine particles give up flavor fast and can turn bitter. Coarse chunks extract slowly and can taste sour or thin. A cup containing both extremes can taste bitter and weak at the same time.",
+          "Burr grinders narrow that spread by crushing beans through a set gap. The Gevi carafe model and the Cuisinart DGB-30 stainless burr mill follow this route. Blade grinding, as in the DGB-450NAS, chops longer for finer results, widening the spread.",
+          "Neither mechanism rescues stale beans or a dirty chute. Burr consistency simply gives brewing a fairer starting point. If you drink coffee black and notice flavor differences, burr grinding usually matters. With milk, sugar, and dark roasts, the gap shrinks.",
+          "Grind size still matters within each design. Too fine can slow drip flow and over-extract, leaving bitterness. Too coarse lets water rush through, leaving coffee thin. Small, single changes between pots teach you more than random dial spinning."
+        ],
+        "bullets": [
+          "Burr: narrower particle range, steadier extraction, usually more adjustment.",
+          "Blade: simpler mechanism, broader range, grind time controls fineness.",
+          "Very fine dust plus coarse chunks is the classic blade signature.",
+          "Dark, oily beans challenge both designs through faster build-up.",
+          "Clean paths matter as much as grinder type for flavor."
+        ],
+        "table": {
+          "caption": "Burr vs blade grinding in grind-and-brew machines",
+          "columns": [
+            "Factor",
+            "Burr grinder",
+            "Blade grinder"
+          ],
+          "rows": [
+            [
+              "Particle range",
+              "Narrower and more even",
+              "Broader, dust plus chunks"
+            ],
+            [
+              "Adjustment",
+              "Usually a set grind gap",
+              "Longer grinding means finer"
+            ],
+            [
+              "In this guide",
+              "Gevi 10-cup; Cuisinart DGB-30",
+              "Cuisinart DGB-450NAS 10-cup"
+            ],
+            [
+              "Best for",
+              "Black coffee, flavor focus",
+              "Simplicity, milk drinks, value"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "dose-and-small-batch",
+        "eyebrow": "Dose and ratio",
+        "title": "Dose, ratio, and making a half pot that still tastes right",
+        "paragraphs": [
+          "Good drip coffee lives near a simple ratio: roughly 1 part coffee to 15 to 17 parts water by weight. A 10-cup pot at full volume needs far more grounds than a half pot. Weak coffee usually means dose did not track water.",
+          "Check how each machine pairs grind amount with selected brew size. That coordination detail is not stated in catalog for our picks, so verify the listing or manual. Strength settings help, but they cannot fix a badly mismatched dose.",
+          "Small batches need extra care in a big basket. A thin, uneven grounds bed lets water channel through one spot, under-extracting the rest. If half pots are your daily reality, a smaller brewer or the single-serve DGB-30 may suit better.",
+          "Strength control helps at the margins, not as a rescue. The DGB-30 lists strength control among its catalog features, while carafe models vary. Verify exactly what each setting changes, because labels alone do not guarantee dose changes."
+        ],
+        "bullets": [
+          "Start near 1:15 to 1:17 coffee-to-water by weight.",
+          "Halve the water, halve the grounds; keep the ratio.",
+          "Verify grind amount tracks brew size before buying.",
+          "Thin beds in big baskets channel and taste weak.",
+          "Change dose first, grind setting second, one at a time."
+        ],
+        "links": [
+          {
+            "label": "Best budget coffee makers under $100",
+            "href": "/guides/best-budget-coffee-makers-under-100"
+          },
+          {
+            "label": "Best single serve coffee maker guide",
+            "href": "/guides/best-single-serve-coffee-maker"
+          }
+        ]
+      },
+      {
+        "id": "cleaning-chute-hopper",
+        "eyebrow": "Cleaning",
+        "title": "Cleaning the chute and hopper before clogging starts",
+        "paragraphs": [
+          "Clogging rarely arrives suddenly. Oils coat the chute, fine dust sticks to the oil, steam dampens the layer, and each brew adds more. One morning grounds stop reaching the basket evenly, and the pot tastes weak despite fresh beans.",
+          "The fix is boring and effective: dry brushing on a schedule. Exact access points differ by model and are not stated in catalog here, so follow your manual. Never introduce water into a grinder path the manual says to keep dry.",
+          "Bean choice changes cleaning frequency. Dark, shiny, oily beans leave more residue than dry medium roasts. Flavored beans add coatings that can linger in the path and perfume later pots. When in doubt, the manual bean guidance wins.",
+          "Watch for early warning signs between cleanings. Grounds piling unevenly in the basket, weaker pots, or stale smells from the hopper area all suggest retained residue. Catching build-up early keeps cleaning a brush job, not a rescue."
+        ],
+        "bullets": [
+          "Brush chute and hopper area before build-up hardens.",
+          "Keep the grinder path dry unless the manual allows washing.",
+          "Dry basket and chute parts fully before reassembly.",
+          "Oily and flavored beans mean more frequent cleaning.",
+          "Weak pots with fresh beans often mean a blocked path."
+        ],
+        "steps": [
+          {
+            "title": "Unplug and empty",
+            "body": "Switch off, unplug, and remove beans from the hopper if the manual allows, so loose grounds do not spill into the mechanism while you work."
+          },
+          {
+            "title": "Brush the dry path",
+            "body": "Open the chute access the manual describes and brush grounds from hopper outlet to brew basket, working gently around burrs or blade."
+          },
+          {
+            "title": "Clear the basket area",
+            "body": "Empty and rinse only parts the manual marks washable, then wipe steam residue from surrounding surfaces with a barely damp cloth."
+          },
+          {
+            "title": "Dry, reassemble, test",
+            "body": "Let every part dry completely, reassemble, and run a small grind-and-brew cycle to confirm grounds flow evenly into the basket."
+          }
+        ]
+      },
+      {
+        "id": "carafe-single-bypass",
+        "eyebrow": "Carafe vs single-cup",
+        "title": "Thermal vs glass carafes, single cups, and the decaf bypass",
+        "paragraphs": [
+          "Carafe material shapes the second hour of coffee. A thermal carafe holds heat passively without cooking the coffee. A glass carafe, like the DGB-450NAS uses, shows volume at a glance but relies on a warming plate that can stew coffee over time.",
+          "Gevi carafe type is not stated in catalog, so verify the listing if thermal versus glass matters to you. Do not assume either way from photos alone. The DGB-30 sidesteps the question entirely by brewing one cup, including an over-ice option.",
+          "Who it suits: a grind-off bypass suits mixed households, where one person drinks regular and another decaf at night. Who should skip it: households that never touch pre-ground coffee and would rather keep the bean path as simple as possible."
+        ],
+        "bullets": [
+          "Thermal carafe: passive heat, less stewing, volume hidden.",
+          "Glass carafe: visible volume, warming plate can overcook.",
+          "Single cup: freshest per serving, slower for guests.",
+          "Grind-off bypass: decaf without emptying the hopper.",
+          "Over-ice brewing: stronger coffee poured over ice."
+        ],
+        "links": [
+          {
+            "label": "Best 1-cup coffee brewers guide",
+            "href": "/guides/best-1-cup-coffee-brewers"
+          },
+          {
+            "label": "How we research guides",
+            "href": "/methodology"
+          }
+        ]
+      },
+      {
+        "id": "space-noise-safety-checklist",
+        "eyebrow": "Before you buy",
+        "title": "Counter space, grinding noise, safety, and your checklist",
+        "paragraphs": [
+          "Grinding is the loudest part of breakfast. A programmable 10-cup machine that grinds before dawn can wake light sleepers through walls. If mornings start at different times, single-cup grinding on demand, or grinding the night before, may keep peace better.",
+          "Safety basics still apply to a combined appliance. Keep the hopper and chute dry, unplug before cleaning, and never reach near burrs or a blade while plugged in. Auto shut-off details for our picks are not stated in catalog, so verify them.",
+          "Finally, decide whether all-in-one beats separate equipment for you. Combined machines save space and steps. Separate grinders and brewers upgrade and replace independently, and suit espresso ambitions better, as our home espresso guide shows. Neither answer is wrong; routines decide.",
+          "Budget for ownership, not just the machine. Beans, filters where required, descaler, and a small brush all belong in the real cost. Filter type for these picks is not stated in catalog, so confirm consumables before the first brew."
+        ],
+        "bullets": [
+          "Measure cabinet clearance; hoppers add serious height.",
+          "Dimensions are not stated in catalog — verify listings.",
+          "Dawn grinding noise can wake the whole household.",
+          "Unplug before cleaning near burrs or blade.",
+          "Verify auto shut-off and warranty length before ordering."
+        ],
+        "links": [
+          {
+            "label": "Best home espresso machines guide",
+            "href": "/guides/best-home-espresso-machines"
+          },
+          {
+            "label": "Affiliate disclosure",
+            "href": "/disclosure"
+          }
+        ]
+      }
+    ],
     criteria: [
-      { title: "Grinder mechanism", body: "Burr and blade systems create different consistency, noise, cost and cleaning expectations." },
-      { title: "Dose coordination", body: "The machine should pair selected water volume with an understandable amount of ground coffee." },
-      { title: "Bypass option", body: "A pre-ground path supports decaf and alternate beans without emptying the main hopper." },
-      { title: "Carafe choice", body: "Thermal and glass carafes change heat retention, visibility and cleaning." },
-      { title: "Chute access", body: "Old grounds trapped between grinder and basket undermine the reason to grind fresh." },
+      {
+        "title": "Grinder mechanism",
+        "body": "Burr grinding narrows particle range for steadier extraction; blade grinding is simpler with wider variation. We label each pick honestly so flavor-focused buyers can choose burr with eyes open."
+      },
+      {
+        "title": "Brew format fit",
+        "body": "A 10-cup carafe and a single fresh cup solve opposite problems. We match format to household rhythm first, because the wrong size annoys daily regardless of grinder quality."
+      },
+      {
+        "title": "Bypass and programmability",
+        "body": "A grind-off option supports decaf and pre-ground coffee without emptying the hopper. Programmable brewing helps scheduled mornings, provided grinding noise and timer details suit your household."
+      },
+      {
+        "title": "Carafe and cup options",
+        "body": "Glass shows volume and uses warming heat; thermal holds heat passively. Single-serve models trade carafe convenience for 6 cup sizes, strength control, and over-ice flexibility in the DGB-30."
+      },
+      {
+        "title": "Cleaning access",
+        "body": "Chute and hopper access decide long-term flavor more than feature lists. Integrated paths collect oils, fines, and steam residue, so easy dry brushing is a genuine buying criterion."
+      },
+      {
+        "title": "Verified facts only",
+        "body": "Hopper size, wattage, dimensions, filter type, timer details, auto shut-off, warranty length, and Gevi carafe type are not stated in catalog where listings omit them, never invented here."
+      }
     ],
-    decisionRules: ["Choose burr grinding when consistency matters.", "Choose a carafe model for several back-to-back cups.", "Choose single serve when waste reduction matters most.", "Require a bypass if decaf is used regularly.", "Prioritize grinder-path access over extra presets."],
-    mistakes: ["Treating every integrated grinder as equal.", "Leaving beans in a humid hopper for long periods.", "Ignoring retained grounds in the chute.", "Selecting a full-carafe machine for one daily cup.", "Using oily beans against manufacturer guidance."],
+    decisionRules: [
+      "Kitchen idea: grind a small extra spoonful on Sunday, seal it airtight, and keep it for a silent early Monday cup when the grinder would wake everyone.",
+      "If two or more people drink together most mornings, choose a 10-cup carafe model and keep the chute brushed weekly.",
+      "If black-coffee flavor matters most, choose burr grinding, either the Gevi carafe model or the single-serve DGB-30.",
+      "If decaf or pre-ground coffee is regular, require a grind-off bypass like the DGB-450NAS offers before buying.",
+      "If only one person drinks, at unpredictable times, choose single serve with 6 cup sizes over a stale pot.",
+      "If cabinet clearance is tight, verify dimensions on the listing first; hopper height is the usual surprise.",
+      "If a specification you care about is not stated in catalog, verify the listing or manual before ordering."
+    ],
+    mistakes: [
+      "Warning: never wash the grinder chute with water unless the manual explicitly allows it; moisture plus grounds creates the clog you were trying to prevent.",
+      "Storing beans in the hopper for weeks beside rising steam, then blaming the grinder for stale flavor.",
+      "Using oily or flavored beans against manual guidance, accelerating chute build-up and lingering flavors.",
+      "Buying a 10-cup carafe machine for one daily cup, then drinking stewed leftovers or wasting coffee.",
+      "Brewing a half pot with a full-pot dose, or the reverse, then calling the machine weak or bitter.",
+      "Ignoring retained grounds in the chute until flow blocks and fresh beans brew through stale residue.",
+      "Assuming thermal carafe, auto shut-off, or warranty details that are not stated in catalog for your pick."
+    ],
     faqs: [
-      { question: "Is grind-and-brew better than separate machines?", answer: "It is more convenient and compact, while separate equipment usually offers easier upgrades and independent replacement." },
-      { question: "Is a burr grinder worth it?", answer: "It generally offers more even grinding and adjustment than a blade system, especially when coffee quality matters more than lowest cost." },
-      { question: "Can I use pre-ground coffee?", answer: "Only when the exact model has a grind-off or bypass mode. Follow the basket and dose instructions." },
-      { question: "Why does the grinder chute clog?", answer: "Coffee oils, fine particles and moisture can build up. Use approved beans and clean the dry path as instructed." },
-      { question: "Should I choose thermal or glass?", answer: "Choose thermal for passive heat retention and glass for visibility and a hot-plate workflow." },
+      {
+        "question": "Is a burr grinder worth it over blade?",
+        "answer": "For black coffee, usually yes. Burr grinding gives a narrower particle range, so extraction is steadier and cups taste less bitter and sour at once. With milk, sugar, and dark roasts, blade grinding bothers many drinkers far less."
+      },
+      {
+        "question": "Can I use pre-ground coffee in a grind-and-brew machine?",
+        "answer": "Only if the model has a grind-off or bypass mode. The Cuisinart DGB-450NAS includes a grind-off option in its catalog listing. For the other picks here, bypass details are not stated in catalog, so verify the listing or manual."
+      },
+      {
+        "question": "Are oily or flavored beans safe in these machines?",
+        "answer": "Check your manual first, because many integrated grinders warn against oily or flavored beans. Oils and flavor coatings build up in the chute faster, raising clogging risk and lingering in later pots. Dry medium roasts are the safer default."
+      },
+      {
+        "question": "Why does my grind-and-brew chute keep clogging?",
+        "answer": "Oils coat the chute, fine particles stick, and steam dampens the layer until grounds stop flowing evenly. Brush the dry path on schedule, keep water out of the grinder, dry parts fully, and reconsider very oily beans."
+      },
+      {
+        "question": "How do I make decaf without emptying the hopper?",
+        "answer": "Use a grind-off bypass with pre-ground decaf, as the DGB-450NAS allows, following its basket and dose instructions. Without a bypass, you must empty regular beans first or brew decaf another way, which mixed households find tedious nightly."
+      },
+      {
+        "question": "How loud is grinding early in the morning?",
+        "answer": "Grinding is brief but sharp, and it carries through walls more than brewing sounds. Programmable dawn grinding can wake light sleepers. Grind the night before, brew on demand later, or choose single-cup grinding when noise matters."
+      },
+      {
+        "question": "How often should I clean the hopper and chute?",
+        "answer": "Follow the manual schedule as a minimum, and brush more often with dark, oily beans or daily carafe use. If pots taste stale or weak despite fresh beans, clean the dry path before changing beans or settings."
+      },
+      {
+        "question": "Can I brew a half pot in a 10-cup machine?",
+        "answer": "Yes, if dose halves with water to keep the ratio near 1:15 to 1:17. Verify how grind amount tracks brew size, since that detail is not stated in catalog here. Thin beds in big baskets can channel."
+      },
+      {
+        "question": "Thermal or glass carafe: which should I choose?",
+        "answer": "Thermal holds heat passively without stewing coffee on a warming plate. Glass, as on the DGB-450NAS, shows volume clearly but can overcook coffee left warming. Gevi carafe type is not stated in catalog, so verify its listing."
+      },
+      {
+        "question": "Grind-and-brew or separate grinder and brewer?",
+        "answer": "All-in-one saves counter space and steps, and suits one routine well. Separate equipment upgrades and replaces independently, switches beans easily, and suits espresso better. Choose combined for convenience, separate for flexibility and long-term tinkering."
+      }
+    ],
+    didYouKnow: [
+      "A 1:16 coffee-to-water ratio means about 60 grams of coffee for a litre of water, so halving the pot without halving the dose doubles strength.",
+      "Specialty coffee guidance often targets brewing water near 195-205°F, hot enough to extract flavor without the harshness boiling water can pull from grounds.",
+      "Ground coffee stales far faster than whole beans because grinding multiplies surface area exposed to oxygen, which is why grinding seconds before brewing matters.",
+      "Blade grinders can produce dust-fine particles and coarse chunks in one batch, while burr grinders crush beans through a set gap for a narrower range."
     ],
   }),
   buyingGuide({

@@ -75,6 +75,9 @@ export type Guide = {
   videoTitle?: string;
   /** Actual YouTube publish date (ISO 8601) for VideoObject schema. */
   videoUploadDate?: string;
+  /** Verified facts for the template's pinned "Did you know?" frames
+      (Saahil 2026-12-29). Max 4 render, spread across sections. */
+  didYouKnow?: string[];
 };
 
 const updated = "August 22, 2026";
