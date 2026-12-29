@@ -19,6 +19,7 @@ import {
   type SectionImage,
 } from "../../data/guide-helpers";
 import { getListing } from "../../data/catalog";
+import { guideIllustrations } from "../../data/guide-illustrations";
 import { DinnerPage } from "@/components/DinnerPage";
 import { RecipePage } from "@/components/RecipePage";
 import { recipeBySlug, recipes } from "@/content/recipes";
@@ -59,6 +60,124 @@ function SectionFigure({
       </div>
       {caption && <figcaption>{caption}</figcaption>}
     </figure>
+  );
+}
+
+
+/* ------------------------------------------------------------------ */
+/* Presentation frames (Saahil 2026-12-29): long plain paragraphs are   */
+/* broken into scannable frames — who-it-suits / who-should-skip boxes, */
+/* highlighted key stats, tip / warning / pull-quote frames, read-next  */
+/* internal-link cards and decorative wave dividers between sections.  */
+/* ------------------------------------------------------------------ */
+
+const STAT_PATTERN =
+  /(\$[\d,]+(?:\.\d{2})?|\b\d+(?:\.\d+)?\s?(?:dB\(A\)|dB|W|kW|°F|°C|quarts?|qt|litres?|liters?|cups?|bottles?|minutes?|mins?|seconds?|hours?|inches|inch|cm|mm|kg|lbs?|oz|ml)\b|\b\d+-quart\b|\b\d+-cup\b)/g;
+
+function highlightStats(text: string) {
+  const parts = text.split(STAT_PATTERN);
+  return parts.map((part, index) =>
+    index % 2 === 1 ? (
+      <mark className="stat-chip" key={index}>{part}</mark>
+    ) : (
+      part
+    ),
+  );
+}
+
+/** One paragraph, rendered rich: suits/skip split, lead label, stat chips. */
+function RichParagraph({ text }: { text: string }) {
+  const suitsAt = text.search(/who it suits:/i);
+  const skipAt = text.search(/who should skip it:/i);
+  if (suitsAt >= 0 && skipAt > suitsAt) {
+    const before = text.slice(0, suitsAt).trim();
+    const suits = text.slice(suitsAt, skipAt).replace(/^who it suits:\s*/i, "").trim();
+    const skip = text.slice(skipAt).replace(/^who should skip it:\s*/i, "").trim();
+    return (
+      <>
+        {before && <p>{highlightStats(before)}</p>}
+        <div className="suits-skip-grid">
+          <div className="suits-frame">
+            <span className="frame-icon" aria-hidden="true">✓</span>
+            <strong>Who it suits</strong>
+            <p>{highlightStats(suits)}</p>
+          </div>
+          <div className="skip-frame">
+            <span className="frame-icon" aria-hidden="true">!</span>
+            <strong>Who should skip it</strong>
+            <p>{highlightStats(skip)}</p>
+          </div>
+        </div>
+      </>
+    );
+  }
+  const label = text.match(/^([A-Z][^:.]{2,42}):\s+(.+)$/s);
+  if (label) {
+    return (
+      <p>
+        <strong className="lead-label">{label[1]}:</strong> {highlightStats(label[2])}
+      </p>
+    );
+  }
+  return <p>{highlightStats(text)}</p>;
+}
+
+function WaveDivider() {
+  return (
+    <div className="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 720 28" preserveAspectRatio="none" focusable="false">
+        <path d="M0 18 Q 60 4 120 16 T 240 16 T 360 16 T 480 16 T 600 16 T 720 16 L720 28 L0 28 Z" />
+        <circle cx="90" cy="8" r="3" />
+        <circle cx="360" cy="6" r="3" />
+        <circle cx="630" cy="8" r="3" />
+      </svg>
+    </div>
+  );
+}
+
+function TipFrame({ title, body }: { title: string; body: string }) {
+  return (
+    <aside className="idea-frame">
+      <span className="frame-icon idea-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path fill="currentColor" d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>
+      </span>
+      <div>
+        <strong>{title}</strong>
+        <p>{highlightStats(body)}</p>
+      </div>
+    </aside>
+  );
+}
+
+function WarningFrame({ body }: { body: string }) {
+  return (
+    <aside className="warning-frame">
+      <span className="frame-icon" aria-hidden="true">!</span>
+      <div>
+        <strong>Watch out</strong>
+        <p>{highlightStats(body)}</p>
+      </div>
+    </aside>
+  );
+}
+
+function PullQuote({ text }: { text: string }) {
+  return (
+    <blockquote className="pull-quote">
+      <span aria-hidden="true">“</span>
+      <p>{text}</p>
+    </blockquote>
+  );
+}
+
+function ReadNextCard({ href, eyebrow, title, body }: { href: string; eyebrow: string; title: string; body: string }) {
+  return (
+    <Link href={href} className="read-next-card">
+      <span className="read-next-eyebrow">{eyebrow}</span>
+      <strong>{title}</strong>
+      <p>{body}</p>
+      <span className="read-next-arrow" aria-hidden="true">Read next →</span>
+    </Link>
   );
 }
 
@@ -363,7 +482,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <section className="verdict-box" id="quick-answer">
             <span className="eyebrow">Quick answer</span>
             <h2>{guide.verdict}</h2>
-            <p>{guide.verdictReason}</p>
+            <p>{highlightStats(guide.verdictReason)}</p>
           </section>
 
           {picks.length > 0 && (
@@ -422,17 +541,39 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <SectionFigure image={nextSectionImage()} heading="Why these picks, and how to use them well" />
           </div>
 
+          {guideIllustrations[guide.slug] && (
+            <figure className="section-figure illustration-figure">
+              <div className="plate section-plate">
+                <Image
+                  src={guideIllustrations[guide.slug].src}
+                  alt={guideIllustrations[guide.slug].alt}
+                  fill
+                  sizes="(max-width: 800px) 100vw, 760px"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>{guideIllustrations[guide.slug].caption}</figcaption>
+            </figure>
+          )}
+
           <div className="article-prose article-intro-prose">
-            {guide.intro.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {guide.intro.map((paragraph) => <RichParagraph key={paragraph} text={paragraph} />)}
           </div>
 
-          {guide.contentSections?.map((section) => (
+          <ReadNextCard
+            href="/methodology"
+            eyebrow="How we choose"
+            title="How CounterCrave ranks these picks"
+            body="The method behind every guide: fit first, listing specs checked, no sponsored rankings and no invented test claims."
+          />
+
+          {guide.contentSections?.map((section, sectionIndex) => (
             <section className="editorial-section" id={section.id} key={section.id}>
               <span className="eyebrow">{section.eyebrow}</span>
               <h2>{section.title}</h2>
               <SectionFigure image={section.image ?? nextSectionImage()} heading={section.title} />
               <div className="article-prose section-prose">
-                {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                {section.paragraphs?.map((paragraph) => <RichParagraph key={paragraph} text={paragraph} />)}
               </div>
               {section.steps && (
                 <ol className="step-grid">
@@ -470,16 +611,33 @@ export default async function GuidePage({ params }: GuidePageProps) {
                 </div>
               )}
               {section.links && (
-                <p className="article-aside">
-                  Keep comparing:{" "}
-                  {section.links.map((link, linkIndex) => (
-                    <span key={link.href}>
-                      {linkIndex > 0 ? " · " : ""}
-                      <Link href={link.href}>{link.label}</Link>
-                    </span>
-                  ))}
-                </p>
+                <div className="keep-comparing-frame">
+                  <strong>Keep comparing</strong>
+                  <div className="keep-comparing-links">
+                    {section.links.map((link) => (
+                      <Link href={link.href} key={link.href}>{link.label} →</Link>
+                    ))}
+                  </div>
+                </div>
               )}
+              {sectionIndex === 0 && guide.decisionRules[0] && (
+                <TipFrame title="Kitchen idea" body={guide.decisionRules[0]} />
+              )}
+              {sectionIndex === 1 && related[0] && (
+                <ReadNextCard
+                  href={`/guides/${related[0].slug}`}
+                  eyebrow="Read next"
+                  title={related[0].title}
+                  body={related[0].description}
+                />
+              )}
+              {sectionIndex === 2 && guide.mistakes[0] && (
+                <WarningFrame body={guide.mistakes[0]} />
+              )}
+              {sectionIndex === 3 && guide.criteria[0] && (
+                <PullQuote text={`${guide.criteria[0].title} — ${guide.criteria[0].body}`} />
+              )}
+              <WaveDivider />
             </section>
           ))}
 
@@ -508,7 +666,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {guide.criteria.map((criterion) => (
                 <article className="criterion-card" key={criterion.title}>
                   <h3>{criterion.title}</h3>
-                  <p>{criterion.body}</p>
+                  <p>{highlightStats(criterion.body)}</p>
                 </article>
               ))}
             </div>
@@ -525,7 +683,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <h2>{isEditorial ? "Shortcuts to use while you cook or clean" : "Shortcuts to use once you have measured the space"}</h2>
             <SectionFigure image={nextSectionImage()} heading="Decision rules" />
             <ul className="decision-list">
-              {guide.decisionRules.map((rule) => <li key={rule}>{rule}</li>)}
+              {guide.decisionRules.map((rule) => <li key={rule}>{highlightStats(rule)}</li>)}
             </ul>
           </section>
 
@@ -534,9 +692,18 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <h2>{isEditorial ? "Small errors that change the result" : `What makes a good ${subject} the wrong purchase`}</h2>
             <SectionFigure image={nextSectionImage()} heading="Common mistakes to avoid" />
             <ul className="mistake-list">
-              {guide.mistakes.map((mistake) => <li key={mistake}>{mistake}</li>)}
+              {guide.mistakes.map((mistake) => <li key={mistake}>{highlightStats(mistake)}</li>)}
             </ul>
           </section>
+
+          {related[1] && (
+            <ReadNextCard
+              href={`/guides/${related[1].slug}`}
+              eyebrow="Still deciding?"
+              title={related[1].title}
+              body={related[1].description}
+            />
+          )}
 
           <section id="faq">
             <span className="eyebrow">Questions</span>
@@ -546,7 +713,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {guide.faqs.map((faq, index) => (
                 <details key={faq.question} open={index === 0}>
                   <summary>{faq.question}</summary>
-                  <p>{faq.answer}</p>
+                  <p>{highlightStats(faq.answer)}</p>
                 </details>
               ))}
             </div>
