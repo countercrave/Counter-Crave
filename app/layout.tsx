@@ -15,6 +15,13 @@ export const metadata: Metadata = {
     google: "TPJQ3AAhOE3MGPQ8eUaA5USsGJGeGnnqg3l5X3qQbe4",
     other: {
       "p:domain_verify": "fe7f21393a09739cfcc573a36b218824",
+      "yandex-verification": "b1779c9d0b90d4ad",
+      "naver-site-verification": "606a4ecae5315c7ca598f28bb5fd3e3b2ab618e6",
+    },
+  },
+  alternates: {
+    types: {
+      "application/rss+xml": [{ url: "/rss.xml", title: "CounterCrave Kitchen Guides" }],
     },
   },
   openGraph: {

@@ -6,6 +6,11 @@ import { recipes } from "@/content/recipes";
 
 const origin = process.env.NEXT_PUBLIC_SITE_URL || "https://countercrave.com";
 
+// Next's sitemap serializer does not XML-escape image URLs, so a raw "&" in an
+// Amazon image query string breaks the XML (Yandex/Bing parse error). Strip the
+// query string: the image path alone still serves the same photo.
+const xmlSafeImage = (src: string) => src.split("?")[0].replace(/&/g, "%26");
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const updated = new Date("2026-08-26T00:00:00Z");
   const homeUpdated = new Date("2026-12-29T00:00:00Z");
@@ -45,7 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: guide.updatedIso ? new Date(`${guide.updatedIso}T00:00:00Z`) : updated,
       changeFrequency: "monthly" as const,
       priority: 0.8,
-      images: [guideLeadImage(guide).src],
+      images: [xmlSafeImage(guideLeadImage(guide).src)],
     })),
     {
       url: `${origin}/guides/easy-30-minute-dinner-ideas`,
