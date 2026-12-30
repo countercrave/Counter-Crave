@@ -6,7 +6,8 @@ export type CategorySlug =
   | "vacuum-sealers"
   | "wine-coolers"
   | "pizza-ovens"
-  | "electric-kettles";
+  | "electric-kettles"
+  | "electric-griddles";
 
 export type CategoryFoundation = {
   heading: string;
@@ -34,7 +35,7 @@ export type Product = {
   id: string;
   asin: string;
   name: string;
-  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers";
+  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles";
   image: string;
   imageAlt: string;
   capacity: string;
@@ -346,6 +347,52 @@ export const categories: Category[] = [
     {
       "heading": "Scale is maintenance, not failure",
       "body": "Mineral deposits build in every kettle, faster in hard water. Regular descaling per the manual keeps shut-off, taste and heating speed where they should be."
+    }
+  ]
+},
+{
+  "slug": "electric-griddles",
+  "name": "Electric Griddles",
+  "shortName": "Electric griddles",
+  "eyebrow": "Family breakfast, one flat surface",
+  "description": "Choose an electric griddle by real cooking surface in square inches, the exact coating claim, and whether it fits your cabinet — not by the word XL on the box.",
+  "promise": "Match square inches to your pancake batch, not the label.",
+  "image": "https://www.gopresto.com/i/1698154734236/n/uploads/07061_Product_Page_Main%5B2%5D.jpg",
+  "imageAlt": "Presto 22-inch Electric Griddle 07061",
+  "featuredModel": "Presto 22-inch 07061",
+  "featuredAsin": "B005FYF3OY",
+  "lookFor": [
+    {
+      "title": "Cooking surface in square inches",
+      "body": "A 4-inch pancake needs roughly 25 square inches with flipping room. Multiply the stated inches yourself when a listing only says XL."
+    },
+    {
+      "title": "The exact coating claim",
+      "body": "PFAS-free, PFOA-free and plain nonstick are different claims. Repeat only what the maker states for that exact model."
+    },
+    {
+      "title": "Cleanup route",
+      "body": "Immersible, removable plates and dishwasher safe are three different things. Check which parts each claim actually covers."
+    }
+  ],
+  "avoid": "a huge XL label attached to a small, unmeasured cooking surface.",
+  "howToUse": "Start with family size and pancake count, then check coating wording, temperature markings and overall dimensions against your cabinet and counter.",
+  "foundation": [
+    {
+      "heading": "Square inches decide the batch",
+      "body": "Surface area turns directly into pancakes per round: about eight on 200 square inches, about ten on 253. Families of six or more feel that difference at the table, because the first batch cools while the last one cooks."
+    },
+    {
+      "heading": "Coating words are not interchangeable",
+      "body": "Ceramic, PFOA-free and PFAS-free describe different things, and some makers state none of them. The FDA notes PFAS in nonstick coatings are polymerized and migration into food was negligible in studies, so treat coating choice as preference and durability, not panic."
+    },
+    {
+      "heading": "Storage is a feature",
+      "body": "Overall width includes handles, trays and probes. Removable handles that let a 22-inch griddle fit an 18-inch cabinet will get it used more often than a slightly bigger surface that lives in a closet."
+    },
+    {
+      "heading": "Temperature markings beat maximums",
+      "body": "Pancakes want a steady 350 to 375 degrees Fahrenheit. A dial with real degree markings and a clear low end serves breakfast better than a huge maximum you rarely use."
     }
   ]
 },
@@ -1281,6 +1328,181 @@ export const products: Product[] = [
   "buyUrl": "https://www.amazon.com/dp/B07VJJJ764?tag=countercrav0a-20",
   "sourceUrl": "https://nofussdeal.com/county-line-kitchen-cold-brew-coffee-maker-review",
   "sourceName": "Listing specs via review"
+},
+{
+  "id": "presto-07061-22",
+  "asin": "B005FYF3OY",
+  "name": "Presto 22-inch Electric Griddle with Removable Handles 07061",
+  "category": "electric-griddles",
+  "image": "https://www.gopresto.com/i/1698154734236/n/uploads/07061_Product_Page_Main%5B2%5D.jpg",
+  "imageAlt": "Presto 22-inch Electric Griddle 07061 with removable handles",
+  "capacity": "~253 sq in (22 x 11.5 in)",
+  "power": "1500W",
+  "format": "Flat ceramic griddle, removable handles",
+  "bestFor": "Families of six to eight who cook pancakes in one or two rounds.",
+  "skipIf": "You want dishwasher cleanup or a maker-stated temperature range.",
+  "features": [
+    "Ceramic nonstick Presto states is made without PFAS",
+    "Removable handles fit an 18-inch cabinet per Presto",
+    "Fully immersible with heat control removed"
+  ],
+  "cons": [
+    "Temperature range not stated by maker — verify listing/manual",
+    "Hand wash only; Presto advises against dishwasher"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B005FYF3OY?tag=countercrav0a-20",
+  "sourceUrl": "https://www.gopresto.com/product/22-inch-electric-griddle-with-removable-randles-07061",
+  "sourceName": "Presto"
+},
+{
+  "id": "bella-12x22-evergood",
+  "asin": "B0CYJLHK1C",
+  "name": "bella 12 x 22 inch Electric Griddle with Warming Tray (EverGood)",
+  "category": "electric-griddles",
+  "image": "https://m.media-amazon.com/images/I/710QsqOA4uL.jpg",
+  "imageAlt": "bella 12 by 22 inch electric griddle with warming tray",
+  "capacity": "264 sq in (12 x 22 in)",
+  "power": "1500W",
+  "format": "Flat ceramic griddle with warming tray",
+  "bestFor": "Large families who want the biggest surface and warm holding.",
+  "skipIf": "You need a stated temperature range in degrees.",
+  "features": [
+    "EverGood ceramic bella states is made without PFAS/PFOA/PTFE",
+    "Warming tray for finished pancakes",
+    "Largest flat surface in this guide"
+  ],
+  "cons": [
+    "Temperature range not stated — verify listing/manual",
+    "No verified Dec 2026 price — check live price"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0CYJLHK1C?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0CYJLHK1C",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "chefman-xl-rj23",
+  "asin": "B0C4Z39TK9",
+  "name": "Chefman XL Electric Griddle RJ23-LG-V3",
+  "category": "electric-griddles",
+  "image": "https://chefman.com.mx/cdn/shop/files/RJ23-LG-V3-MX_IMAGE-1.jpg?v=1779734079&width=720",
+  "imageAlt": "Chefman XL Electric Griddle RJ23-LG-V3 10 by 20 inch",
+  "capacity": "200 sq in (10 x 20 in)",
+  "power": "1500W",
+  "format": "Flat griddle, immersible top",
+  "bestFor": "Budget buyers who want a clear 200–420°F stated range.",
+  "skipIf": "You specifically want a confirmed ceramic coating.",
+  "features": [
+    "Stated 200–420°F temperature range",
+    "Immersible top, listing states dishwasher safe",
+    "Slide-out drip tray"
+  ],
+  "cons": [
+    "Coating type not stated — verify listing/manual",
+    "Overall height listings conflict"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0C4Z39TK9?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0C4Z39TK9",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "blackdecker-gd2011b",
+  "asin": "B00CI51RS4",
+  "name": "BLACK+DECKER Family Size Electric Griddle GD2011B",
+  "category": "electric-griddles",
+  "image": "https://www.blackanddecker.com/cdn/shop/products/GD2011B_1-Primary.jpg?v=1663110030&width=640",
+  "imageAlt": "BLACK+DECKER Family Size Electric Griddle GD2011B",
+  "capacity": "20 x 11 in (200 sq in claimed)",
+  "power": "1500W per listing",
+  "format": "Flat nonstick griddle",
+  "bestFor": "Small families who want the lightest simple griddle.",
+  "skipIf": "You need a confirmed coating type or exact surface area.",
+  "features": [
+    "Warm to 400°F per maker",
+    "Removable dishwasher-safe grease cup and drip tray",
+    "Only 3.9 lb"
+  ],
+  "cons": [
+    "Surface math conflicts: 200 claimed vs 220 by dimensions",
+    "Coating type not stated — verify listing/manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B00CI51RS4?tag=countercrav0a-20",
+  "sourceUrl": "https://www.blackanddecker.com/products/gd2011b/family-size-electric-griddle",
+  "sourceName": "BLACK+DECKER"
+},
+{
+  "id": "hamilton-beach-38546",
+  "asin": "B0083I7TCI",
+  "name": "Hamilton Beach 3-in-1 Electric Indoor Grill + Griddle 38546",
+  "category": "electric-griddles",
+  "image": "https://hamiltonbeach.com/media/products/38546.jpg",
+  "imageAlt": "Hamilton Beach 3-in-1 Electric Indoor Grill and Griddle 38546",
+  "capacity": "180 sq in, reversible plates",
+  "power": "1400W",
+  "format": "Dual-zone grill/griddle, removable plates",
+  "bestFor": "Mixed breakfasts at two temperatures with dishwasher plates.",
+  "skipIf": "Pancake batch size is your top priority.",
+  "features": [
+    "Two independent zones to 425°F",
+    "Reversible grill/griddle plates, dishwasher safe",
+    "Snap in-out plates"
+  ],
+  "cons": [
+    "Smaller surface than flat XL griddles",
+    "Coating wording changed over time — confirm current listing"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0083I7TCI?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0083I7TCI",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "cuisinart-griddler-gr150",
+  "asin": "B008EYOPPU",
+  "name": "Cuisinart Griddler Deluxe GR-150",
+  "category": "electric-griddles",
+  "image": "https://d3gqasl9vmjfd8.cloudfront.net/8daed86d-5b0b-4c0c-b0aa-9572e1b8723d.jpg",
+  "imageAlt": "Cuisinart Griddler Deluxe GR-150 open flat",
+  "capacity": "240 sq in open, 120 sq in closed",
+  "power": "1800W",
+  "format": "Contact grill/griddle, removable plates",
+  "bestFor": "Buyers who want grill, press and griddle in one appliance.",
+  "skipIf": "Budget, weight or circuit capacity is tight.",
+  "features": [
+    "Dual zones warm–450°F plus 500°F SearBlast",
+    "Removable reversible dishwasher-safe plates",
+    "Opens flat to 240 sq in"
+  ],
+  "cons": [
+    "13.3 lb and $179.95 Dec 2026 check",
+    "ASIN may be older GR-150 — confirm GR-150NAS at checkout"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B008EYOPPU?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B008EYOPPU",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "greenpan-advanced-griddle",
+  "asin": "B0DBNBW8WN",
+  "name": "GreenPan Advanced 10.5 x 20 inch Electric Griddle with Warming Drawer",
+  "category": "electric-griddles",
+  "image": "https://cdn.shopify.com/s/files/1/0531/1217/6808/files/NCCC010348-001_2_540x.jpg?v=1756238626",
+  "imageAlt": "GreenPan Advanced electric griddle with warming drawer",
+  "capacity": "210 sq in (10.5 x 20 in)",
+  "power": "Not stated — verify listing/manual",
+  "format": "Flat ceramic griddle with warming drawer",
+  "bestFor": "Ceramic-first buyers who batch pancakes for a group.",
+  "skipIf": "You need stated temperature range and wattage.",
+  "features": [
+    "Ceramic coating GreenPan states is made without intentionally added PFAS",
+    "Removable warming drawer",
+    "210 sq in maker-stated surface"
+  ],
+  "cons": [
+    "Temperature range and wattage not stated",
+    "Maker vs Amazon dimensions conflict — measure larger set"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0DBNBW8WN?tag=countercrav0a-20",
+  "sourceUrl": "https://www.greenpan.us/products/advanced-griddle-with-warming-drawer-graphite",
+  "sourceName": "GreenPan"
 },
 ];
 

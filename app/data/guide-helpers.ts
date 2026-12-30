@@ -122,6 +122,7 @@ export const categoryNames: Record<Guide["category"], string> = {
   "wine-coolers": "Wine coolers",
   "pizza-ovens": "Pizza ovens",
   "electric-kettles": "Electric kettles",
+  "electric-griddles": "Electric griddles",
 };
 
 export const categorySubjects: Record<Guide["category"], string> = {
@@ -133,6 +134,7 @@ export const categorySubjects: Record<Guide["category"], string> = {
   "wine-coolers": "wine cooler",
   "pizza-ovens": "pizza oven",
   "electric-kettles": "electric kettle",
+  "electric-griddles": "electric griddle",
 };
 
 export function guideLabel(guide: Guide) {
