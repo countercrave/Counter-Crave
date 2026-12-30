@@ -57,6 +57,10 @@ const sectionCopy: Record<string, { title: string; description: string }> = {
     title: "Match the kettle to what you actually drink.",
     description: "Family-size glass, loose-leaf tea infuser, gooseneck pour-over and dial temperature-control kettles compared by capacity, presets and materials.",
   },
+  "electric-griddles": {
+    title: "Match square inches to your pancake batch.",
+    description: "Family-size flat griddles compared by real cooking surface, coating claims, removable plates and cabinet fit.",
+  },
 };
 
 export default function GuidesPage() {
