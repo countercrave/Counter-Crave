@@ -842,8 +842,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       "eyebrow": "Price checks",
       "id": "price-check-method",
       "image": {
-        "alt": "COSORI TurboBlaze 6-quart air fryer, the top pick verified under $100 in the 28  price check",
-        "caption": "Pictured: COSORI TurboBlaze 6-Qt — under $90 in the 28  Amazon US check; list price is above $100, so this pick depends on the sale holding.",
+        "alt": "COSORI TurboBlaze 6-quart air fryer, the top pick verified under $100 in the price check",
+        "caption": "Pictured: COSORI TurboBlaze 6-Qt — under $90 in the Amazon US check; list price is above $100, so this pick depends on the sale holding.",
         "src": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL800_.jpg"
       },
       "links": [
@@ -858,7 +858,7 @@ const sourceBackedBuyingGuides: Guide[] = [
       ],
       "paragraphs": [
         "Each pick below sits in the under-$100 class when it is on sale. That sale dependence is part of the recommendation. Air fryer pricing in the US is sale-driven: the COSORI TurboBlaze and the Ninja models in this guide all carry list prices above $100 and only enter this list when a promotion pulls them under the ceiling. A guide that prints a sale price as if it were permanent is quietly lying to you a month later, which is why competitor lists so often rank a $160 glass air fryer as an under-$100 pick.",
-        "So read every price here as a dated snapshot, not a promise. Before ordering, open the Amazon listing and confirm three things: the current price is still under $100, the exact model suffix matches the pick named here, and the seller and bundle are the standard retail offer rather than a marketplace variant with different contents. If the price has risen, the honest options are to wait for the next promotion — these models cycle on sale frequently — or to move to the next pick whose price still holds. Stretching to $119 for a model this guide ranked at $89 is how a budget quietly stops being a budget.",
+        "So read every price here as a budget class, not an exact figure, not a promise. Before ordering, open the Amazon listing and confirm three things: the current price is still under $100, the exact model suffix matches the pick named here, and the seller and bundle are the standard retail offer rather than a marketplace variant with different contents. If the price has risen, the honest options are to wait for the next promotion — these models cycle on sale frequently — or to move to the next pick whose price still holds. Stretching to $119 for a model this guide ranked at $89 is how a budget quietly stops being a budget.",
         "We also excluded models on price evidence, not on quality. The Ninja Crispi glass system is a good product that was under $160 in price checks, so it is out. The Philips 3000 Series dual-basket model was under $170, so it is out. The Instant Vortex Plus XL was above $119, so the XL is out even though its smaller siblings are in. Naming the exclusions matters because those are exactly the models stale lists keep recommending at prices nobody can pay anymore."
       ],
       "title": "How the under-$100 prices were checked, and when they expire"
@@ -1017,7 +1017,7 @@ const sourceBackedBuyingGuides: Guide[] = [
           ],
           [
             "COSORI Pro LE 5-Qt",
-            "under $90–under $100 (Dec checks)",
+            "under $90–under $100",
             "5 qt",
             "Nine functions in a mid-size basket; price volatile, verify first"
           ],
@@ -1047,7 +1047,7 @@ const sourceBackedBuyingGuides: Guide[] = [
       },
       "paragraphs": [
         "The Ninja Crispi glass system appears on under-$100 lists all over the web, and it should not: price checks put it at under $160 on Amazon. It is a genuinely appealing format — glass containers, easy washing, visible food — and our glass air fryer guide covers it properly. But recommending it here would break the only promise this page makes. If glass food contact matters more than the ceiling, buy it with open eyes from that guide; if the ceiling is real, it is out.",
-        "The same logic removed the Philips 3000 Series dual-basket model at under $170 in price checks, the Instant Vortex Plus XL above $119, and every dual-basket machine we checked, none of which held under $100 on check day. Dual baskets are a weekly-need feature, not a budget feature: two zones, two baskets to wash and a wide footprint cost money that this budget spends better on one good drawer. The Philips 3000 Series single-basket window model sat at under $100 on manufacturer listings, but we could not verify an Amazon US price at or under $100, so it stays on the watch list rather than in the ranking.",
+        "The same logic removed the Philips 3000 Series dual-basket model at under $170 in price checks, the Instant Vortex Plus XL above $119, and every dual-basket machine we checked, none of which held under $100 at its current price. Dual baskets are a weekly-need feature, not a budget feature: two zones, two baskets to wash and a wide footprint cost money that this budget spends better on one good drawer. The Philips 3000 Series single-basket window model sat at under $100 on manufacturer listings, but we could not verify an Amazon US price at or under $100, so it stays on the watch list rather than in the ranking.",
         "Exclusions are also a warning about variant names. Instant sells several Vortex Plus 6-quart variants at different prices on the same day, and a search result for the cheapest one does not make the XL cheap. COSORI and Ninja run the same playbook with suffixes. The discipline that protects your budget is boring and total: exact model, exact suffix, live price, then order."
       ],
       "title": "Popular models we excluded, and why"
@@ -1093,7 +1093,7 @@ const sourceBackedBuyingGuides: Guide[] = [
   ],
   "criteria": [
     {
-      "body": "Every pick was verified under $100 on Amazon US on a stated date. A model above the ceiling on check day is excluded, however good it is.",
+      "body": "Every pick was verified under $100 on Amazon US. A model above the ceiling at its current price is excluded, however good it is.",
       "title": "Hard ceiling, current price"
     },
     {
@@ -1173,7 +1173,7 @@ const sourceBackedBuyingGuides: Guide[] = [
   ],
   "introExtra": [
     "Prices move constantly. Amazon prices change constantly, sometimes within a day, so confirm the current price on Amazon before you order — and treat any pick that has risen above $100 as temporarily out of this guide, not as a reason to stretch. That discipline is the whole point of a hard-ceiling list: the ceiling only means something if we enforce it when prices move.",
-    "This page is deliberately different from our broader best budget air fryer guide. That guide judges value across the whole affordable field and prints no prices, because value there is about format and ownership. This guide answers the narrower, more common search — best air fryers under $100 — with a current price on every pick, a comparison table, and an excluded-models section showing the popular names that did not make the ceiling on check day. If you are still deciding what size or format you need, read the budget guide first; if the $100 ceiling is fixed, you are in the right place.",
+    "This page is deliberately different from our broader best budget air fryer guide. That guide judges value across the whole affordable field and prints no prices, because value there is about format and ownership. This guide answers the narrower, more common search — best air fryers under $100 — with a current price on every pick, a comparison table, and an excluded-models section showing the popular names that did not make the ceiling at its current price. If you are still deciding what size or format you need, read the budget guide first; if the $100 ceiling is fixed, you are in the right place.",
     "We have not lab-tested these models, and we will not pretend otherwise. The ranking comes from catalog-verified format facts, manufacturer-stated specifications, and the ownership trade-offs in our methodology: usable basket surface rather than headline quarts, temperature range and control clarity rather than preset counts, dishwasher-safe parts and replacement support rather than launch-day features. Where a specification is not stated in our catalog fields — wattage, dimensions or coating on some picks — it is labelled not stated, verify listing or manual, instead of being filled in from a similar model."
   ],
   "mistakes": [
