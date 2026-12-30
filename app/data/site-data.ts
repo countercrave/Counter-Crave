@@ -35,7 +35,7 @@ export type Product = {
   id: string;
   asin: string;
   name: string;
-  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles";
+  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles" | "rice-cookers";
   image: string;
   imageAlt: string;
   capacity: string;
