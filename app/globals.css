@@ -3137,3 +3137,119 @@ table a:hover {
   .did-you-know-frame { transform: rotate(-.4deg); margin: 26px 2px; padding: 22px 18px 12px; }
   .article-prose p, .faq-list p { line-height: 1.72; }
 }
+
+/* ------------------------------------------------------------------ guide sidebar
+   Sticky left navigation on guide pages (Saahil 2026-12-30). Replaces the
+   full-width jump bar that wrapped over the whole screen. Desktop: sticky
+   sidebar beside the article. Mobile: one compact bar, tap to open a panel
+   that never covers the full screen. */
+.guide-layout {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+  width: min(1280px, calc(100% - 40px));
+  margin-inline: auto;
+  padding-block: 48px 84px;
+}
+.guide-layout .article-shell { width: 100%; margin: 0; padding: 0; }
+.guide-layout .article-content { padding-top: 0; }
+.guide-sidebar {
+  position: sticky;
+  top: 24px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  background: var(--enamel-deep);
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 15px rgba(7, 51, 46, 0.16);
+  padding: 18px 14px;
+  scrollbar-width: thin;
+}
+.guide-sidebar-toggle {
+  display: none;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 0;
+  background: transparent;
+  color: var(--butter);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+.guide-sidebar-heading {
+  display: block;
+  color: var(--butter);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0 10px 10px;
+}
+.guide-sidebar nav { display: flex; flex-direction: column; gap: 2px; }
+.guide-sidebar a {
+  display: block;
+  border-left: 3px solid transparent;
+  border-radius: 8px;
+  padding: 7px 10px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: background 150ms ease, color 150ms ease;
+}
+.guide-sidebar a:hover,
+.guide-sidebar a:focus-visible {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  text-decoration: none;
+}
+.guide-sidebar a.is-active {
+  background: var(--butter);
+  border-left-color: #ffffff;
+  color: var(--enamel-deep);
+  font-weight: 700;
+}
+/* No sticky jump bar any more: anchors only need a small offset. */
+.guide-layout .article-content section,
+.guide-layout .article-content .verdict-box,
+.guide-layout .article-content .editorial-section,
+.guide-layout .article-wide { scroll-margin-top: 24px; }
+
+@media (max-width: 1024px) {
+  .guide-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    width: min(900px, calc(100% - 32px));
+    padding-block: 24px 64px;
+  }
+  .guide-sidebar {
+    top: 0;
+    z-index: 90;
+    max-height: none;
+    overflow: visible;
+    padding: 10px 14px;
+    border-radius: 12px;
+  }
+  .guide-sidebar-heading { display: none; }
+  .guide-sidebar-toggle { display: flex; min-height: 44px; }
+  .guide-sidebar nav { display: none; }
+  .guide-sidebar.is-open nav {
+    display: flex;
+    max-height: 60vh;
+    overflow-y: auto;
+    padding-block: 8px 6px;
+  }
+  .guide-sidebar a { padding: 10px; }
+}
+@media print {
+  .guide-sidebar { display: none !important; }
+  .guide-layout { display: block; width: 100%; padding: 0; }
+}

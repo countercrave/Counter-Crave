@@ -6,6 +6,7 @@ import { GuideCard } from "../../components/GuideCard";
 import { PickCard } from "../../components/PickCard";
 import { ProductCard } from "../../components/ProductCard";
 import { VideoFacade } from "../../components/VideoFacade";
+import { GuideSidebar } from "../../components/GuideSidebar";
 import { getGuide, guides } from "../../data/guide-data";
 import {
   categoryNames,
@@ -25,6 +26,16 @@ import { RecipePage } from "@/components/RecipePage";
 import { recipeBySlug, recipes } from "@/content/recipes";
 
 type GuidePageProps = { params: Promise<{ slug: string }> };
+/** Sidebar labels use the real section heading, shortened only when long. */
+function shortNavLabel(title: string): string {
+  const clean = title.trim();
+  if (clean.length <= 44) return clean;
+  const cut = clean.search(/[:;,—–-]/);
+  if (cut >= 18 && cut <= 44) return clean.slice(0, cut).trim();
+  const words = clean.slice(0, 43);
+  return `${words.slice(0, words.lastIndexOf(" "))}…`;
+}
+
 
 /**
  * One image per section, in its own container under the heading it explains
@@ -552,6 +563,24 @@ export default async function GuidePage({ params }: GuidePageProps) {
   };
   const schemas = [articleSchema, breadcrumbSchema, faqSchema, productListSchema, specialGuideSchema, videoSchema].filter(Boolean);
 
+  const sidebarItems = [
+    { id: "quick-answer", label: "Quick answer" },
+    ...(picks.length > 0 ? [{ id: "table-of-contents", label: "Contents" }] : []),
+    { id: "top-picks", label: "Top picks" },
+    ...(guide.videoId ? [{ id: "watch", label: "Watch" }] : []),
+    ...(guide.contentSections ?? []).map((section) => ({
+      id: section.id,
+      label: shortNavLabel(section.title),
+    })),
+    { id: "how-to-choose", label: isEditorial ? "Core principles" : "How to choose" },
+    { id: "decision-rules", label: "Decision rules" },
+    { id: "mistakes", label: "Mistakes" },
+    { id: "faq", label: "FAQ" },
+    ...(moreModels.length > 0
+      ? [{ id: "all-models", label: `All ${comparedCount} models` }]
+      : []),
+  ];
+
   return (
     <main id="main-content">
       {schemas.map((schema, index) => (
@@ -598,25 +627,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
         </div>
       </header>
 
-      <div className="article-jumpbar" aria-label="Article navigation">
-        <div className="shell article-jumpbar-inner">
-          <strong>Jump to</strong>
-          <nav>
-            <a href="#quick-answer">Quick answer</a>
-            {picks.length > 0 && <a href="#table-of-contents">Contents</a>}
-            <a href="#top-picks">Top picks</a>
-            {guide.videoId && <a href="#watch">Watch</a>}
-            {guide.contentSections?.map((section) => <a href={`#${section.id}`} key={section.id}>{section.eyebrow}</a>)}
-            <a href="#how-to-choose">{isEditorial ? "Core principles" : "How to choose"}</a>
-            <a href="#decision-rules">Decision rules</a>
-            <a href="#mistakes">Mistakes</a>
-            <a href="#faq">FAQ</a>
-            {moreModels.length > 0 && <a href="#all-models">All {comparedCount} models</a>}
-          </nav>
-        </div>
-      </div>
-
-      <div className="article-shell">
+      <div className="guide-layout">
+        <GuideSidebar items={sidebarItems} />
+        <div className="article-shell">
         <article className="article-content">
           <section className="verdict-box" id="quick-answer">
             <span className="eyebrow">Quick answer</span>
@@ -915,6 +928,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             </div>
           </section>
         </article>
+        </div>
       </div>
     </main>
   );
