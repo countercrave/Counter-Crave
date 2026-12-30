@@ -7,7 +7,8 @@ export type CategorySlug =
   | "wine-coolers"
   | "pizza-ovens"
   | "electric-kettles"
-  | "electric-griddles";
+  | "electric-griddles"
+  | "coffee-grinders";
 
 export type CategoryFoundation = {
   heading: string;
@@ -35,7 +36,7 @@ export type Product = {
   id: string;
   asin: string;
   name: string;
-  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles" | "rice-cookers";
+  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles" | "rice-cookers" | "coffee-grinders";
   image: string;
   imageAlt: string;
   capacity: string;
@@ -396,6 +397,52 @@ export const categories: Category[] = [
     }
   ]
 },
+{
+  "slug": "coffee-grinders",
+  "name": "Coffee Grinders",
+  "shortName": "Coffee grinders",
+  "eyebrow": "Fresh grounds, honest mechanism",
+  "description": "Burr and blade coffee grinders compared by mechanism, settings range, capacity and cleaning route \u2014 with blade models labelled as blade, never dressed up as burr.",
+  "promise": "Choose the mechanism before the setting count.",
+  "image": "https://m.media-amazon.com/images/I/31YWIXsWX9L._AC_SL1500_.jpg",
+  "imageAlt": "SHARDOR CG204B conical burr coffee grinder",
+  "featuredModel": "SHARDOR CG204B",
+  "featuredAsin": "B0CFKY5ZQX",
+  "lookFor": [
+    {
+      "title": "Burr or blade",
+      "body": "Burrs crush beans through a fixed gap for even particles; blades chop by time and always mix dust with chunks. Decide this first."
+    },
+    {
+      "title": "Settings range",
+      "body": "Espresso wants the fine end, drip the middle, press and cold brew the coarse end. Steps must land where your brewer lives."
+    },
+    {
+      "title": "Cleaning route",
+      "body": "Brush-out burrs, removable dishwasher-safe bowls and fixed wipe-clean chambers age very differently in daily use."
+    }
+  ],
+  "avoid": "a blade grinder marketed with burr language, or a setting count with no stated range.",
+  "howToUse": "Start with your brewer and batch size, choose burr or blade honestly, then compare settings range, hopper capacity, dosing controls and warranty.",
+  "foundation": [
+    {
+      "heading": "Mechanism decides the cup",
+      "body": "Even particles extract evenly. A burr grinder holds a fixed gap between two shaped surfaces, so grounds cluster around one size. A blade grinder chops whatever the spinning blade hits, mixing powder with chunks; the cup tastes sour and bitter at once. Blade models stay useful for spices and cold brew, but they are not a cheaper version of the same thing."
+    },
+    {
+      "heading": "Settings are a map, not a score",
+      "body": "What matters is whether the steps cover your brewers: fine for espresso, medium for drip and pour-over, coarse for French press and cold brew. Fifty-one small steps help when you switch methods; eighteen bigger steps serve a drip-only household perfectly well."
+    },
+    {
+      "heading": "Capacity is convenience, not freshness",
+      "body": "A big clear hopper under kitchen light stales beans faster than a sealed dark container. Size the hopper to a few days of coffee, top up from the bag, and treat cup selectors as timers rather than weighed doses."
+    },
+    {
+      "heading": "Cleaning and warranty decide ownership",
+      "body": "Old grounds and coffee oils flavour every fresh batch, so a weekly brush-out is part of owning any grinder. Budget burr sets are rarely sold as spares, which makes warranty length and maker-sold hoppers and bins worth checking before you buy."
+    }
+  ]
+}
 ];
 
 export const products: Product[] = [
@@ -1653,6 +1700,156 @@ export const products: Product[] = [
   "buyUrl": "https://www.amazon.com/dp/B016Y8JSC2?tag=countercrav0a-20",
   "sourceUrl": "https://blackanddeckerappliances.com/products/16-cup-rice-cooker-rc516x",
   "sourceName": "BLACK+DECKER"
+},
+{
+  "id": "shardor-cg204b",
+  "asin": "B0CFKY5ZQX",
+  "name": "SHARDOR CG204B Conical Burr Coffee Grinder, 51 Settings",
+  "category": "coffee-grinders",
+  "image": "https://m.media-amazon.com/images/I/31YWIXsWX9L._AC_SL1500_.jpg",
+  "imageAlt": "SHARDOR CG204B conical burr coffee grinder with touchscreen and bean hopper",
+  "capacity": "275 g bean hopper, 1-to-12 cup selection",
+  "power": "150W",
+  "format": "Electric conical burr, touchscreen, Precision Timer 2.0",
+  "bestFor": "Homes brewing several methods on a budget.",
+  "skipIf": "You want the fewest controls for drip only.",
+  "features": [
+    "51 settings, 40 mm stainless conical burr",
+    "Timer 1-60 seconds in 0.1-second increments",
+    "Anti-static design, 2-year guarantee"
+  ],
+  "cons": [
+    "Stepped adjustment limits espresso fine-tuning",
+    "Mostly plastic body at this tier"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0CFKY5ZQX?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0CFKY5ZQX",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "cuisinart-dbm-8p1",
+  "asin": "B00018RRRK",
+  "name": "Cuisinart DBM-8P1 Supreme Grind Automatic Burr Mill",
+  "category": "coffee-grinders",
+  "image": "https://m.media-amazon.com/images/I/61DQ0VjZc4L._AC_SL1500_.jpg",
+  "imageAlt": "Cuisinart DBM-8P1 Supreme Grind automatic burr mill",
+  "capacity": "8 oz removable hopper, chamber for 32 cups",
+  "power": "Not stated \u2014 verify listing/manual",
+  "format": "Electric burr mill, 4-to-18 cup selector",
+  "bestFor": "Drip households brewing the same pot daily.",
+  "skipIf": "Espresso dialling or frequent setting changes.",
+  "features": [
+    "18 positions, ultra-fine to extra-coarse",
+    "Automatic stop cup selector",
+    "Limited 18-month warranty"
+  ],
+  "cons": [
+    "Flat burr per Cuisinart copy; secondary sources conflict",
+    "Burr size and wattage not stated \u2014 verify listing/manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B00018RRRK?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B00018RRRK",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "timemore-chestnut-c2",
+  "asin": "B0833SDN8M",
+  "name": "Timemore Chestnut C2 Manual Coffee Grinder",
+  "category": "coffee-grinders",
+  "image": "https://m.media-amazon.com/images/I/41GOUfpOsQL._AC_SL1500_.jpg",
+  "imageAlt": "Timemore Chestnut C2 manual coffee grinder with hand crank",
+  "capacity": "About 25 g beans",
+  "power": "Manual \u2014 no motor",
+  "format": "Hand-crank conical burr, click adjustment",
+  "bestFor": "One cup, travel and quiet mornings.",
+  "skipIf": "Grinding for a full pot every day.",
+  "features": [
+    "38 mm CNC stainless conical burr",
+    "About 36 click steps, sources vary",
+    "Aluminium body, roughly 430-465 g"
+  ],
+  "cons": [
+    "One generous cup per fill",
+    "Fine settings take real cranking time"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0833SDN8M?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0833SDN8M",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "hamilton-beach-80393",
+  "asin": "B0743STL26",
+  "name": "Hamilton Beach 80393 Custom Grind Blade Coffee Grinder",
+  "category": "coffee-grinders",
+  "image": "https://hamiltonbeach.com/media/products/80393-VPA-08.jpg",
+  "imageAlt": "Hamilton Beach 80393 Custom Grind blade coffee grinder",
+  "capacity": "Grinds for 4 to 14 cups",
+  "power": "150W",
+  "format": "Electric blade grinder \u2014 not burr, auto shutoff",
+  "bestFor": "Tightest budget with easy cleaning.",
+  "skipIf": "Pour-over or espresso evenness matters.",
+  "features": [
+    "5 coarse-to-fine time selections",
+    "Removable stainless bowl, dishwasher safe",
+    "Hands-free grinding with automatic shutoff"
+  ],
+  "cons": [
+    "Blade, not burr \u2014 wide particle spread",
+    "Settings control time, not particle size"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0743STL26?tag=countercrav0a-20",
+  "sourceUrl": "https://hamiltonbeach.com/custom-grind-coffee-grinder-black-80393",
+  "sourceName": "Hamilton Beach"
+},
+{
+  "id": "krups-f203",
+  "asin": "B00004SPEU",
+  "name": "KRUPS F203 Electric Coffee and Spice Blade Grinder",
+  "category": "coffee-grinders",
+  "image": "https://besmart-lb.com/wp-content/uploads/2026/12/Digital-KRUPS_F203_1510001991_H1-tif.jpg",
+  "imageAlt": "KRUPS F203 electric coffee and spice blade grinder",
+  "capacity": "3 oz / 85 g bowl, up to 12 cups per KRUPS",
+  "power": "200W",
+  "format": "Electric blade grinder \u2014 not burr, press-to-run lid",
+  "bestFor": "Compact coffee and spice grinding.",
+  "skipIf": "Daily filter coffee with burr expectations.",
+  "features": [
+    "Stainless steel blades, lid-activated safety",
+    "Grinds beans, herbs, nuts and spices",
+    "Small footprint for tight counters"
+  ],
+  "cons": [
+    "No settings; fineness by run time only",
+    "Fixed chamber, brush and wipe to clean"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B00004SPEU?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B00004SPEU",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "shardor-cg203b",
+  "asin": "B0CYLCVQSH",
+  "name": "SHARDOR CG203B Conical Burr Coffee Grinder, 48 Settings",
+  "category": "coffee-grinders",
+  "image": "https://shardorlife.com/cdn/shop/files/UL-CG203-BKfeature_7.jpg?v=1756975510&width=1500",
+  "imageAlt": "SHARDOR CG203B 48-setting conical burr coffee grinder in black",
+  "capacity": "Hopper size not stated \u2014 verify listing/manual",
+  "power": "Not stated \u2014 verify listing/manual",
+  "format": "Electric conical burr, touchscreen, precision timer",
+  "bestFor": "Buyers preferring this SHARDOR layout.",
+  "skipIf": "You want stated hopper and burr specs.",
+  "features": [
+    "48 grind settings, conical burr",
+    "Precision timer to 40 seconds",
+    "Anti-static design, touchscreen"
+  ],
+  "cons": [
+    "Hopper and burr diameter not consistently stated",
+    "Compare current price against the CG204B"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0CYLCVQSH?tag=countercrav0a-20",
+  "sourceUrl": "https://shardorlife.com/products/coffee-burr-grinder-48-settings-black",
+  "sourceName": "SHARDOR"
 },
 ];
 

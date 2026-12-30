@@ -61,6 +61,10 @@ const sectionCopy: Record<string, { title: string; description: string }> = {
     title: "Match square inches to your pancake batch.",
     description: "Family-size flat griddles compared by real cooking surface, coating claims, removable plates and cabinet fit.",
   },
+  "coffee-grinders": {
+    title: "Choose the mechanism before the setting count.",
+    description: "Budget burr and blade grinders compared by settings range, capacity, dosing and cleaning — blade models labelled honestly.",
+  },
 };
 
 export default function GuidesPage() {
