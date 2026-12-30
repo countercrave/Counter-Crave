@@ -1504,6 +1504,156 @@ export const products: Product[] = [
   "sourceUrl": "https://www.greenpan.us/products/advanced-griddle-with-warming-drawer-graphite",
   "sourceName": "GreenPan"
 },
+{
+  "id": "aroma-arc-914sbd",
+  "asin": "B007WQ9YNO",
+  "name": "Aroma Digital Rice Cooker ARC-914SBD (4-Cup Uncooked / 8-Cup Cooked)",
+  "category": "rice-cookers",
+  "image": "https://www.aromaco.com/cdn/shop/files/ARC-914SBD-1.jpg?v=1789715499&width=800",
+  "imageAlt": "Aroma ARC-914SBD digital rice cooker stainless exterior",
+  "capacity": "4 cups uncooked / 8 cups cooked (2 qt)",
+  "power": "350W",
+  "format": "Digital presets, delay timer, steam tray",
+  "bestFor": "Small families who rotate white and brown rice.",
+  "skipIf": "You want one switch and no menus.",
+  "features": [
+    "White, brown, steam and Flash Rice presets",
+    "15-hour delay timer, auto keep warm",
+    "Ceramic-coated inner pot, steam tray included"
+  ],
+  "cons": [
+    "No fuzzy logic \u2014 ratio discipline matters",
+    "Weight listings conflict (4.2\u20134.9 lb)"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B007WQ9YNO?tag=countercrav0a-20",
+  "sourceUrl": "https://www.aromaco.com/products/digital-rice-grain-multicooker-arc-914sbd",
+  "sourceName": "Aroma"
+},
+{
+  "id": "blackdecker-rc506",
+  "asin": "B016Y8JSK4",
+  "name": "BLACK+DECKER 6-Cup Rice Cooker RC506 with Steaming Basket",
+  "category": "rice-cookers",
+  "image": "https://cdn.shopify.com/s/files/1/0613/0266/9421/files/RC506_Hero.jpg?v=1765319558",
+  "imageAlt": "BLACK+DECKER RC506 6-cup rice cooker with steaming basket",
+  "capacity": "3 cups uncooked / 6 cups cooked",
+  "power": "300W",
+  "format": "One-touch switch, steamer basket, glass lid",
+  "bestFor": "Couples who want simple cook-and-warm rice.",
+  "skipIf": "You cook brown rice often and want a preset.",
+  "features": [
+    "PFAS-free nonstick ceramic coating per maker",
+    "Dishwasher-safe bowl and glass lid",
+    "2-year limited warranty"
+  ],
+  "cons": [
+    "No delay timer or grain presets",
+    "Maker dimension/weight listings conflict"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B016Y8JSK4?tag=countercrav0a-20",
+  "sourceUrl": "https://blackanddeckerappliances.com/products/6-cup-rice-cooker-rc506x",
+  "sourceName": "BLACK+DECKER"
+},
+{
+  "id": "aroma-arc-743-1ng",
+  "asin": "B0055FSN3Q",
+  "name": "Aroma 6-Cup (Cooked) Rice Cooker ARC-743-1NG",
+  "category": "rice-cookers",
+  "image": "https://www.aromaco.com/cdn/shop/files/ARC-743-1NGB-1-1_b879c42c-acfe-4659-aa43-eb9b7d2b0b82.jpg?v=1789715542&width=800",
+  "imageAlt": "Aroma ARC-743-1NG 6-cup cooked rice cooker glass lid",
+  "capacity": "3 cups uncooked / 6 cups cooked (1.5 qt)",
+  "power": "350W per maker (300W some listings)",
+  "format": "One-touch switch, glass lid, steam tray",
+  "bestFor": "Small households who like watching the boil.",
+  "skipIf": "Your color variant prices above rivals.",
+  "features": [
+    "Ceramic-coated inner pot",
+    "Tempered glass lid, steam tray included",
+    "2\u20136 cups cooked range"
+  ],
+  "cons": [
+    "Variant pricing uneven at retail",
+    "Wattage listings conflict"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0055FSN3Q?tag=countercrav0a-20",
+  "sourceUrl": "https://www.aromaco.com/products/rice-grain-cooker-arc-743-1ngr",
+  "sourceName": "Aroma"
+},
+{
+  "id": "elite-gourmet-erc006ss",
+  "asin": "B0BT61CVHM",
+  "name": "Elite Gourmet ERC006SS 6-Cup Rice Cooker, Stainless Steel Inner Pot",
+  "category": "rice-cookers",
+  "image": "https://images.thdstatic.com/productImages/0bef4ace-a6f1-45c9-8d85-6adcfd4b871c/svn/stainless-steel-elite-gourmet-rice-cookers-erc006ss-64_1000.jpg",
+  "imageAlt": "Elite Gourmet ERC006SS rice cooker stainless steel inner pot",
+  "capacity": "3 cups uncooked / 6 cups cooked",
+  "power": "Not stated \u2014 verify listing/manual",
+  "format": "One-touch switch, stainless pot, glass lid",
+  "bestFor": "Coating-free households.",
+  "skipIf": "Easy release matters more than coating worries.",
+  "features": [
+    "304 stainless steel inner pot, no coating",
+    "Cool-touch handles, tempered glass lid",
+    "Measuring cup and spatula included"
+  ],
+  "cons": [
+    "No steamer basket included",
+    "Stainless sticks more; soak to clean"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0BT61CVHM?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0BT61CVHM",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "dash-mini-drcm200",
+  "asin": "B0FT46M9XR",
+  "name": "Dash Mini Rice Cooker DRCM200 (2-Cup Cooked)",
+  "category": "rice-cookers",
+  "image": "https://bydash.com/cdn/shop/files/A__DRCM200_MiniRiceCooker_2024_1.jpg?v=1732039756&width=800",
+  "imageAlt": "Dash Mini Rice Cooker DRCM200 compact 2-cup cooked",
+  "capacity": "About 1 cup uncooked / 2 cups cooked",
+  "power": "200W",
+  "format": "One-touch mini, removable pot, glass lid",
+  "bestFor": "One person, dorms and tiny counters.",
+  "skipIf": "Two people eat rice nightly.",
+  "features": [
+    "Compact 6.3 x 6.5 x 8.5 in, 2.4 lb",
+    "Keep warm function, removable pot",
+    "1-year warranty, 2nd year on registration"
+  ],
+  "cons": [
+    "Pot contains PTFE per Dash",
+    "Too small for guests or meal prep"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0FT46M9XR?tag=countercrav0a-20",
+  "sourceUrl": "https://bydash.com/products/mini-rice-cooker",
+  "sourceName": "Dash"
+},
+{
+  "id": "blackdecker-rc516",
+  "asin": "B016Y8JSC2",
+  "name": "BLACK+DECKER 16-Cup Rice Cooker RC516",
+  "category": "rice-cookers",
+  "image": "https://cdn.shopify.com/s/files/1/0613/0266/9421/files/RC516_Hero.jpg?v=1765319557",
+  "imageAlt": "BLACK+DECKER RC516 16-cup rice cooker family size",
+  "capacity": "8 cups uncooked / 16 cups cooked",
+  "power": "500W",
+  "format": "One-touch switch, steamer basket, glass lid",
+  "bestFor": "Big families and weekly meal prep.",
+  "skipIf": "Small nightly batches for one or two.",
+  "features": [
+    "PFAS-free nonstick ceramic coating per maker",
+    "Dishwasher-safe bowl and glass lid",
+    "2-year limited warranty"
+  ],
+  "cons": [
+    "Minimum batch 3 cups cooked per maker",
+    "11.5 x 11.5 in footprint"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B016Y8JSC2?tag=countercrav0a-20",
+  "sourceUrl": "https://blackanddeckerappliances.com/products/16-cup-rice-cooker-rc516x",
+  "sourceName": "BLACK+DECKER"
+},
 ];
 
 export const getCategory = (slug: string) =>
