@@ -501,9 +501,26 @@ export default async function GuidePage({ params }: GuidePageProps) {
       }
     }
   }
-  const related = guides
-    .filter((candidate) => candidate.category === guide.category && candidate.slug !== guide.slug)
-    .slice(0, 3);
+  // Hand-picked internal links (2026-12-30): the cold brew guide is new and
+  // not yet discovered, so the two closest coffee guides link to it from
+  // their related cards instead of relying on category order alone.
+  const relatedOverrides: Record<string, string[]> = {
+    "best-budget-coffee-makers-under-100": ["best-cold-brew-coffee-makers"],
+    "best-1-cup-coffee-brewers": ["best-cold-brew-coffee-makers"],
+  };
+  const overrideSlugs = relatedOverrides[guide.slug] ?? [];
+  const related = [
+    ...overrideSlugs.flatMap((slug) => {
+      const match = guides.find((candidate) => candidate.slug === slug);
+      return match ? [match] : [];
+    }),
+    ...guides.filter(
+      (candidate) =>
+        candidate.category === guide.category &&
+        candidate.slug !== guide.slug &&
+        !overrideSlugs.includes(candidate.slug),
+    ),
+  ].slice(0, 3);
   // Section figures draw distinct photos from the guide's own pool, in page
   // order, so no section repeats another section's image while the pool lasts.
   const imagePool = sectionImagePool(guide);
