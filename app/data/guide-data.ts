@@ -4273,6 +4273,26 @@ const guideVideos: Record<string, { videoId: string; videoTitle: string; videoUp
     videoTitle: "Watch: Top 3 Best Toaster Oven Air Fryer Combos (2027)",
     videoUploadDate: "2026-12-30T12:00:00-05:00",
   },
+  "best-air-fryer-for-one-person": {
+    videoId: "6J4HEM_cTbg",
+    videoTitle: "Watch: Best Air Fryer for One Person (2027)",
+    videoUploadDate: "2027-01-01T21:00:00-05:00",
+  },
+  "best-glass-air-fryer": {
+    videoId: "z1Q_OqMwjMA",
+    videoTitle: "Watch: Best Glass Air Fryers (2027)",
+    videoUploadDate: "2027-01-02T12:00:00-05:00",
+  },
+  "best-portable-blenders-for-smoothies": {
+    videoId: "JPZfVs6QZk4",
+    videoTitle: "Watch: Best Portable Blenders for Smoothies (2027)",
+    videoUploadDate: "2027-01-02T17:00:00-05:00",
+  },
+  "best-blender-food-processor-combo": {
+    videoId: "PlvStKnwJqk",
+    videoTitle: "Watch: Top 3 Best Food Processors (2027)",
+    videoUploadDate: "2027-01-03T12:00:00-05:00",
+  },
 };
 
 function withVideo(guide: Guide): Guide {
