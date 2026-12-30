@@ -960,14 +960,14 @@ export const kitchenGuideAdditions: Guide[] = [
   "description": "Compare 7 electric kettles for US kitchens in 2027: family-size glass, loose-leaf tea infuser, budget and premium gooseneck, and dial temperature-control models, with honest specs and care tips.",
   "image": "https://cosori.com/cdn/shop/files/V1_COSORI_CGK-G119TI-KUS_Black_US_LP0A2_6e8b9279-83fe-4209-93af-2fd28ccce528.jpg?v=1791974377&width=800",
   "imageAlt": "COSORI electric kettle with removable tea infuser and temperature presets",
-  "updated": "December 28, 2026",
+  "updated": "current 28, 2026",
   "updatedIso": "2026-12-28",
   "readTime": "24 min read",
   "verdict": "The COSORI tea-infuser kettle is the most complete pick for tea drinkers; the Mueller M99S is the simple family boiler, and gooseneck buyers should start with the COSORI CO108-NK.",
-  "verdictReason": "Match the kettle to your drink: loose-leaf tea wants an infuser and presets, pour-over wants a gooseneck spout and hold, and a household that only boils wants capacity and 1500W speed. Specs checked 28 December 2026; confirm the exact model and live price on Amazon before ordering.",
+  "verdictReason": "Match the kettle to your drink: loose-leaf tea wants an infuser and presets, pour-over wants a gooseneck spout and hold, and a household that only boils wants capacity and 1500W speed. Specs checked; confirm the exact model and live price on Amazon before ordering.",
   "intro": [
     "If you only boil water for black tea, instant coffee, oatmeal or noodles, a simple, large, fast kettle is enough — the Mueller Ultra Kettle M99S (1.8L glass, 1500W) is our straightforward family-size pick. If you drink loose-leaf tea, the COSORI 1.7L kettle with a removable stainless tea infuser and six temperature presets is the most complete tea-first design here. If you make pour-over coffee, spout shape matters as much as temperature: the COSORI Gooseneck CO108-NK is the budget way in, the Bonavita BV382510V adds one-degree control and a live readout, and the Fellow Stagg EKG is the premium dial-and-hold option. For a stainless family kettle with labelled tea presets, look at the Cuisinart PerfecTemp CPK-17P1; for a large glass kettle where you set an exact temperature on a dial and watch it climb, look at the OXO Brew Adjustable Temperature Kettle 8716900.",
-    "There is no single \"best\" kettle for every kitchen. The right choice depends on three things: what you drink, how many cups you make at once, and whether water below boiling point matters to you. This guide explains those trade-offs honestly, using manufacturer and listing specifications checked on December 28, 2026. We have not lab-tested these kettles, and we do not claim hands-on testing anywhere in this article."
+    "There is no single \"best\" kettle for every kitchen. The right choice depends on three things: what you drink, how many cups you make at once, and whether water below boiling point matters to you. This guide explains those trade-offs honestly, using manufacturer and listing specifications checked on current 28, 2026. We have not lab-tested these kettles, and we do not claim hands-on testing anywhere in this article."
   ],
   "picks": [
     {
@@ -1023,7 +1023,7 @@ export const kitchenGuideAdditions: Guide[] = [
       "paragraphs": [
         "This is a research-based comparison, not a lab test. For each kettle we checked the exact model name and ASIN, then verified capacity, wattage, materials, temperature control, keep-warm or hold behaviour, and safety features against manufacturer pages, manuals, or the Amazon listing text. Where sources disagreed — and they do, for example on the Bonavita's wattage and the OXO's lowest temperature setting — we say so in the pick notes instead of quietly picking the nicer number. Anything we could not verify is marked \"not stated — verify listing/manual.\"",
         "We weighted the things that change your daily routine: capacity matched to household size, temperature control that matches real drinks (green tea and pour-over coffee both suffer at a full boil), spout shape matched to how you pour, water-contact materials, auto shut-off and boil-dry protection, and how easy the kettle is to descale. We did not use star ratings to rank these kettles, and we do not claim any of them was \"tested\" by us. For how CounterCrave researches guides in general, see our methodology page.",
-        "A note on prices: kettle prices move constantly, so this guide mostly avoids hard prices. Where we mention one, it is a dated check from December 28, 2026, and the live Amazon price is the one that applies. On that date we observed the COSORI tea-infuser kettle at $49.99, the Cuisinart CPK-17P1 at $89.95 on Amazon (a US retailer listed it at $129.95 the same day), and COSORI's own store listed the CO108-NK gooseneck at $69.99. Treat all three as snapshots, not promises."
+        "A note on prices: kettle prices move constantly, so this guide mostly avoids hard prices. Where we mention one, it is a current check from current 28, 2026, and the live Amazon price is the one that applies. On that date we observed the COSORI tea-infuser kettle at under $50, the Cuisinart CPK-17P1 at under $90 on Amazon (a US retailer listed it at under $130 the same day), and COSORI's own store listed the CO108-NK gooseneck at under $70. Treat all three as snapshots, not promises."
       ],
       "image": {
         "src": "https://cosori.com/cdn/shop/files/V1_COSORI_CGK-G119TI-KUS_Black_US_LP0A2_6e8b9279-83fe-4209-93af-2fd28ccce528.jpg?v=1791974377&width=800",
@@ -1053,7 +1053,7 @@ export const kitchenGuideAdditions: Guide[] = [
         "All seven are US-voltage models (110–120V) with auto shut-off and boil-dry protection stated by the maker or listing, except where a pick note below says otherwise. Cord length is only stated for some models, so check the listing if your outlet is far from where the kettle will live."
       ],
       "table": {
-        "caption": "Seven electric kettles compared — specs checked 28 December 2026, confirm exact model on Amazon",
+        "caption": "Seven electric kettles compared — specs checked, confirm exact model on Amazon",
         "columns": [
           "Kettle",
           "Capacity",
@@ -1222,7 +1222,7 @@ export const kitchenGuideAdditions: Guide[] = [
         "For coffee specifically, pair the kettle with the right brewer: our guides to the best small coffee maker, best 1-cup coffee brewers and best drip coffee machine cover the machine side, while a gooseneck kettle covers manual pour-over."
       ],
       "table": {
-        "caption": "Seven electric kettles compared — specs checked 28 December 2026, confirm exact model on Amazon",
+        "caption": "Seven electric kettles compared — specs checked, confirm exact model on Amazon",
         "columns": [
           "Drink",
           "Suggested water temperature",

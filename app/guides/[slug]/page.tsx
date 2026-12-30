@@ -512,7 +512,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
         image: [lead.src],
         description: guide.description,
         author: authorSchema,
-        dateModified: "2026-08-22",
+        dateModified: guide.updatedIso ?? "2026-08-22",
         recipeYield: "2 side servings",
         prepTime: "PT20M",
         cookTime: "PT16M",

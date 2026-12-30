@@ -2303,7 +2303,7 @@ const coreGuides: Guide[] = [
     "description": "The best portable blenders for smoothies in 2027, compared on vessel size, detachable cups, charging and realistic frozen-fruit ability for the gym, office and travel.",
     "image": "https://m.media-amazon.com/images/I/71mq2bihOPL._AC_SL1500_.jpg",
     "imageAlt": "Ninja Blast BC151 portable blender with 18-oz vessel, our lightweight cordless smoothie pick",
-    "updated": "December 28, 2026",
+    "updated": "current 28, 2026",
     "updatedIso": "2026-12-28",
     "readTime": "15 min read",
     "verdict": "Choose the Ninja Blast Max for the most capable cordless cup, or the smaller Ninja Blast when weight and simplicity matter more.",
@@ -3286,7 +3286,7 @@ const coreGuides: Guide[] = [
     "description": "The best blender for protein shakes in 2027 depends on what joins the powder: compare personal cups, a cordless gym option and a family pitcher for frozen fruit, oats and nut butter.",
     "image": "https://m.media-amazon.com/images/I/51C0+LNgbpL._AC_SL1500_.jpg",
     "imageAlt": "nutribullet Ultra personal blender with cup, our best overall pick for daily protein shakes",
-    "updated": "December 28, 2026",
+    "updated": "current 28, 2026",
     "updatedIso": "2026-12-28",
     "readTime": "15 min read",
     "verdict": "The nutribullet Ultra is the best everyday protein-shake blender for most people in 2027.",
@@ -4208,7 +4208,7 @@ function withPublishedCounts(guide: Guide): Guide {
   if (!counts || counts.source === counts.published) return guide;
   const pattern = new RegExp(`\\b${counts.source}\\b`, "g");
   return {
-    ...guide,
+...guide,
     title: guide.title.replace(pattern, String(counts.published)),
     description: guide.description.replace(pattern, String(counts.published)),
     intro: guide.intro.map((paragraph) => paragraph.replace(pattern, String(counts.published))),
@@ -4218,7 +4218,7 @@ function withPublishedCounts(guide: Guide): Guide {
 /** Every guide's lead image is the Amazon photo of its first pick. */
 function withAmazonImage(guide: Guide): Guide {
   const lead = guideLeadImage(guide);
-  return { ...guide, image: lead.src, imageAlt: lead.alt };
+  return {...guide, image: lead.src, imageAlt: lead.alt };
 }
 
 /**
@@ -4298,15 +4298,15 @@ const guideVideos: Record<string, { videoId: string; videoTitle: string; videoUp
 function withVideo(guide: Guide): Guide {
   const video = guideVideos[guide.slug];
   if (!video || guide.videoId) return guide;
-  return { ...guide, videoId: video.videoId, videoTitle: video.videoTitle, videoUploadDate: video.videoUploadDate };
+  return {...guide, videoId: video.videoId, videoTitle: video.videoTitle, videoUploadDate: video.videoUploadDate };
 }
 
 export const guides: Guide[] = [
-  ...coreGuides,
-  ...airFryerGuideAdditions,
-  ...smallApplianceGuideAdditions,
-  ...kitchenGuideAdditions,
-  ...listicleGuides,
+ ...coreGuides,
+ ...airFryerGuideAdditions,
+ ...smallApplianceGuideAdditions,
+ ...kitchenGuideAdditions,
+ ...listicleGuides,
 ].map(withPublishedCounts).map(withAmazonImage).map(withVideo);
 
 export const getGuide = (slug: string) =>

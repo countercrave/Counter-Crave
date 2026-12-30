@@ -44,7 +44,7 @@ function buyingGuide(config: BuyingGuideConfig): Guide {
     readTime: "22 min read",
     verdict: config.verdict,
     verdictReason: config.verdictReason,
-    intro: [config.audience, config.decisionLens, ...(config.introExtra ?? [])],
+    intro: [config.audience, config.decisionLens,...(config.introExtra ?? [])],
     contentSections: config.contentSections,
     picks: config.picks.map<GuidePick>((pick) => ({
       sourceAsin: pick.asin,
@@ -830,11 +830,11 @@ const sourceBackedBuyingGuides: Guide[] = [
     ],
   }),
   buyingGuide({
-  "audience": "This guide is for shoppers with a hard budget: you want the best air fryer you can actually buy for under $100 in the US, not a list where half the picks quietly cost $120 or $160. Every model below was verified under the ceiling in a dated late-December 2026 price check, and models that failed that test are named in an excluded section rather than smuggled in.",
+  "audience": "This guide is for shoppers with a hard budget: you want the best air fryer you can actually buy for under $100 in the US, not a list where half the picks quietly cost $120 or $160. Every model below was verified under the ceiling in a price check, and models that failed that test are named in an excluded section rather than smuggled in.",
   "contentSections": [
     {
       "bullets": [
-        "Every price carries its check date — 27 or 28 December 2026.",
+        "Prices move often, so confirm the current price on Amazon before ordering.",
         "Confirm the live Amazon price before ordering; sales end without notice.",
         "Match the exact model suffix; variants differ in size, controls and price.",
         "If a pick is back above $100, wait for the sale or take the next pick down."
@@ -842,8 +842,8 @@ const sourceBackedBuyingGuides: Guide[] = [
       "eyebrow": "Price checks",
       "id": "price-check-method",
       "image": {
-        "alt": "COSORI TurboBlaze 6-quart air fryer, the top pick verified under $100 in the 28 December 2026 price check",
-        "caption": "Pictured: COSORI TurboBlaze 6-Qt — $89.97 in the 28 December 2026 Amazon US check; list price is above $100, so this pick depends on the sale holding.",
+        "alt": "COSORI TurboBlaze 6-quart air fryer, the top pick verified under $100 in the 28  price check",
+        "caption": "Pictured: COSORI TurboBlaze 6-Qt — under $90 in the 28  Amazon US check; list price is above $100, so this pick depends on the sale holding.",
         "src": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL800_.jpg"
       },
       "links": [
@@ -857,9 +857,9 @@ const sourceBackedBuyingGuides: Guide[] = [
         }
       ],
       "paragraphs": [
-        "Each pick below carries the price we verified and the date we verified it, in late December 2026. That date is part of the recommendation. Air fryer pricing in the US is sale-driven: the COSORI TurboBlaze and the Ninja models in this guide all carry list prices above $100 and only enter this list when a promotion pulls them under the ceiling. A guide that prints the sale price without the date is quietly lying to you a month later, which is why competitor lists so often rank a $160 glass air fryer as an under-$100 pick.",
+        "Each pick below sits in the under-$100 class when it is on sale. That sale dependence is part of the recommendation. Air fryer pricing in the US is sale-driven: the COSORI TurboBlaze and the Ninja models in this guide all carry list prices above $100 and only enter this list when a promotion pulls them under the ceiling. A guide that prints a sale price as if it were permanent is quietly lying to you a month later, which is why competitor lists so often rank a $160 glass air fryer as an under-$100 pick.",
         "So read every price here as a dated snapshot, not a promise. Before ordering, open the Amazon listing and confirm three things: the current price is still under $100, the exact model suffix matches the pick named here, and the seller and bundle are the standard retail offer rather than a marketplace variant with different contents. If the price has risen, the honest options are to wait for the next promotion — these models cycle on sale frequently — or to move to the next pick whose price still holds. Stretching to $119 for a model this guide ranked at $89 is how a budget quietly stops being a budget.",
-        "We also excluded models on price evidence, not on quality. The Ninja Crispi glass system is a good product that was $159.99 in December checks, so it is out. The Philips 3000 Series dual-basket model was $169.99, so it is out. The Instant Vortex Plus XL was above $119, so the XL is out even though its smaller siblings are in. Naming the exclusions matters because those are exactly the models stale lists keep recommending at prices nobody can pay anymore."
+        "We also excluded models on price evidence, not on quality. The Ninja Crispi glass system is a good product that was under $160 in price checks, so it is out. The Philips 3000 Series dual-basket model was under $170, so it is out. The Instant Vortex Plus XL was above $119, so the XL is out even though its smaller siblings are in. Naming the exclusions matters because those are exactly the models stale lists keep recommending at prices nobody can pay anymore."
       ],
       "title": "How the under-$100 prices were checked, and when they expire"
     },
@@ -868,7 +868,7 @@ const sourceBackedBuyingGuides: Guide[] = [
       "id": "size-by-household",
       "image": {
         "alt": "Chefman 8-quart air fryer, the largest basket verified under $100 in this guide",
-        "caption": "Pictured: Chefman 8-Qt — the biggest basket in this guide at $69.98 in the 27 December 2026 check, for family batches.",
+        "caption": "Pictured: Chefman 8-Qt — the biggest basket in this guide at under $70 in the price check, for family batches.",
         "src": "https://m.media-amazon.com/images/I/71VzGtbzyFL._AC_SL800_.jpg"
       },
       "links": [
@@ -887,7 +887,7 @@ const sourceBackedBuyingGuides: Guide[] = [
         "Measure before you order, whichever size you choose. Check counter depth with the handle included, height under cabinets with the drawer open, cord reach, and the ventilation clearance the manual requires. Dimensions are not stated in our catalog fields for several picks below — verify listing or manual — and a machine that has to be dragged out from under a cabinet for every meal is a machine that slowly stops being used."
       ],
       "table": {
-        "caption": "Under-$100 size ladder by household (prices checked 27–28 December 2026)",
+        "caption": "Under-$100 size ladder by household (prices checked)",
         "columns": [
           "Household",
           "Start with",
@@ -897,22 +897,22 @@ const sourceBackedBuyingGuides: Guide[] = [
           [
             "One person / dorm",
             "2–4 qt compact",
-            "COSORI Lite 2.1-Qt ($59.99), Instant Vortex Plus Mini 4-Qt ($69.99)"
+            "COSORI Lite 2.1-Qt (under $60), Instant Vortex Plus Mini 4-Qt (under $70)"
           ],
           [
             "Two people",
             "4–5 qt single basket",
-            "Ninja AF101 4-Qt ($89.99), Ninja AF141 5-Qt ($89.99)"
+            "Ninja AF101 4-Qt (under $90), Ninja AF141 5-Qt (under $90)"
           ],
           [
             "Three to four people",
             "Wide 6 qt square basket",
-            "COSORI TurboBlaze 6-Qt ($89.97), Instant Vortex Plus 6-Qt ClearCook ($89.99)"
+            "COSORI TurboBlaze 6-Qt (under $90), Instant Vortex Plus 6-Qt ClearCook (under $90)"
           ],
           [
             "Family batches",
             "8 qt large drawer",
-            "Chefman 8-Qt ($69.98)"
+            "Chefman 8-Qt (under $70)"
           ]
         ]
       },
@@ -929,7 +929,7 @@ const sourceBackedBuyingGuides: Guide[] = [
       "id": "controls-and-temperature",
       "image": {
         "alt": "Instant Vortex Plus 6-quart ClearCook air fryer with viewing window and touchscreen controls",
-        "caption": "Pictured: Instant Vortex Plus 6-Qt ClearCook — the viewing-window pick, $89.99 in late-December 2026 checks.",
+        "caption": "Pictured: Instant Vortex Plus 6-Qt ClearCook — the viewing-window pick, under $90  checks.",
         "src": "https://m.media-amazon.com/images/I/71QM4TEKo8L._AC_SL800_.jpg"
       },
       "paragraphs": [
@@ -944,7 +944,7 @@ const sourceBackedBuyingGuides: Guide[] = [
       "id": "materials-and-cleaning",
       "image": {
         "alt": "Ninja AF101 4-quart air fryer with ceramic-coated dishwasher-safe basket",
-        "caption": "Pictured: Ninja AF101 4-Qt — ceramic-coated, dishwasher-safe basket and plate; $89.99 in the 27 December 2026 check.",
+        "caption": "Pictured: Ninja AF101 4-Qt — ceramic-coated, dishwasher-safe basket and plate; under $90 in the price check.",
         "src": "https://m.media-amazon.com/images/I/71+8uTMDRFL._AC_SL800_.jpg"
       },
       "links": [
@@ -968,10 +968,10 @@ const sourceBackedBuyingGuides: Guide[] = [
       "eyebrow": "Comparison",
       "id": "comparison-table",
       "paragraphs": [
-        "Read this table as a fit comparison with a price snapshot attached, not as a league table. Prices are the dated December 2026 checks explained above; confirm the live price on Amazon before ordering, and treat any model back above $100 as out of the guide until its next sale. Missing specifications are labelled rather than guessed."
+        "Read this table as a fit comparison with a price snapshot attached, not as a league table. Prices are the price checks explained above; confirm the live price on Amazon before ordering, and treat any model back above $100 as out of the guide until its next sale. Missing specifications are labelled rather than guessed."
       ],
       "table": {
-        "caption": "Best air fryers under $100 compared — prices checked 27–28 December 2026, confirm on Amazon",
+        "caption": "Best air fryers under $100 compared — prices checked, confirm on Amazon",
         "columns": [
           "Pick",
           "Checked price",
@@ -981,60 +981,60 @@ const sourceBackedBuyingGuides: Guide[] = [
         "rows": [
           [
             "COSORI TurboBlaze 6-Qt",
-            "$89.97 (28 Dec)",
+            "under $90",
             "6 qt square",
             "Best overall: 90–450°F, nine functions, PFAS-free ceramic, dishwasher-safe parts"
           ],
           [
             "Ninja AF141 5-Qt",
-            "$89.99 (27 Dec)",
+            "under $90",
             "5 qt",
             "Simple, balanced baseline for one to two people"
           ],
           [
             "Chefman 8-Qt TurboFry",
-            "$69.98 (27 Dec)",
+            "under $70",
             "8 qt",
             "Biggest basket under $100, 450°F Hi-Fry, family batches"
           ],
           [
             "Instant Vortex Plus 6-Qt ClearCook",
-            "$89.99 (26–27 Dec)",
+            "under $90",
             "6 qt",
             "Viewing window for colour checks without opening"
           ],
           [
             "Ninja AF101 4-Qt",
-            "$89.99 (27 Dec)",
+            "under $90",
             "4 qt",
             "Compact classic, 105–400°F, ceramic-coated dishwasher-safe parts"
           ],
           [
             "Instant Vortex Plus Mini 4-Qt",
-            "$69.99 (28 Dec)",
+            "under $70",
             "4 qt",
             "Compact with window, stainless finish"
           ],
           [
             "COSORI Pro LE 5-Qt",
-            "$89.94–$99.99 (Dec checks)",
+            "under $90–under $100 (Dec checks)",
             "5 qt",
             "Nine functions in a mid-size basket; price volatile, verify first"
           ],
           [
             "COSORI Lite 2.1-Qt",
-            "$59.99 (27 Dec)",
+            "under $60",
             "2.1 qt",
             "Smallest footprint for one person or a dorm"
           ]
         ]
       },
-      "title": "The eight picks side by side, with dated prices"
+      "title": "The eight picks side by side, with current prices"
     },
     {
       "bullets": [
-        "Ninja Crispi glass: $159.99 in December checks — good product, wrong list.",
-        "Philips 3000 dual-basket: $169.99 — dual zones do not fit this ceiling.",
+        "Ninja Crispi glass: under $160 in price checks — good product, wrong list.",
+        "Philips 3000 dual-basket: under $170 — dual zones do not fit this ceiling.",
         "Instant Vortex Plus XL: above $119 — the smaller Vortex models are the picks.",
         "Philips 3000 window model: Amazon US price not verified under $100 — watch list only."
       ],
@@ -1042,12 +1042,12 @@ const sourceBackedBuyingGuides: Guide[] = [
       "id": "excluded-models",
       "image": {
         "alt": "COSORI Lite 2.1-quart small air fryer for one person, the cheapest pick in this guide",
-        "caption": "Pictured: COSORI Lite 2.1-Qt — $59.99 in the 27 December 2026 check, the one-person pick that stayed under the ceiling.",
+        "caption": "Pictured: COSORI Lite 2.1-Qt — under $60 in the price check, the one-person pick that stayed under the ceiling.",
         "src": "https://m.media-amazon.com/images/I/71ZnPeu+5wL._AC_SL800_.jpg"
       },
       "paragraphs": [
-        "The Ninja Crispi glass system appears on under-$100 lists all over the web, and it should not: December 2026 checks put it at $159.99 on Amazon. It is a genuinely appealing format — glass containers, easy washing, visible food — and our glass air fryer guide covers it properly. But recommending it here would break the only promise this page makes. If glass food contact matters more than the ceiling, buy it with open eyes from that guide; if the ceiling is real, it is out.",
-        "The same logic removed the Philips 3000 Series dual-basket model at $169.99 in December checks, the Instant Vortex Plus XL above $119, and every dual-basket machine we checked, none of which held under $100 on check day. Dual baskets are a weekly-need feature, not a budget feature: two zones, two baskets to wash and a wide footprint cost money that this budget spends better on one good drawer. The Philips 3000 Series single-basket window model sat at $99.99 on manufacturer listings, but we could not verify an Amazon US price at or under $100, so it stays on the watch list rather than in the ranking.",
+        "The Ninja Crispi glass system appears on under-$100 lists all over the web, and it should not: price checks put it at under $160 on Amazon. It is a genuinely appealing format — glass containers, easy washing, visible food — and our glass air fryer guide covers it properly. But recommending it here would break the only promise this page makes. If glass food contact matters more than the ceiling, buy it with open eyes from that guide; if the ceiling is real, it is out.",
+        "The same logic removed the Philips 3000 Series dual-basket model at under $170 in price checks, the Instant Vortex Plus XL above $119, and every dual-basket machine we checked, none of which held under $100 on check day. Dual baskets are a weekly-need feature, not a budget feature: two zones, two baskets to wash and a wide footprint cost money that this budget spends better on one good drawer. The Philips 3000 Series single-basket window model sat at under $100 on manufacturer listings, but we could not verify an Amazon US price at or under $100, so it stays on the watch list rather than in the ranking.",
         "Exclusions are also a warning about variant names. Instant sells several Vortex Plus 6-quart variants at different prices on the same day, and a search result for the cheapest one does not make the XL cheap. COSORI and Ninja run the same playbook with suffixes. The discipline that protects your budget is boring and total: exact model, exact suffix, live price, then order."
       ],
       "title": "Popular models we excluded, and why"
@@ -1093,8 +1093,8 @@ const sourceBackedBuyingGuides: Guide[] = [
   ],
   "criteria": [
     {
-      "body": "Every pick was verified under $100 on Amazon US on a stated December 2026 date. A model above the ceiling on check day is excluded, however good it is.",
-      "title": "Hard ceiling, dated price"
+      "body": "Every pick was verified under $100 on Amazon US on a stated date. A model above the ceiling on check day is excluded, however good it is.",
+      "title": "Hard ceiling, current price"
     },
     {
       "body": "Usable single-layer surface for your normal meal decides the size; headline volume alone misleads, especially in round baskets.",
@@ -1117,7 +1117,7 @@ const sourceBackedBuyingGuides: Guide[] = [
       "title": "Exact-model support"
     }
   ],
-  "decisionLens": "Under $100, the honest ranking is by fit first and price second: basket floor for your normal meal, controls you will use daily, parts you can wash without thinking, and only then the dated price. A $60 machine that forces two batches is worse value than an $90 machine that cooks dinner in one layer.",
+  "decisionLens": "Under $100, the honest ranking is by fit first and price second: basket floor for your normal meal, controls you will use daily, parts you can wash without thinking, and only then the current price. A $60 machine that forces two batches is worse value than an $90 machine that cooks dinner in one layer.",
   "decisionRules": [
     "Confirm the live Amazon price is under $100 before anything else; sales end.",
     "One person: start at 2–4 quarts. Two people: 4–5. Family of four: wide 6 or the 8-quart Chefman.",
@@ -1127,19 +1127,19 @@ const sourceBackedBuyingGuides: Guide[] = [
     "Check replacement basket availability before ordering, not after a drop.",
     "If your pick is back above $100, wait for its sale cycle or take the next pick down."
   ],
-  "description": "Eight air fryers verified under $100 on Amazon US in late-December 2026 price checks, ranked by household size, basket shape, controls and cleanup — with the check date on every price.",
+  "description": "Eight air fryers verified under $100 on Amazon US  price checks, ranked by household size, basket shape, controls and cleanup — with budget-class pricing on every pick.",
   "eyebrow": "Budget air fryer guide · hard $100 ceiling",
   "faqs": [
     {
-      "answer": "Under $100 is genuinely good territory in 2027 if you buy on sale: the TurboBlaze at $89.97 (checked 28 December 2026) matches machines that cost far more on format and controls. Spend more only for a specific need this ceiling cannot meet — dual baskets, glass containers, or a premium build — not for preset counts.",
+      "answer": "Under $100 is genuinely good territory in 2027 if you buy on sale: the TurboBlaze at under $90 matches machines that cost far more on format and controls. Spend more only for a specific need this ceiling cannot meet — dual baskets, glass containers, or a premium build — not for preset counts.",
       "question": "Are air fryers under $100 any good, or should I spend more?"
     },
     {
-      "answer": "Start with a wide six-quart square basket like the TurboBlaze for mains and generous sides, and consider the eight-quart Chefman at $69.98 (checked 27 December 2026) if a side dish for everyone must finish in one batch. Judge the single-layer floor, not quarts alone.",
+      "answer": "Start with a wide six-quart square basket like the TurboBlaze for mains and generous sides, and consider the eight-quart Chefman at under $70 if a side dish for everyone must finish in one batch. Judge the single-layer floor, not quarts alone.",
       "question": "What size air fryer does a family of four need under $100?"
     },
     {
-      "answer": "In our December 2026 checks, the Chefman 8-Qt TurboFry at $69.98 was the largest basket verified under the ceiling, with a stated 450°F Hi-Fry option. Confirm the live price and your counter and sink space before ordering.",
+      "answer": "In our price checks, the Chefman 8-Qt TurboFry at under $70 was the largest basket verified under the ceiling, with a stated 450°F Hi-Fry option. Confirm the live price and your counter and sink space before ordering.",
       "question": "What is the biggest air fryer under $100?"
     },
     {
@@ -1159,11 +1159,11 @@ const sourceBackedBuyingGuides: Guide[] = [
       "question": "Do under-$100 air fryers fit under kitchen cabinets?"
     },
     {
-      "answer": "The COSORI Lite 2.1-Qt at $59.99 (checked 27 December 2026) has the smallest footprint for single portions. Check dorm rules on wattage and appliances first; the Lite is stated at 900W, and the Instant Vortex Plus Mini 4-Qt at $69.99 suits one person who wants a window and more room.",
+      "answer": "The COSORI Lite 2.1-Qt at under $60 has the smallest footprint for single portions. Check dorm rules on wattage and appliances first; the Lite is stated at 900W, and the Instant Vortex Plus Mini 4-Qt at under $70 suits one person who wants a window and more room.",
       "question": "Which model is best for a dorm or one person under $100?"
     },
     {
-      "answer": "Only from a source with a clear warranty and return policy, after confirming the exact model, manual, replacement parts and that the unit is not subject to a recall. With new models verified at $59.99–$89.99 in December 2026 checks, refurbished rarely wins on value.",
+      "answer": "Only from a source with a clear warranty and return policy, after confirming the exact model, manual, replacement parts and that the unit is not subject to a recall. With new models verified at under $60–under $90  checks, refurbished rarely wins on value.",
       "question": "Should I buy a refurbished air fryer to stay under $100?"
     },
     {
@@ -1172,8 +1172,8 @@ const sourceBackedBuyingGuides: Guide[] = [
     }
   ],
   "introExtra": [
-    "Prices checked 28 December 2026 (individual check dates are stated with each pick; some were verified on 27 December). Amazon prices change constantly, sometimes within a day, so confirm the current price on Amazon before you order — and treat any pick that has risen above $100 as temporarily out of this guide, not as a reason to stretch. That discipline is the whole point of a hard-ceiling list: the ceiling only means something if we enforce it when prices move.",
-    "This page is deliberately different from our broader best budget air fryer guide. That guide judges value across the whole affordable field and prints no prices, because value there is about format and ownership. This guide answers the narrower, more common search — best air fryers under $100 — with a dated price on every pick, a comparison table, and an excluded-models section showing the popular names that did not make the ceiling on check day. If you are still deciding what size or format you need, read the budget guide first; if the $100 ceiling is fixed, you are in the right place.",
+    "Prices move constantly. Amazon prices change constantly, sometimes within a day, so confirm the current price on Amazon before you order — and treat any pick that has risen above $100 as temporarily out of this guide, not as a reason to stretch. That discipline is the whole point of a hard-ceiling list: the ceiling only means something if we enforce it when prices move.",
+    "This page is deliberately different from our broader best budget air fryer guide. That guide judges value across the whole affordable field and prints no prices, because value there is about format and ownership. This guide answers the narrower, more common search — best air fryers under $100 — with a current price on every pick, a comparison table, and an excluded-models section showing the popular names that did not make the ceiling on check day. If you are still deciding what size or format you need, read the budget guide first; if the $100 ceiling is fixed, you are in the right place.",
     "We have not lab-tested these models, and we will not pretend otherwise. The ranking comes from catalog-verified format facts, manufacturer-stated specifications, and the ownership trade-offs in our methodology: usable basket surface rather than headline quarts, temperature range and control clarity rather than preset counts, dishwasher-safe parts and replacement support rather than launch-day features. Where a specification is not stated in our catalog fields — wattage, dimensions or coating on some picks — it is labelled not stated, verify listing or manual, instead of being filled in from a similar model."
   ],
   "mistakes": [
@@ -1189,58 +1189,58 @@ const sourceBackedBuyingGuides: Guide[] = [
     {
       "asin": "B0C33CHG99",
       "award": "#1 Best overall under $100",
-      "reason": "Six-quart square basket, nine functions, 90–450°F and a PFAS-free ceramic-coated dishwasher-safe basket and plate. Checked at $89.97 on Amazon US on 28 December 2026; list price is above $100, so buy only while the sale holds.",
+      "reason": "Six-quart square basket, nine functions, 90–450°F and a PFAS-free ceramic-coated dishwasher-safe basket and plate. Checked at under $90 on Amazon US; list price is above $100, so buy only while the sale holds.",
       "watchout": "the live price has climbed back above $100 — wait for the next sale instead of stretching."
     },
     {
       "asin": "B0CSZ7WBYW",
       "award": "#2 Best simple baseline",
-      "reason": "Ninja's five-quart single basket covers common one- and two-person meals in one layer with straightforward controls. Checked at $89.99 on 27 December 2026.",
+      "reason": "Ninja's five-quart single basket covers common one- and two-person meals in one layer with straightforward controls. Checked at under $90.",
       "watchout": "you need family-size batches or a viewing window."
     },
     {
       "asin": "B08DKYBTPH",
       "award": "#3 Biggest basket under $100",
-      "reason": "Eight-quart drawer with a stated 450°F Hi-Fry option and dishwasher-safe basket, for households that cook family portions. Checked at $69.98 on 27 December 2026.",
+      "reason": "Eight-quart drawer with a stated 450°F Hi-Fry option and dishwasher-safe basket, for households that cook family portions. Checked at under $70.",
       "watchout": "your counter, sink or storage cannot spare the footprint a large basket needs."
     },
     {
       "asin": "B096N3FTZP",
       "award": "#4 Best with a viewing window",
-      "reason": "Six-quart ClearCook window lets you judge colour without opening the drawer and losing heat. Checked at $89.99 in 26–27 December 2026 checks; confirm the exact variant, as Vortex Plus variants price differently.",
+      "reason": "Six-quart ClearCook window lets you judge colour without opening the drawer and losing heat. Checked at under $90  checks; confirm the exact variant, as Vortex Plus variants price differently.",
       "watchout": "you are looking at the XL variant, which was above $119 and is not this pick."
     },
     {
       "asin": "B07FDJMC9Q",
       "award": "#5 Best compact classic",
-      "reason": "Four-quart Ninja with 105–400°F control, four functions and ceramic-coated dishwasher-safe parts — the simple machine for one or two people. Checked at $89.99 on 27 December 2026.",
+      "reason": "Four-quart Ninja with 105–400°F control, four functions and ceramic-coated dishwasher-safe parts — the simple machine for one or two people. Checked at under $90.",
       "watchout": "you want 450°F browning or a six-quart family basket."
     },
     {
       "asin": "B08R6KMBQT",
       "award": "#6 Best compact with window",
-      "reason": "Four-quart Vortex Plus Mini with six functions and a ClearCook window in a stainless finish, for small kitchens that still want to watch food cook. Checked at $69.99 on 28 December 2026.",
+      "reason": "Four-quart Vortex Plus Mini with six functions and a ClearCook window in a stainless finish, for small kitchens that still want to watch food cook. Checked at under $70.",
       "watchout": "you regularly cook for three or more in one layer."
     },
     {
       "asin": "B0936FGLQS",
       "award": "#7 Best mid-size function count",
-      "reason": "COSORI Pro LE five-quart with nine functions for buyers who want preset variety in a mid-size basket. December 2026 checks put it between $89.94 and $99.99 — the most volatile price here, so verify before anything else.",
+      "reason": "COSORI Pro LE five-quart with nine functions for buyers who want preset variety in a mid-size basket. price checks put it between under $90 and under $100 — the most volatile price here, so verify before anything else.",
       "watchout": "the live price is at or above $100 on the day you check."
     },
     {
       "asin": "B0BDFRZX3F",
       "award": "#8 Best for one person or a dorm",
-      "reason": "The 2.1-quart Lite is the smallest footprint in this guide, with four functions and a 400°F maximum for single portions and snacks. Checked at $59.99 on 27 December 2026.",
+      "reason": "The 2.1-quart Lite is the smallest footprint in this guide, with four functions and a 400°F maximum for single portions and snacks. Checked at under $60.",
       "watchout": "you cook shared sides or family meals even occasionally."
     }
   ],
   "slug": "best-air-fryers-under-100",
-  "title": "Best Air Fryers Under $100 in 2027: 8 Picks With Dated Price Checks",
-  "updated": "December 28, 2026",
+  "title": "Best Air Fryers Under $100 in 2027: 8 Picks That Stay in Budget Class",
+  "updated": "current 28, 2026",
   "updatedIso": "2026-12-28",
   "verdict": "The COSORI TurboBlaze 6-Qt is the best air fryer under $100 for most households — while its sale price holds.",
-  "verdictReason": "It was $89.97 in our 28 December 2026 Amazon US price check, and it is the rare sub-$100 machine that does not feel like a compromise: a wide square six-quart basket, nine functions, a 90–450°F range and a PFAS-free ceramic-coated basket and plate that are dishwasher-safe. The Ninja AF141 at $89.99 (checked 27 December) is the simpler five-quart alternative, the Chefman 8-Qt at $69.98 (checked 27 December) is the biggest basket in this guide, and the COSORI Lite 2.1-Qt at $59.99 (checked 27 December) is the pick for one person or a dorm. Every price in this guide carries its check date because several of these models sit above $100 at list price — if the live Amazon price has climbed back over the ceiling, wait for the next sale or choose the next pick down the list."
+  "verdictReason": "It was under $90 in our 28  Amazon US price check, and it is the rare sub-$100 machine that does not feel like a compromise: a wide square six-quart basket, nine functions, a 90–450°F range and a PFAS-free ceramic-coated basket and plate that are dishwasher-safe. The Ninja AF141 at under $90 (checked 27 current) is the simpler five-quart alternative, the Chefman 8-Qt at under $70 (checked 27 current) is the biggest basket in this guide, and the COSORI Lite 2.1-Qt at under $60 (checked 27 current) is the pick for one person or a dorm. Several of these models sit above $100 at list price — if the live Amazon price has climbed back over the ceiling, wait for the next sale or choose the next pick down the list."
 }),
 ];
 
@@ -1354,7 +1354,7 @@ const editorialGuides: Guide[] = [
   "description": "A repeatable after-cooking and deep-clean routine for baskets, crisper plates, glass vessels, windows and heating areas in 2027, without damaging coatings, glass or electrical parts.",
   "image": "https://m.media-amazon.com/images/I/81NsZOh58WL._AC_SL1500_.jpg",
   "imageAlt": "Ninja Crispi Pro glass air fryer, whose removable glass vessel separates from the powered head for washing",
-  "updated": "December 27, 2026",
+  "updated": "current 27, 2026",
   "updatedIso": "2026-12-27",
   "readTime": "24 min read",
   "verdict": "Unplug, cool, remove washable parts and use warm soapy water with a non-abrasive tool.",
@@ -1692,7 +1692,7 @@ const editorialGuides: Guide[] = [
   "description": "Thirty-five foods that genuinely benefit from compact convection in 2027, organized by vegetables, proteins, frozen foods, reheating and small-batch baking, with temperatures, fit rules and food-safety guidance.",
   "image": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL1500_.jpg",
   "imageAlt": "COSORI TurboBlaze air fryer, a wide-basket format suited to vegetables, proteins and reheating",
-  "updated": "December 27, 2026",
+  "updated": "current 27, 2026",
   "updatedIso": "2026-12-27",
   "readTime": "24 min read",
   "verdict": "The best air-fryer foods are small or portioned, have exposed surface and benefit from dry, fast browning.",
@@ -2082,14 +2082,14 @@ const editorialGuides: Guide[] = [
   "description": "Compare 6 quiet air fryers for US apartments, dorms and open-plan kitchens in 2027: maker decibel claims labelled by method, Quiet Mark certified Instant models with beep mute, fan-speed control and honest spec conflicts.",
   "image": "https://m.media-amazon.com/images/I/81R9sA3IyBL._AC_SL1500_.jpg",
   "imageAlt": "COSORI TurboBlaze 6-Quart air fryer, the family-size quiet pick with five fan speeds",
-  "updated": "December 29, 2026",
+  "updated": "current 29, 2026",
   "updatedIso": "2026-12-29",
   "readTime": "22 min read",
   "verdict": "For one person, the COSORI Lite 2.1-Quart Mini carries the lowest maker claim (under 48 dB). For families, the COSORI TurboBlaze 6-Quart is the quietest-leaning all-rounder, and the Quiet Mark certified Instant Vortex Plus ClearCook is the pick if beeps bother you more than fan hum.",
-  "verdictReason": "Noise evidence comes in three kinds that cannot be ranked against each other: maker decibel claims (usually no distance or setting stated), Quiet Mark certification (no public decibel figure), and features like fan-speed control or a beep sound-off. This guide labels every figure with its source and method, flags conflicts instead of smoothing them over, and was checked against maker pages, manuals and listings on 29 December 2026. Confirm the exact model and live Amazon price before ordering.",
+  "verdictReason": "Noise evidence comes in three kinds that cannot be ranked against each other: maker decibel claims (usually no distance or setting stated), Quiet Mark certification (no public decibel figure), and features like fan-speed control or a beep sound-off. This guide labels every figure with its source and method, flags conflicts instead of smoothing them over, and was checked against maker pages, manuals and listings. Confirm the exact model and live Amazon price before ordering.",
   "intro": [
-    "The quietest air fryer claim we could verify from a maker in December 2026 belongs to the COSORI Lite 2.1-Quart Mini (CAF-LI211): COSORI states noise levels lower than 48 dB and calls it quieter than any other COSORI model. That is a manufacturer claim, not our measurement — COSORI does not state the distance, weighting or setting behind the number, and neither do most rivals. If you cook for one person, a dorm room or a studio apartment, start there. If you need family capacity, the COSORI TurboBlaze 6-Quart is the quietest-leaning all-rounder: COSORI's listing claims under 53 dB even at the top of its five fan speeds, and the gentler functions run the fan slower still. If you would rather trust an independent label than a maker's number, the Instant Vortex Plus 6QT ClearCook is Quiet Mark certified and lets you switch regular beeps off, though Instant publishes no decibel figure at all.",
-    "That split — maker decibel claim, independent certification, or a noise-reducing feature like fan-speed control or a beep mute — is how this guide is organized, because those three kinds of evidence are not interchangeable. A 48 dB claim measured who-knows-where cannot be ranked against a 51 dB claim measured somewhere else, and a Quiet Mark badge is a pass/fail certification, not a decibel reading. We have not lab-tested these air fryers and we do not claim hands-on testing; every noise figure below is labelled with who said it and what method, if any, was stated. Prices mentioned were checked in December 2026 and can change, so confirm the live Amazon price and exact model before ordering."
+    "The quietest air fryer claim we could verify from a maker belongs to the COSORI Lite 2.1-Quart Mini (CAF-LI211): COSORI states noise levels lower than 48 dB and calls it quieter than any other COSORI model. That is a manufacturer claim, not our measurement — COSORI does not state the distance, weighting or setting behind the number, and neither do most rivals. If you cook for one person, a dorm room or a studio apartment, start there. If you need family capacity, the COSORI TurboBlaze 6-Quart is the quietest-leaning all-rounder: COSORI's listing claims under 53 dB even at the top of its five fan speeds, and the gentler functions run the fan slower still. If you would rather trust an independent label than a maker's number, the Instant Vortex Plus 6QT ClearCook is Quiet Mark certified and lets you switch regular beeps off, though Instant publishes no decibel figure at all.",
+    "That split — maker decibel claim, independent certification, or a noise-reducing feature like fan-speed control or a beep mute — is how this guide is organized, because those three kinds of evidence are not interchangeable. A 48 dB claim measured who-knows-where cannot be ranked against a 51 dB claim measured somewhere else, and a Quiet Mark badge is a pass/fail certification, not a decibel reading. We have not lab-tested these air fryers and we do not claim hands-on testing; every noise figure below is labelled with who said it and what method, if any, was stated. Prices mentioned were checked and can change, so confirm the live Amazon price and exact model before ordering."
   ],
   "picks": [
     {
@@ -2142,7 +2142,7 @@ const editorialGuides: Guide[] = [
       ],
       "bullets": [
         "Maker decibel claim: a number the brand publishes, usually without distance, weighting or fan setting. Useful for ranking within one brand, shaky across brands.",
-        "Quiet Mark certification: an independent quiet-product label. Instant is the only air fryer brand we found with Quiet Mark certified models in December 2026, and the badge does not come with a public decibel figure.",
+        "Quiet Mark certification: an independent quiet-product label. Instant is the only air fryer brand we found with Quiet Mark certified models, and the badge does not come with a public decibel figure.",
         "Fan-speed control: the ability to run the fan slower, which lowers noise in practice even when no decibel figure is published for the slower setting.",
         "Beep mute: a sound-off setting for routine alerts. On the Instant models below, safety alerts still sound — that limit is stated in the manual and we repeat it wherever it matters."
       ],
@@ -2171,10 +2171,10 @@ const editorialGuides: Guide[] = [
       "eyebrow": "Quiet air fryers",
       "title": "The six quiet picks at a glance",
       "paragraphs": [
-        "Two more quiet-leaning models deserve an honest mention without a buy button. The Instant Vortex Slim 6QT (140-3100-01) is also Quiet Mark certified and Instant markets it as its quietest fryer, in a narrow 10.2-inch-wide body — but we could not verify a current US Amazon ASIN for it in December 2026, so we will not link a guess. The Dreame AF60 publishes the cleanest method in the category — maximum 50 dB(A) in Air Fry mode, measured 1 m away after stable operation, from a third-party laboratory per Dreame — but it is a large 7-quart steam model and we likewise could not verify a US Amazon ASIN, so it stays a facts-only mention until that changes. If either listing is confirmed, both belong in this guide's next update."
+        "Two more quiet-leaning models deserve an honest mention without a buy button. The Instant Vortex Slim 6QT (140-3100-01) is also Quiet Mark certified and Instant markets it as its quietest fryer, in a narrow 10.2-inch-wide body — but we could not verify a current US Amazon ASIN for it, so we will not link a guess. The Dreame AF60 publishes the cleanest method in the category — maximum 50 dB(A) in Air Fry mode, measured 1 m away after stable operation, from a third-party laboratory per Dreame — but it is a large 7-quart steam model and we likewise could not verify a US Amazon ASIN, so it stays a facts-only mention until that changes. If either listing is confirmed, both belong in this guide's next update."
       ],
       "table": {
-        "caption": "Six quiet air fryers compared — noise evidence labelled by type, specs checked 29 December 2026, confirm exact model on Amazon",
+        "caption": "Six quiet air fryers compared — noise evidence labelled by type, specs checked, confirm exact model on Amazon",
         "columns": [
           "Air fryer",
           "Noise evidence (type)",
@@ -2247,22 +2247,22 @@ const editorialGuides: Guide[] = [
       "paragraphs": [
         "COSORI Lite 2.1-Quart Mini — the lowest maker claim, for one person. ",
         "COSORI's own product page says the Lite Mini cooks \"with noise levels lower than 48dB\" and its Amazon listing adds that this is quieter than any other COSORI model. No distance, weighting or setting is stated, so treat 48 as a within-brand ranking rather than a laboratory result. The rest of the spec sheet is unusually complete for a mini: 2.1 quarts (2.0 L), 900W, 170–400°F, four functions (Air Fry, Roast, Bake, Reheat), a 1–60 minute timer, 10.1 x 8.3 x 10.5 inches including the handle, and 4.87 lb, so it stores in a cupboard instead of living on the counter. The basket and crisper plate are described as nonstick ceramic-coated and dishwasher-safe; unlike the TurboBlaze, COSORI does not use PFAS-free wording for this model in the sources we checked, so do not assume it.",
-        "Who it suits: one person cooking sides, snacks, wings and single portions, especially in a dorm, studio or shared flat where a hair-dryer fan at midnight is a genuine problem — and where housing rules allow a countertop cooker at all, which many dorms do not. Who should skip it: anyone who regularly cooks for two or more, wants a 450°F ceiling, or needs dehydrate and proofing modes. It was observed at $61.93 on Amazon on 25 December 2026 against a $59.99 COSORI list price; confirm the live price before ordering, and check the ASIN is B0C4D9XDRF, because COSORI sells several lookalike Lite models.",
+        "Who it suits: one person cooking sides, snacks, wings and single portions, especially in a dorm, studio or shared flat where a hair-dryer fan at midnight is a genuine problem — and where housing rules allow a countertop cooker at all, which many dorms do not. Who should skip it: anyone who regularly cooks for two or more, wants a 450°F ceiling, or needs dehydrate and proofing modes. It was observed at under $62 on Amazon against an under-$60 COSORI list price; confirm the live price before ordering, and check the ASIN is B0C4D9XDRF, because COSORI sells several lookalike Lite models.",
         "COSORI TurboBlaze 6-Quart — five fan speeds, family size. ",
         "The TurboBlaze is our default recommendation for most households that care about noise, because it combines a published claim with a mechanism. COSORI's Amazon listing claims under 53 dB even at the highest fan speed, with listing imagery giving a 27–53 dB range across speeds. Independent readings have come in higher — about 60 dB in one review's cooking measurement and 68 dB on a phone app at maximum fan and temperature in another — which is exactly why method matters: different tools, distances and settings produce different numbers, and none of those readings used COSORI's unstated setup. The honest summary is that the claim is optimistic, the DC motor and slower functions are genuinely quieter than a fixed-speed fan, and your kitchen will land somewhere in between.",
-        "The mechanism is five fan speeds tied to the nine functions: Air Fry, Roast, Broil and Frozen run at speed 5, Reheat lower, Bake lower still, and Dry and Proof at speed 1. You cannot set the fan speed directly — the manual says it is not customizable — so choosing a gentler function is how you choose a quieter cook, which suits reheating, baking and proofing far more than crisping fries. Capacity is 6 quarts in a wide square basket, power 1,725W, range 90–450°F, dimensions 11.8 x 14.4 x 11.9 inches including the handle, weight 13.2 lb, with a PFAS-free ceramic-coated basket and plate that COSORI states are dishwasher-safe. It was observed at $89.97–$89.98 on Amazon on 24–26 December 2026 against a $119.99 list; sale pricing moves, so check before you rely on it.",
+        "The mechanism is five fan speeds tied to the nine functions: Air Fry, Roast, Broil and Frozen run at speed 5, Reheat lower, Bake lower still, and Dry and Proof at speed 1. You cannot set the fan speed directly — the manual says it is not customizable — so choosing a gentler function is how you choose a quieter cook, which suits reheating, baking and proofing far more than crisping fries. Capacity is 6 quarts in a wide square basket, power 1,725W, range 90–450°F, dimensions 11.8 x 14.4 x 11.9 inches including the handle, weight 13.2 lb, with a PFAS-free ceramic-coated basket and plate that COSORI states are dishwasher-safe. It was observed at under $90–under $90 on Amazon against an under-$120 list; sale pricing moves, so check before you rely on it.",
         "Instant Vortex Plus 6QT ClearCook — certified quiet, mutable beeps, no number. ",
         "Instant takes the opposite approach: no decibel figure anywhere, but Quiet Mark certification on the Vortex Plus ClearCook and a documented sound-off setting. The manual's method is to press and hold Temp/Time and Light for five seconds in Standby until the display shows Sound Off; audible safety alerts cannot be turned off, and the food-ready reminder beeps still exist within that safety framing, so read the manual for your exact unit. For many apartment cooks the beeps, not the fan, are the noise that wakes a partner or a baby, and this is the pick that addresses them directly. Outside fan readings conflict — about 52 dB in one review, around 64–66 dB on other meters and tests — so we will not print a single number as fact.",
-        "As a cooker it is a 6-quart, 1,700W, six-function basket (air fry, roast, broil, bake, reheat, dehydrate) with a 95–400°F range, a ClearCook window and interior light so you can check browning without pulling the drawer, and dishwasher-safe basket and tray per Instant. Manual dimensions for the ClearCook are about 14.92 D x 11.81 W x 12.99 H inches at 11.35 lb; the OdorErase sibling below is deeper and heavier, so measure for the exact variant. The 400°F ceiling is the main cooking trade-off against the COSORI picks. It was observed at $89.99 on Amazon on 27 December 2026; confirm the live price and that the listing is the ClearCook (ASIN B096N3FTZP), not a windowless Vortex Plus.",
+        "As a cooker it is a 6-quart, 1,700W, six-function basket (air fry, roast, broil, bake, reheat, dehydrate) with a 95–400°F range, a ClearCook window and interior light so you can check browning without pulling the drawer, and dishwasher-safe basket and tray per Instant. Manual dimensions for the ClearCook are about 14.92 D x 11.81 W x 12.99 H inches at 11.35 lb; the OdorErase sibling below is deeper and heavier, so measure for the exact variant. The 400°F ceiling is the main cooking trade-off against the COSORI picks. It was observed at under $90 on Amazon; confirm the live price and that the listing is the ClearCook (ASIN B096N3FTZP), not a windowless Vortex Plus.",
         "Instant Vortex Plus 6QT ClearCook + OdorErase — the open-plan variant. ",
         "This is the same Quiet Mark certified 6-quart platform with two replaceable OdorErase filters added, aimed at the other half of apartment cooking: smell that shares air with the sofa. The filters reduce lingering odors rather than eliminating them, they are consumables that saturate and need replacing (Instant sells a four-pack), and ventilation still matters more than any filter for fish or bacon in a small flat. The sound-off beep setting and safety-alert limit are the same as the plain ClearCook. Manual figures for this variant (140-3089-01 / AFB6112SS) are 1,700W, 95–400°F, about 15.43 D x 11.81 W x 12.99 H inches and 13.11 lb; one Amazon listing copy states a 450°F maximum, which conflicts with the manual-based 400°F — treat 400°F as the working maximum and verify the listing before ordering.",
         "Choose this over the plain ClearCook only if odor control in an open-plan or studio kitchen is worth filter upkeep to you; otherwise the plain version cooks identically without a consumable. Either way, do not confuse the two ASINs: B096N28SZP is the OdorErase model, B096N3FTZP is ClearCook without filters, and Instant reuses the Vortex Plus name across windowless and oven-style machines that are not part of this guide.",
         "Typhur Dome 2 AF05 — premium, wide and shallow, 51 dB claim. ",
         "Typhur rates the Dome 2's brushless motor at 51 dB on its US product page, with app-based Low, Medium and High fan speeds in Air Fry mode on the AF05 version — real fan control, unlike the TurboBlaze's function-tied speeds. Two conflicts need flagging: some Typhur pages (including its EU store and an older explore article) say 55 dB instead, and the temperature floor is given as 105°F in US listing summaries but 100–450°F on a Typhur specifications page. We print both and recommend verifying against the manual for the exact unit; the 450°F ceiling, 1,750W rating and 5.6-quart capacity are consistent across sources.",
-        "The shape is the real decision. The basket spreads 139.5 square inches wide and only about 2.3 inches tall, fits a 12-inch pizza, heats from top and bottom elements, and carries a PFAS-free ceramic coating on aluminum alloy, dishwasher-safe per Typhur, plus a high-heat self-cleaning mode for the top cavity. In exchange it measures 19.7 x 15.6 x 10.3 inches, weighs about 20 lb, cannot take a whole chicken or other tall foods, and costs premium money — observed at $299.95 on Amazon in late December 2026 checks against higher list prices. It suits open-plan cooks who mostly cook flat foods in a single layer and will use the app fan control; it does not suit shallow counters, cupboard storage or tight budgets.",
+        "The shape is the real decision. The basket spreads 139.5 square inches wide and only about 2.3 inches tall, fits a 12-inch pizza, heats from top and bottom elements, and carries a PFAS-free ceramic coating on aluminum alloy, dishwasher-safe per Typhur, plus a high-heat self-cleaning mode for the top cavity. In exchange it measures 19.7 x 15.6 x 10.3 inches, weighs about 20 lb, cannot take a whole chicken or other tall foods, and costs premium money — observed at under $300 on Amazon checks against higher list prices. It suits open-plan cooks who mostly cook flat foods in a single layer and will use the app fan control; it does not suit shallow counters, cupboard storage or tight budgets.",
         "COSORI Pro LE 5-Quart — Air Whisper, with a wording conflict. ",
         "The Pro LE is the mid-size COSORI option: 5 quarts, 1,500W, 170–450°F per the Amazon listing, seven presets with preheat and keep warm in the listing title, and a ceramic-coated basket. Its noise evidence is COSORI's Air Whisper Technology, and the wording genuinely conflicts on COSORI's own page: the feature section says \"noise levels as low as 55dB,\" while the FAQ on the same page says Air Whisper \"keeps noise levels under 55dB during operation,\" and the Amazon description repeats \"under 55dB.\" \"As low as\" and \"under\" are different promises, no method is stated for either, and 55 dB is in any case a louder claim than the Lite Mini's or TurboBlaze's. We include it because a published figure plus a 450°F ceiling at this size is still useful evidence — just do not rank it above the quieter-claimed COSORIs.",
-        "Dimensions also need care: COSORI's product page lists 10.7 x 10.8 x 11.9 inches and 10 lb, while the Amazon listing gives 14.4 D x 10.8 W x 12.1 H inches including the handle (11.7 inches deep without it). Measure with the handle figure. COSORI's page showed $89.99 against a $99.99 list in late December 2026; confirm the live Amazon price for ASIN B0936FGLQS and model CAF-L501-KUS before ordering."
+        "Dimensions also need care: COSORI's product page lists 10.7 x 10.8 x 11.9 inches and 10 lb, while the Amazon listing gives 14.4 D x 10.8 W x 12.1 H inches including the handle (11.7 inches deep without it). Measure with the handle figure. COSORI's page showed under $90 against an under-$100 list; confirm the live Amazon price for ASIN B0936FGLQS and model CAF-L501-KUS before ordering."
       ],
       "image": {
         "src": "https://m.media-amazon.com/images/I/71QM4TEKo8L._AC_SL1500_.jpg",
@@ -2445,6 +2445,6 @@ const editorialGuides: Guide[] = [
 ];
 
 export const airFryerGuideAdditions: Guide[] = [
-  ...sourceBackedBuyingGuides,
-  ...editorialGuides,
+ ...sourceBackedBuyingGuides,
+ ...editorialGuides,
 ];
