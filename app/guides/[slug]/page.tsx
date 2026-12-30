@@ -107,10 +107,12 @@ function highlightStats(text: string) {
   );
 }
 
-/* Readability (Saahil 2026-12-29): no wall-of-text paragraphs. Long copy is
-   split on sentence boundaries into 2-3 sentence / ~75-word chunks at render
-   time — wording and meaning untouched. Decimals, abbreviations and model
-   numbers are protected so "5 inches (13 cm)" or "2.1-quart" never split. */
+/* Readability (Saahil 2026-12-29, corrected 2026-12-30): paragraphs run
+   2-3 lines — neither wall-of-text blocks nor one-line fragments. Long copy
+   is split on sentence boundaries (max ~70 words) and consecutive short
+   paragraphs are merged into ~35-55 word groups at render time — wording
+   and meaning untouched. Decimals, abbreviations and model numbers are
+   protected so "5 inches (13 cm)" or "2.1-quart" never split. */
 const DOT = "\u0001";
 function splitSentences(text: string): string[] {
   const protectedText = text
@@ -131,7 +133,7 @@ function chunkParagraph(text: string): string[] {
   let words = 0;
   for (const sentence of sentences) {
     const count = sentence.split(/\s+/).length;
-    if (current.length && (current.length >= 3 || words + count > 78)) {
+    if (current.length && (current.length >= 3 || words + count > 70)) {
       chunks.push(current.join(" "));
       current = [];
       words = 0;
@@ -205,6 +207,82 @@ function RichParagraph({ text }: { text: string }) {
     return <ChunkedText text={label[2]} leadLabel={label[1]} />;
   }
   return <ChunkedText text={text} />;
+}
+
+/** True for paragraphs that must keep their own frame/label, never merged. */
+function isStandaloneParagraph(text: string): boolean {
+  if (/who it suits:|who should skip it:/i.test(text)) return true;
+  const label = text.match(/^([A-Z][^:.]{2,42}):\s+([\s\S]+)$/);
+  if (label && !/^(https?|note|warning)$/i.test(label[1])) return true;
+  const segments = text.split(/;\s+/).map((part) => part.trim()).filter(Boolean);
+  return (
+    segments.length >= 3 &&
+    segments.every((part) => part.split(/\s+/).length <= 26) &&
+    !/[.!?]\s/.test(text.slice(0, text.indexOf(";")))
+  );
+}
+
+/**
+ * Merge consecutive short paragraphs so each rendered paragraph runs
+ * 2-3 lines (~35-55 words, 2-3 sentences, hard cap ~70 words) instead of
+ * one-line fragments. Standalone framed/labelled paragraphs stay separate.
+ */
+function mergeShortParagraphs(paragraphs: string[]): string[] {
+  const groups: string[] = [];
+  let current: string[] = [];
+  let words = 0;
+  let sentences = 0;
+  const flush = () => {
+    if (current.length) groups.push(current.join(" "));
+    current = [];
+    words = 0;
+    sentences = 0;
+  };
+  for (const paragraph of paragraphs) {
+    const text = paragraph.trim();
+    if (!text) continue;
+    if (isStandaloneParagraph(text)) {
+      flush();
+      groups.push(text);
+      continue;
+    }
+    const count = text.split(/\s+/).length;
+    const sentenceCount = splitSentences(text).length || 1;
+    if (current.length && words + count > 70) flush();
+    current.push(text);
+    words += count;
+    sentences += sentenceCount;
+    if (words >= 38 || sentences >= 3) flush();
+  }
+  flush();
+  // A short trailing fragment joins the previous plain group when it fits.
+  if (groups.length >= 2) {
+    const last = groups[groups.length - 1];
+    const prev = groups[groups.length - 2];
+    const lastWords = last.split(/\s+/).length;
+    const prevWords = prev.split(/\s+/).length;
+    if (
+      lastWords < 22 &&
+      !isStandaloneParagraph(last) &&
+      !isStandaloneParagraph(prev) &&
+      prevWords + lastWords <= 70
+    ) {
+      groups.splice(groups.length - 2, 2, `${prev} ${last}`);
+    }
+  }
+  return groups;
+}
+
+/** A run of paragraphs, merged/split to 2-3 lines each at render time. */
+function ParagraphList({ paragraphs }: { paragraphs?: string[] }) {
+  if (!paragraphs?.length) return null;
+  return (
+    <>
+      {mergeShortParagraphs(paragraphs).map((paragraph, index) => (
+        <RichParagraph key={`${index}-${paragraph.slice(0, 48)}`} text={paragraph} />
+      ))}
+    </>
+  );
 }
 
 /* "Did you know?" pinned fact frames (Saahil 2026-12-29). Every fact is a
@@ -709,7 +787,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           )}
 
           <div className="article-prose article-intro-prose">
-            {guide.intro.map((paragraph) => <RichParagraph key={paragraph} text={paragraph} />)}
+            <ParagraphList paragraphs={guide.intro} />
           </div>
 
           <ReadNextCard
@@ -725,7 +803,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               <h2>{section.title}</h2>
               <SectionFigure image={section.image ?? nextSectionImage()} heading={section.title} />
               <div className="article-prose section-prose">
-                {section.paragraphs?.map((paragraph) => <RichParagraph key={paragraph} text={paragraph} />)}
+                <ParagraphList paragraphs={section.paragraphs} />
               </div>
               {section.steps && (
                 <ol className="step-grid">
