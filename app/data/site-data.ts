@@ -444,7 +444,7 @@ export const categories: Category[] = [
       "body": "Old grounds and coffee oils flavour every fresh batch, so a weekly brush-out is part of owning any grinder. Budget burr sets are rarely sold as spares, which makes warranty length and maker-sold hoppers and bins worth checking before you buy."
     }
   ]
-}
+},
 {
   "slug": "stand-mixers",
   "name": "Stand Mixers",
