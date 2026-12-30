@@ -65,6 +65,14 @@ const sectionCopy: Record<string, { title: string; description: string }> = {
     title: "Choose the mechanism before the setting count.",
     description: "Budget burr and blade grinders compared by settings range, capacity, dosing and cleaning — blade models labelled honestly.",
   },
+  "stand-mixers": {
+    title: "Match the bowl to your batch, not the wattage to your hopes.",
+    description: "Budget stand mixers compared by bowl size, stated flour limits, stability, included tools and warranty paperwork.",
+  },
+  "slow-cookers": {
+    title: "Match the pot to your batch and your schedule.",
+    description: "Family slow cookers compared by capacity, programmable timers, automatic Warm, locking lids and insert limits.",
+  },
 };
 
 export default function GuidesPage() {

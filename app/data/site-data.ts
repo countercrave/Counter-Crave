@@ -8,7 +8,9 @@ export type CategorySlug =
   | "pizza-ovens"
   | "electric-kettles"
   | "electric-griddles"
-  | "coffee-grinders";
+  | "coffee-grinders"
+  | "stand-mixers"
+  | "slow-cookers";
 
 export type CategoryFoundation = {
   heading: string;
@@ -36,7 +38,7 @@ export type Product = {
   id: string;
   asin: string;
   name: string;
-  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles" | "rice-cookers" | "coffee-grinders";
+  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles" | "rice-cookers" | "coffee-grinders" | "stand-mixers" | "slow-cookers";
   image: string;
   imageAlt: string;
   capacity: string;
@@ -440,6 +442,98 @@ export const categories: Category[] = [
     {
       "heading": "Cleaning and warranty decide ownership",
       "body": "Old grounds and coffee oils flavour every fresh batch, so a weekly brush-out is part of owning any grinder. Budget burr sets are rarely sold as spares, which makes warranty length and maker-sold hoppers and bins worth checking before you buy."
+    }
+  ]
+}
+{
+  "slug": "stand-mixers",
+  "name": "Stand Mixers",
+  "shortName": "Stand mixers",
+  "eyebrow": "Baking power, honest limits",
+  "description": "Budget stand mixers compared by bowl size in real batches, stated flour limits, weight and stability, included tools and stated warranty \u2014 never by wattage headline alone.",
+  "promise": "Match the bowl to your batch, not the wattage to your hopes.",
+  "image": "https://m.media-amazon.com/images/I/41bfuTs0SXL._AC_SL1500_.jpg",
+  "imageAlt": "Cuisinart Precision Master SM-50 stand mixer in White Linen",
+  "featuredModel": "Cuisinart Precision Master SM-50",
+  "featuredAsin": "B01H7R1EJY",
+  "lookFor": [
+    {
+      "title": "Bowl size in real batches",
+      "body": "A 4-quart bowl covers most weekly baking. Bigger bowls only help if the body, gears and stated flour limit support the volume."
+    },
+    {
+      "title": "A stated flour limit",
+      "body": "A printed flour ceiling is worth more than a wattage claim. Where none is stated, keep dough batches modest."
+    },
+    {
+      "title": "Warranty and spare parts",
+      "body": "Stated coverage and sold-separately bowls and hooks predict ownership better than speed counts."
+    }
+  ],
+  "avoid": "the biggest bowl attached to the lightest body, with no stated warranty.",
+  "howToUse": "Start with your normal batch and dough habits, then compare bowl size, stated flour limits, weight, included tools, dishwasher wording and warranty.",
+  "foundation": [
+    {
+      "heading": "Bowl quarts are not kneading strength",
+      "body": "Volume tells you what fits, not what the gears can knead. A light plastic body under a 6.5-quart bowl still has limits, which is why a stated flour ceiling matters more than the quart headline. Translate quarts into loaves, cakes and cookie batches before you compare."
+    },
+    {
+      "heading": "Wattage is the weakest number on the box",
+      "body": "Makers publish wattage differently, and it says nothing about torque, gearing or heat. Treat it as a rough class marker and judge dough ability by weight, stability, stated limits and warranty paperwork instead."
+    },
+    {
+      "heading": "Tilt-heads need clearance",
+      "body": "Budget mixers tilt their heads back to swap tools, which needs vertical room under cabinets and counter depth for big bowls. Measure both, and decide honestly whether the machine lives out or lifts away, because stored mixers get used less."
+    },
+    {
+      "heading": "Paperwork is part of the product",
+      "body": "Warranty periods, manuals with honest speed limits and spare parts separate brands from anonymous listings. Some budget models state no warranty period at all; that silence is a cost to weigh against a bigger bowl."
+    }
+  ]
+}
+{
+  "slug": "slow-cookers",
+  "name": "Slow Cookers",
+  "shortName": "Slow cookers",
+  "eyebrow": "Dinner that waits for you",
+  "description": "Family slow cookers compared by capacity in real batches, manual versus programmable controls, automatic Warm, lid sealing, insert limits and stated warranty.",
+  "promise": "Match the pot to your batch and your schedule, not the feature list.",
+  "image": "https://hamiltonbeach.com/media/products/33969.jpg",
+  "imageAlt": "Hamilton Beach Set & Forget 6-quart programmable slow cooker",
+  "featuredModel": "Hamilton Beach Set & Forget 6-Quart",
+  "featuredAsin": "B00EZI26GO",
+  "lookFor": [
+    {
+      "title": "Capacity in real batches",
+      "body": "A 6-quart cooker covers most families. Bigger only helps if your normal batch fills it half to two-thirds."
+    },
+    {
+      "title": "Automatic Warm",
+      "body": "Programmable and probe modes switch to Warm alone. A manual dial never does, however big the pot."
+    },
+    {
+      "title": "Lid and insert limits",
+      "body": "Locking lids travel; plain glass does not. Stoneware and nonstick inserts each have oven and stovetop limits worth reading."
+    }
+  ],
+  "avoid": "the biggest pot with a manual dial, bought for small weeknight batches.",
+  "howToUse": "Start with household size and schedule, then compare capacity, controls, automatic Warm, lid type, insert limits, cleanup and warranty.",
+  "foundation": [
+    {
+      "heading": "Fill level decides even cooking",
+      "body": "Slow cookers work best half to two-thirds full, per FoodSafety.gov. Too full can undercook and too empty can overcook, which is why capacity should match your normal batch rather than your largest party."
+    },
+    {
+      "heading": "Thaw first, thermometer last",
+      "body": "USDA guidance says thaw meat, poultry and seafood before slow cooking and verify doneness with a food thermometer. Poultry needs 165\u00b0F and ground meats 160\u00b0F, whatever the recipe timer says."
+    },
+    {
+      "heading": "Warm holds, Low cooks",
+      "body": "Warm keeps finished food hot for serving; it is not a cooking or reheating setting. Keep hot food at or above 140\u00b0F and refrigerate leftovers within two hours."
+    },
+    {
+      "heading": "Sear-first is not stovetop-safe",
+      "body": "Multi-cookers brown in the appliance base. Their pots and stoneware crocks still carry oven and stovetop limits, so read the exact manual before putting any insert on a burner."
     }
   ]
 }
@@ -1850,6 +1944,357 @@ export const products: Product[] = [
   "buyUrl": "https://www.amazon.com/dp/B0CYLCVQSH?tag=countercrav0a-20",
   "sourceUrl": "https://shardorlife.com/products/coffee-burr-grinder-48-settings-black",
   "sourceName": "SHARDOR"
+},
+{
+  "id": "cuisinart-sm50nas",
+  "asin": "B01H7R1EJY",
+  "name": "Cuisinart Precision Master 5.5-Quart Stand Mixer SM-50NAS (White Linen)",
+  "category": "stand-mixers",
+  "image": "https://m.media-amazon.com/images/I/41bfuTs0SXL._AC_SL1500_.jpg",
+  "imageAlt": "Cuisinart Precision Master SM-50 stand mixer in White Linen with stainless bowl",
+  "capacity": "5.5 qt polished stainless steel",
+  "power": "500W published",
+  "format": "Tilt-back head, 12 speeds, die-cast metal stated by Cuisinart",
+  "bestFor": "Weekly bakers who want build quality and a stated 3-year warranty.",
+  "skipIf": "The exact color price has drifted above your budget, or you need a light lift-away mixer.",
+  "features": [
+    "12 speeds with dial control",
+    "Chef whisk, dough hook, flat paddle and splash guard with pour spout",
+    "Front power outlet for optional attachments sold separately",
+    "Bowl and accessories dishwasher safe per Cuisinart"
+  ],
+  "cons": [
+    "White Linen price class drifts \u2014 confirm the current price on Amazon",
+    "Heavy at about 18.4 lb listed; attachments cost extra"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B01H7R1EJY?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B01H7R1EJY",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "hamilton-beach-63390",
+  "asin": "B00JR5AAYU",
+  "name": "Hamilton Beach 7-Speed Stand Mixer 63390 (4-Qt, Black)",
+  "category": "stand-mixers",
+  "image": "https://m.media-amazon.com/images/I/41kEuY5G9EL._SL500_.jpg",
+  "imageAlt": "Hamilton Beach 63390 4-quart stand mixer in black with dough hook and whisk",
+  "capacity": "4 qt stainless steel",
+  "power": "300W published",
+  "format": "Tilt-head, 7 speeds, planetary mixing",
+  "bestFor": "First-time bakers who want a light, simple, easy-to-store mixer.",
+  "skipIf": "You bake double batches or need a bowl handle.",
+  "features": [
+    "Flat beater, whisk, dough hook and splatter shield included",
+    "One-year warranty stated",
+    "Bowl and tools dishwasher-safe per manual, no SANI setting"
+  ],
+  "cons": [
+    "Manual restricts bread to dough hook at Speed 1",
+    "Whisk minimum 2 egg whites or 1 cup cream; no bowl handle"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B00JR5AAYU?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B00JR5AAYU",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "aucma-sm1518n",
+  "asin": "B07NY886CD",
+  "name": "Aucma 6.5-Quart Tilt-Head Stand Mixer SM-1518N (Black)",
+  "category": "stand-mixers",
+  "image": "https://m.media-amazon.com/images/I/41AlRSHV0dL._SL500_.jpg",
+  "imageAlt": "Aucma 6.5-quart tilt-head stand mixer in black with dual-handle stainless bowl",
+  "capacity": "6.5 qt stainless steel, dual handles",
+  "power": "660W published",
+  "format": "Tilt-head, 6 speeds + Pulse",
+  "bestFor": "Big-batch bakers who want the largest bowl in the budget class.",
+  "skipIf": "You need a stated warranty period or a metal housing.",
+  "features": [
+    "Dual bowl handles for lifting and pouring",
+    "Whisk, dough hook, beater and splash guard with access hatch",
+    "Full-metal gears claimed in listing copy"
+  ],
+  "cons": [
+    "Warranty period not stated \u2014 verify listing/manual",
+    "ABS plastic housing; deep footprint, check counter depth"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B07NY886CD?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B07NY886CD",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "vivohome-vh291re",
+  "asin": "B07HCHWK88",
+  "name": "VIVOHOME 6-Quart Tilt-Head Stand Mixer VH291-RE (Bright Red)",
+  "category": "stand-mixers",
+  "image": "https://m.media-amazon.com/images/I/41AaHIBGjbL._SL500_.jpg",
+  "imageAlt": "VIVOHOME VH291-RE 6-quart tilt-head stand mixer in bright red with attachments",
+  "capacity": "6 qt stainless steel with handle",
+  "power": "660W published",
+  "format": "Tilt-head, 10 speeds + Pulse, planetary mixing",
+  "bestFor": "Big-batch bakers who want a stated flour limit to plan around.",
+  "skipIf": "You want dishwasher-safe attachments or a heavy, planted body.",
+  "features": [
+    "Maker-stated 2.2 lb flour ceiling, about three loaves",
+    "Locking handled bowl and suction-cup feet",
+    "One-year warranty stated in manual"
+  ],
+  "cons": [
+    "Hand-wash hook and beater per maker guidance",
+    "Light 11 lb body; listed dimensions look transposed \u2014 verify footprint"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B07HCHWK88?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B07HCHWK88",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "kitchen-in-the-box-ksm60b",
+  "asin": "B0C89BMQZB",
+  "name": "Kitchen in the Box 6.5-Quart Stand Mixer KSM60B (Black)",
+  "category": "stand-mixers",
+  "image": "https://m.media-amazon.com/images/I/41VDlbHEh8L.jpg",
+  "imageAlt": "Kitchen in the Box 6.5-quart stand mixer in black with dual-handle bowl",
+  "capacity": "6.5 qt stainless steel, dual handles",
+  "power": "Not stated on US listing \u2014 verify listing/manual",
+  "format": "Tilt-head, 10 speeds, planetary mixing",
+  "bestFor": "Big-bowl buyers who accept paperwork gaps for capacity.",
+  "skipIf": "You need stated wattage, warranty or dishwasher wording before buying.",
+  "features": [
+    "Dual bowl handles and transparent splash lid",
+    "Aluminium dough hook and flat beater, stainless whisk",
+    "Ten speeds with planetary mixing"
+  ],
+  "cons": [
+    "Wattage and warranty period not stated \u2014 verify listing/manual",
+    "Near-identical listings: confirm exact model, capacity and color"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0C89BMQZB?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0C89BMQZB",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "betty-crocker-bc4325w",
+  "asin": "B0DB1VSV2S",
+  "name": "Betty Crocker 3.7-Quart Stand Mixer BC-4325W (White)",
+  "category": "stand-mixers",
+  "image": "https://m.media-amazon.com/images/I/71WibnO4NEL._AC_SL1500_.jpg",
+  "imageAlt": "Betty Crocker BC-4325W 3.7-quart stand mixer in white",
+  "capacity": "3.7 qt stainless steel",
+  "power": "300W published",
+  "format": "Tilt-head, 10 speeds, planetary mixing",
+  "bestFor": "Small kitchens and first-time bakers making cakes and cookies.",
+  "skipIf": "You knead heavy bread dough or bake double batches.",
+  "features": [
+    "Scraper flat beater, whisk and dough hook included",
+    "Only 5.7 lb listed \u2014 lifts into a cabinet easily",
+    "Bowl and attachments dishwasher-safe per manual; shield hand-wash"
+  ],
+  "cons": [
+    "Small bowl and light body limit dough work",
+    "Warranty period not stated \u2014 verify listing/manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0DB1VSV2S?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0DB1VSV2S",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "dash-everyday-dcsm250",
+  "asin": "B005OCZPP4",
+  "name": "Dash Everyday Stand Mixer DCSM250 (3-Qt)",
+  "category": "stand-mixers",
+  "image": "https://m.media-amazon.com/images/I/41F-m6XuIRL._SL500_.jpg",
+  "imageAlt": "Dash Everyday compact stand mixer with twin beaters and stainless bowl",
+  "capacity": "3 qt stainless steel",
+  "power": "250W published",
+  "format": "Tilt-head twin-beater, rotating bowl plate, 6 speeds",
+  "bestFor": "The tightest budgets and soft, small batches like frosting and batter.",
+  "skipIf": "You bake bread dough or need a whisk \u2014 choose another pick.",
+  "features": [
+    "Twin beaters and twin dough hooks included",
+    "One-year limited warranty stated",
+    "Compact and lightweight for small counters"
+  ],
+  "cons": [
+    "Not planetary mixing; no whisk or splash guard",
+    "Manual limits it to soft ingredients, 10 minutes continuous maximum"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B005OCZPP4?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B005OCZPP4",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "hamilton-beach-set-and-forget-33969ag",
+  "asin": "B00EZI26GO",
+  "name": "Hamilton Beach Set & Forget Programmable Slow Cooker 33969AG (6-Qt)",
+  "category": "slow-cookers",
+  "image": "https://hamiltonbeach.com/media/products/33969.jpg",
+  "imageAlt": "Hamilton Beach Set & Forget 6-quart programmable slow cooker with clip-tight gasket lid",
+  "capacity": "6 qt oval stoneware",
+  "power": "275W listed",
+  "format": "Probe, Program and Manual modes, clip-tight gasket lid",
+  "bestFor": "Families who want roasts cooked to temperature and automatic Warm.",
+  "skipIf": "You need a confirmed maximum-hours figure or maker-direct availability \u2014 verify listing/manual.",
+  "features": [
+    "Probe cooks meat to a set temperature, then switches to Warm",
+    "Program mode switches to Warm on a timer",
+    "Crock and glass lid dishwasher-safe"
+  ],
+  "cons": [
+    "Model naming varies \u2014 confirm exact model on listing",
+    "Maximum-hours figures conflict between sources"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B00EZI26GO?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B00EZI26GO",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "crock-pot-scv700",
+  "asin": "B003OAJGJO",
+  "name": "Crock-Pot 7-Quart Oval Manual Slow Cooker SCV700 (Stainless)",
+  "category": "slow-cookers",
+  "image": "https://m.media-amazon.com/images/I/71ZmD+BXX+L._AC_SL1500_.jpg",
+  "imageAlt": "Crock-Pot 7-quart oval manual slow cooker in stainless steel with dial control",
+  "capacity": "7 qt oval stoneware",
+  "power": "Not stated consistently \u2014 verify listing/manual",
+  "format": "Manual dial: High, Low, Warm",
+  "bestFor": "Budget families who want a big, simple pot.",
+  "skipIf": "You need a timer or automatic Warm \u2014 this dial never switches itself.",
+  "features": [
+    "Removable stoneware, lid and stoneware dishwasher-safe",
+    "Stoneware oven-safe to 400\u00b0F per listing",
+    "One-year warranty stated in listing field"
+  ],
+  "cons": [
+    "No timer, no automatic Warm, no locking lid claimed",
+    "Serving and wattage figures conflict between sources"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B003OAJGJO?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B003OAJGJO",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "ninja-possiblecooker-pro-mc1001",
+  "asin": "B0B4PPHG8G",
+  "name": "Ninja PossibleCooker PRO 8.5-Quart Multi-Cooker MC1001",
+  "category": "slow-cookers",
+  "image": "https://i5.walmartimages.com/seo/Ninja-Foodi-8-5-Qt-PossibleCooker-PRO-Gray-MC1001_9fca1e4a-6aa9-41b9-a757-6799ec8529a2.c3b5324ff268865d5e675d72dbcf141e.jpeg",
+  "imageAlt": "Ninja PossibleCooker PRO 8.5-quart multi-cooker in gray with glass lid",
+  "capacity": "8.5 qt removable nonstick pot",
+  "power": "1200W",
+  "format": "8 functions: Slow Cook, Sear/Saut\u00e9, Braise, Steam, Bake, Proof, Sous Vide, Keep Warm",
+  "bestFor": "Entertaining-size batches and sear-first cooking in one pot.",
+  "skipIf": "Your counter is small or your budget is tight \u2014 confirm the current price on Amazon.",
+  "features": [
+    "Timed cycles beep and switch to Keep Warm",
+    "Pot oven-safe to 500\u00b0F",
+    "Glass lid with detachable spoon-ladle rest"
+  ],
+  "cons": [
+    "Pot is not stovetop-safe; hand-wash recommended",
+    "Large footprint, about 14.55 lb listed"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0B4PPHG8G?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B0B4PPHG8G",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "crock-pot-mytime-7qt",
+  "asin": "B097F4QKVY",
+  "name": "Crock-Pot MyTime Cook & Carry Programmable Slow Cooker CPSCVTS70LL-S (7-Qt)",
+  "category": "slow-cookers",
+  "image": "https://www.crock-pot.ca/on/demandware.static/-/Sites-master-catalog/default/dw65f114c8/images/Crock%20Pot/CPSCVTS70LLS033_Aug.jpg",
+  "imageAlt": "Crock-Pot MyTime 7-quart programmable slow cooker with locking travel lid",
+  "capacity": "7 qt oval stoneware",
+  "power": "Not stated consistently \u2014 verify listing/manual",
+  "format": "Set-mealtime programming plus manual control, locking travel lid",
+  "bestFor": "Scheduled households and potluck travel.",
+  "skipIf": "No live offer is showing, or you need a clearly stated warranty period.",
+  "features": [
+    "MyTime adjusts the cycle to finish at your set mealtime",
+    "Locking travel lid with carry handles",
+    "Stoneware oven-safe to 400\u00b0F per listing; stoneware and lid dishwasher-safe"
+  ],
+  "cons": [
+    "Availability has looked patchy \u2014 confirm seller and offer",
+    "Warranty period not clearly stated \u2014 verify listing/manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B097F4QKVY?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B097F4QKVY",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "cuisinart-cook-central-msc600",
+  "asin": "B008YEXC22",
+  "name": "Cuisinart Cook Central 3-in-1 Multicooker MSC-600NAS (6-Qt)",
+  "category": "slow-cookers",
+  "image": "https://content.abt.com/media/images/products/BDP_Images/cuisinart-cooker-MSC600NAS-front-view.jpg",
+  "imageAlt": "Cuisinart Cook Central 6-quart multicooker in stainless steel",
+  "capacity": "6 qt nonstick aluminium pot",
+  "power": "960W listed",
+  "format": "Slow Cook, Brown/Saut\u00e9 to 400\u00b0F, Steam",
+  "bestFor": "Brown-first cooks who also steam in the same appliance.",
+  "skipIf": "You need a locking travel lid or an oven-safe insert.",
+  "features": [
+    "Automatic Keep Warm after cooking",
+    "Steaming rack included; removable parts dishwasher-safe",
+    "Limited 3-year warranty stated"
+  ],
+  "cons": [
+    "Glass lid does not lock",
+    "Pot is not for stovetop or oven use"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B008YEXC22?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B008YEXC22",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "crock-pot-scr300ss",
+  "asin": "B003UCG8II",
+  "name": "Crock-Pot 3-Quart Round Manual Slow Cooker SCR300-SS",
+  "category": "slow-cookers",
+  "image": "https://i5.walmartimages.com/seo/Crock-Pot-3-Quart-Round-Manual-Slow-Cooker-Stainless-Steel-and-Black-SCR300-SS_964bae35-fa05-4e76-8666-c337904caafb.6d73575b28d082b61152edfa4e3e40f2.jpeg",
+  "imageAlt": "Crock-Pot 3-quart round manual slow cooker in stainless steel and black",
+  "capacity": "3 qt round stoneware",
+  "power": "Not stated consistently \u2014 verify listing/manual",
+  "format": "Manual dial: Off, Low, High, Warm",
+  "bestFor": "Couples, dips, sides and small batches.",
+  "skipIf": "You cook family roasts \u2014 choose a 6 or 7-quart pick instead.",
+  "features": [
+    "Removable round stoneware, dishwasher-safe with lid",
+    "Simple dial, nothing to program",
+    "Compact footprint for small counters"
+  ],
+  "cons": [
+    "No timer and no automatic Warm",
+    "Dimension figures conflict slightly \u2014 measure your shelf"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B003UCG8II?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B003UCG8II",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "crock-pot-10qt-manual",
+  "asin": "B071RNSKX9",
+  "name": "Crock-Pot 10-Quart Manual Slow Cooker (Oat Milk)",
+  "category": "slow-cookers",
+  "image": "https://images.salsify.com/image/upload/f_auto,c_limit,w_1080,q_auto/c6e6f1c4943da97cdbc033c191e7eb298f545af8.jpg",
+  "imageAlt": "Crock-Pot 10-quart manual slow cooker in Oat Milk finish",
+  "capacity": "10 qt removable stoneware",
+  "power": "450W per listing summaries",
+  "format": "Manual dial: High, Low, Warm",
+  "bestFor": "Crowds, reunions, batch cooking and freezer meals.",
+  "skipIf": "Your counter is narrow, or you need automatic Warm or a stated locking lid.",
+  "features": [
+    "Largest capacity in this guide",
+    "Insert oven-safe to 400\u00b0F per listing summaries",
+    "Pot and lid dishwasher-safe per listing summaries"
+  ],
+  "cons": [
+    "Very wide footprint; heavy when full",
+    "Locking lid not stated for this variant \u2014 verify exact color listing"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B071RNSKX9?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B071RNSKX9",
+  "sourceName": "Amazon listing"
 },
 ];
 
