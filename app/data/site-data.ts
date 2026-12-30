@@ -490,7 +490,7 @@ export const categories: Category[] = [
       "body": "Warranty periods, manuals with honest speed limits and spare parts separate brands from anonymous listings. Some budget models state no warranty period at all; that silence is a cost to weigh against a bigger bowl."
     }
   ]
-}
+},
 {
   "slug": "slow-cookers",
   "name": "Slow Cookers",
