@@ -73,6 +73,10 @@ const sectionCopy: Record<string, { title: string; description: string }> = {
     title: "Match the pot to your batch and your schedule.",
     description: "Family slow cookers compared by capacity, programmable timers, automatic Warm, locking lids and insert limits.",
   },
+  "pressure-cookers": {
+    title: "Match the pot to your batch and your recipes.",
+    description: "Electric pressure cookers compared by capacity, stainless versus ceramic pots, published pressure, steam release and canning safety.",
+  },
 };
 
 export default function GuidesPage() {

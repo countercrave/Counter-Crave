@@ -10,7 +10,8 @@ export type CategorySlug =
   | "electric-griddles"
   | "coffee-grinders"
   | "stand-mixers"
-  | "slow-cookers";
+  | "slow-cookers"
+  | "pressure-cookers";
 
 export type CategoryFoundation = {
   heading: string;
@@ -38,7 +39,7 @@ export type Product = {
   id: string;
   asin: string;
   name: string;
-  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles" | "rice-cookers" | "coffee-grinders" | "stand-mixers" | "slow-cookers";
+  category: "air-fryers" | "blenders" | "electric-kettles" | "coffee-makers" | "electric-griddles" | "rice-cookers" | "coffee-grinders" | "stand-mixers" | "slow-cookers" | "pressure-cookers";
   image: string;
   imageAlt: string;
   capacity: string;
@@ -534,6 +535,52 @@ export const categories: Category[] = [
     {
       "heading": "Sear-first is not stovetop-safe",
       "body": "Multi-cookers brown in the appliance base. Their pots and stoneware crocks still carry oven and stovetop limits, so read the exact manual before putting any insert on a burner."
+    }
+  ]
+},
+{
+  "slug": "pressure-cookers",
+  "name": "Pressure Cookers",
+  "shortName": "Pressure cookers",
+  "eyebrow": "Beans and roasts, fast",
+  "description": "Electric pressure cookers compared by capacity in real batches, stainless versus ceramic inner pots, published pressure figures, steam-release design, cleanup and stated warranty.",
+  "promise": "Match the pot to your batch and your recipes, not the preset count.",
+  "image": "https://media-www.canadiantire.ca/product/living/kitchen/kitchen-appliances/0432672/instant-pot-duo-6-quart-pressure-cooker-a5b010f6-c927-4117-b84b-7326d5adab60-jpgrendition.jpg",
+  "imageAlt": "Instant Pot Duo 6-quart electric pressure cooker",
+  "featuredModel": "Instant Pot Duo 6-Quart",
+  "featuredAsin": "B00FLYWNYQ",
+  "lookFor": [
+    {
+      "title": "Capacity in real batches",
+      "body": "A 6-quart cooker is the recipe-standard family size. Bigger only helps if your normal batch fills it well."
+    },
+    {
+      "title": "Inner pot material",
+      "body": "Stainless steel lasts and sears hard. Ceramic-coated pots release grains easily but want gentle utensils."
+    },
+    {
+      "title": "Steam release design",
+      "body": "Angled vents, diffuser switches and hands-free release keep hands out of the steam path on every cook."
+    }
+  ],
+  "avoid": "the biggest pot with the most presets, bought for small weeknight batches.",
+  "howToUse": "Start with household size and recipe habits, then compare capacity, pot material, published pressure, release design, cleanup and warranty.",
+  "foundation": [
+    {
+      "heading": "Temperature does the cooking",
+      "body": "Sealed steam raises the boiling point of water to roughly 240\u00b0F to 250\u00b0F at high pressure. That hotter environment, not squeezing, is why beans and roasts cook fast."
+    },
+    {
+      "heading": "Cooking yes, canning no",
+      "body": "The National Center for Home Food Preservation does not recommend USDA canning processes in electric multi-cookers. Low-acid canning belongs in a stovetop pressure canner."
+    },
+    {
+      "heading": "Fill lines are safety lines",
+      "body": "Most manuals cap pressure cooking at two-thirds full, and half full for foamy foods like beans and grains. Headroom keeps foam out of the valve."
+    },
+    {
+      "heading": "Thin liquid makes the steam",
+      "body": "Water and broth count toward the liquid minimum; thick sauces alone do not. Too little thin liquid is the usual cause of burn warnings."
     }
   ]
 }
@@ -2294,6 +2341,181 @@ export const products: Product[] = [
   ],
   "buyUrl": "https://www.amazon.com/dp/B071RNSKX9?tag=countercrav0a-20",
   "sourceUrl": "https://www.amazon.com/dp/B071RNSKX9",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "instant-pot-duo-6qt",
+  "asin": "B00FLYWNYQ",
+  "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker (6-Qt)",
+  "category": "pressure-cookers",
+  "image": "https://media-www.canadiantire.ca/product/living/kitchen/kitchen-appliances/0432672/instant-pot-duo-6-quart-pressure-cooker-a5b010f6-c927-4117-b84b-7326d5adab60-jpgrendition.jpg",
+  "imageAlt": "Instant Pot Duo 6-quart electric pressure cooker in stainless steel",
+  "capacity": "6 qt stainless steel pot",
+  "power": "1000W listed",
+  "format": "7 functions, 13 smart programs, low/high pressure",
+  "bestFor": "Most homes that want the recipe-standard size and a pot with no coating to wear out.",
+  "skipIf": "You want sous vide or a wide searing surface \u2014 look at the COSORI or Ninja instead.",
+  "features": [
+    "18/8 stainless steel inner pot with tri-ply bottom",
+    "Pressure cook, slow cook, rice, saut\u00e9, steam, yogurt, keep warm",
+    "Lid, inner pot and steam rack dishwasher-safe per listing"
+  ],
+  "cons": [
+    "No sous vide mode",
+    "Working pressure not stated in sources checked \u2014 verify manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B00FLYWNYQ?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B00FLYWNYQ",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "cosori-pressure-cooker-6qt",
+  "asin": "B0BFX95J5P",
+  "name": "COSORI 6-Quart 9-in-1 Pressure Cooker CMC-CO601-SUS",
+  "category": "pressure-cookers",
+  "image": "https://cosori.com/cdn/shop/products/01.00_WA1_0922CMC-CO601-SUS_Pot_Lid.png?v=1755503008&width=900",
+  "imageAlt": "COSORI 6-quart pressure cooker CMC-CO601-SUS with ceramic-coated inner pot and lid",
+  "capacity": "6 qt ceramic-coated pot",
+  "power": "1100W",
+  "format": "13 listed functions incl. sous vide and ferment",
+  "bestFor": "Budget cooks who want easy release plus sous vide and yogurt-style ferment.",
+  "skipIf": "You want a bare stainless pot forever \u2014 ceramic coatings need gentle utensils.",
+  "features": [
+    "Published pressure: low 5.1\u20138 psi, high 9.4\u201312.3 psi",
+    "Angled steam release with Seal/Vent button away from the valve",
+    "Sous vide, ferment, sterilize, slow cook, rice and saut\u00e9 modes"
+  ],
+  "cons": [
+    "Ceramic coating can wear over years",
+    "Dimension figures conflict between maker page and manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0BFX95J5P?tag=countercrav0a-20",
+  "sourceUrl": "https://cosori.com/products/6-0-quart-pressure-cooker",
+  "sourceName": "COSORI"
+},
+{
+  "id": "ninja-hyperheat-pc201",
+  "asin": "B0FJ9YL548",
+  "name": "Ninja HyperHeat 9-in-1 Electric Pressure Cooker PC201 (6.5-Qt)",
+  "category": "pressure-cookers",
+  "image": "https://assets.sharkninja.com/image/upload/v1770045384/storefront/products/PC201/PC201_Hero_Desktop_01_u7oyfr.png",
+  "imageAlt": "Ninja HyperHeat 6.5-quart pressure cooker PC201 with wide SimpliServe pot",
+  "capacity": "6.5 qt wide ceramic pot",
+  "power": "1200W",
+  "format": "9 functions incl. sear/saut\u00e9, pasta, sous vide, yogurt",
+  "bestFor": "Families who brown big batches and serve straight from the pot.",
+  "skipIf": "Your counter is small or budget tight \u2014 17.64 lb listed and premium class.",
+  "features": [
+    "9.5-inch cooking surface for searing in fewer batches",
+    "Removable SimpliServe pot goes from cooker to table",
+    "Fits up to a 4-lb chicken or 5-lb roast per maker"
+  ],
+  "cons": [
+    "Ceramic pot wants gentle utensils",
+    "Working pressure not stated in sources checked \u2014 verify manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B0FJ9YL548?tag=countercrav0a-20",
+  "sourceUrl": "https://www.sharkninja.com/ninja-hyperheat-6.5-qt-pressure-cooker-with-simpliserve-pot--blue-macaron/PC201.html",
+  "sourceName": "SharkNinja"
+},
+{
+  "id": "instant-pot-pro-6qt",
+  "asin": "B08PQ2KWHS",
+  "name": "Instant Pot Pro 10-in-1 Electric Pressure Cooker (6-Qt)",
+  "category": "pressure-cookers",
+  "image": "https://i5.walmartimages.com/seo/Instant-Pot-Pro-6-Quart-Electric-Pressure-Cooker-10-in-1-Slow-Cooker-Rice-Grain-Cooker-Steamer-Saut-Sous-Vide-Yogurt-Maker-Sterilizer-Warmer_f56b4fd1-c3cd-4a05-a084-7d288d0d49f3.7cfdcfaba5f9a3f19ba5a31aff5fe0cd.jpeg",
+  "imageAlt": "Instant Pot Pro 6-quart electric pressure cooker in black with dial control",
+  "capacity": "6 qt stainless steel pot with handles",
+  "power": "1200W listed",
+  "format": "10 functions, 28 one-touch options, sous vide",
+  "bestFor": "Cooks who want the handled pot, spare ring and deepest program list.",
+  "skipIf": "You only need the core functions \u2014 the Duo covers them for less.",
+  "features": [
+    "Stay-cool inner pot handles; flat-bottom stainless pot",
+    "Extra sealing ring and stainless steam rack included",
+    "Slide-switch gentle steam release with diffuser cover"
+  ],
+  "cons": [
+    "Premium class over the Duo",
+    "Working pressure not stated in sources checked \u2014 verify manual"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B08PQ2KWHS?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B08PQ2KWHS",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "instant-pot-duo-8qt",
+  "asin": "B01B1VC13K",
+  "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker (8-Qt)",
+  "category": "pressure-cookers",
+  "image": "https://cdn.pricejive.com/p_img_e86c46f8-ac06-4d49-8018-5cfe92941391.webp",
+  "imageAlt": "Instant Pot Duo 8-quart electric pressure cooker in stainless steel",
+  "capacity": "8 qt stainless steel pot",
+  "power": "1200W listed",
+  "format": "7 functions, 13 smart programs",
+  "bestFor": "Large families, gatherings and freezer batch cooking.",
+  "skipIf": "Your normal batch is small \u2014 a big pot pressurizes slowly and eats counter space.",
+  "features": [
+    "18/8 stainless steel pot with tri-ply bottom per listing",
+    "Described as serving up to 8",
+    "Same Duo function set at batch scale"
+  ],
+  "cons": [
+    "Large footprint; heavy when full",
+    "Confirm exact size and seller \u2014 Duo names repeat across capacities"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B01B1VC13K?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B01B1VC13K",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "instant-pot-duo-mini-3qt",
+  "asin": "B06Y1YD5W7",
+  "name": "Instant Pot Duo Mini 7-in-1 Electric Pressure Cooker (3-Qt)",
+  "category": "pressure-cookers",
+  "image": "https://i5.walmartimages.com/seo/Instant-Pot-Duo-Mini-3-Quart-Electric-Pressure-Cooker-7-in-1-Yogurt-Maker-Food-Steamer-Slow-Cooker-Rice-Cooker-More_318d40e3-c50d-4753-a12f-f9265886bc8b.2529afb3c83708f9cdd72e654994de62.jpeg",
+  "imageAlt": "Instant Pot Duo Mini 3-quart electric pressure cooker in stainless steel",
+  "capacity": "3 qt stainless steel pot",
+  "power": "700W listed",
+  "format": "7 functions incl. yogurt and rice",
+  "bestFor": "One or two people, side dishes and small kitchens.",
+  "skipIf": "You cook family batches \u2014 choose a 6-quart pick instead.",
+  "features": [
+    "Stainless steel tri-ply inner pot",
+    "Full Duo function set at mini scale",
+    "Compact footprint, 8.65 lb listed"
+  ],
+  "cons": [
+    "Too small for most family meals; recipes need scaling",
+    "Program count differs between listing and maker page"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B06Y1YD5W7?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B06Y1YD5W7",
+  "sourceName": "Amazon listing"
+},
+{
+  "id": "breville-fast-slow-pro",
+  "asin": "B013I40R8E",
+  "name": "Breville Fast Slow Pro Pressure Cooker BPR700BSS (6-Qt)",
+  "category": "pressure-cookers",
+  "image": "https://m.media-amazon.com/images/I/71+fpfUFZvL.jpg",
+  "imageAlt": "Breville Fast Slow Pro pressure cooker BPR700BSS in brushed stainless steel",
+  "capacity": "6 qt ceramic-coated bowl",
+  "power": "Not stated consistently \u2014 verify listing/manual",
+  "format": "11 pressure settings, 8 pressure levels 1.5\u201312 psi",
+  "bestFor": "Cooks who fine-tune pressure and want hands-free steam release.",
+  "skipIf": "Budget is tight \u2014 this is the highest price class in the guide.",
+  "features": [
+    "Dual top and bottom sensors monitor temperature and pressure",
+    "Hands-free Auto Quick, Auto Pulse or Natural release",
+    "Stainless steamer basket and rack included"
+  ],
+  "cons": [
+    "Ceramic-coated bowl wants gentle care",
+    "Wattage figures conflict for the US model in sources checked"
+  ],
+  "buyUrl": "https://www.amazon.com/dp/B013I40R8E?tag=countercrav0a-20",
+  "sourceUrl": "https://www.amazon.com/dp/B013I40R8E",
   "sourceName": "Amazon listing"
 },
 ];
