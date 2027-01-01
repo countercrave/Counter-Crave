@@ -77,6 +77,58 @@ const sectionCopy: Record<string, { title: string; description: string }> = {
     title: "Match the pot to your batch and your recipes.",
     description: "Electric pressure cookers compared by capacity, stainless versus ceramic pots, published pressure, steam release and canning safety.",
   },
+  "knife-sharpeners": {
+    title: "Match the angle to your knife block.",
+    description: "Electric knife sharpeners compared by 15-degree versus 20-degree edges, stages, abrasives, serrated support and honing.",
+  },
+  "water-filter-pitchers": {
+    title: "Match the filter to your water.",
+    description: "Water filter pitchers compared by certified lead and PFAS claims, filter life, cost per gallon and fridge fit.",
+  },
+  "meat-thermometers": {
+    title: "Match the probe to the cook, not the display to your hopes.",
+    description: "Instant-read and wireless meat thermometers compared by maker-stated accuracy, speed, water resistance, battery design and stated warranty.",
+  },
+  "spice-grinders": {
+    title: "Match the bowl to your blends, not the wattage to your hopes.",
+    description: "Electric spice grinders compared by removable bowls, stated capacity, blade versus burr use, cleaning and coffee-spice flavor carryover.",
+  },
+  "sous-vide-cookers": {
+    title: "Match the circulator to your vessel and your controls.",
+    description: "Sous vide immersion circulators compared by power, screen versus app-only controls, published accuracy and flow, mounting and food safety.",
+  },
+  "bread-makers": {
+    title: "Match the loaf shape to your household.",
+    description: "Bread makers compared by horizontal versus vertical loaves, gluten-free courses, delay timers, dispensers and cleaning.",
+  },
+  "juicers": {
+    title: "Match the juicer to what you actually juice.",
+    description: "Cold-press and centrifugal juicers compared by greens performance, pulp control, cleaning, noise and stated warranty.",
+  },
+  "countertop-dishwashers": {
+    title: "Match the machine to your faucet and your plates.",
+    description: "Countertop dishwashers compared by tank versus faucet supply, place settings, plate size, cabinet clearance, drying and seller quality.",
+  },
+  "mini-fridges": {
+    title: "Match the fridge to your hall rules and freezer needs.",
+    description: "Mini fridges for dorm rooms compared by freezer type, capacity layout, dimensions, stated energy use, noise and dorm rules.",
+  },
+  "electric-hot-pots": {
+    title: "Match the pot to your table, then the broth.",
+    description: "Electric hot pots compared by capacity, divider design, wattage, coating versus stainless steel, cleanup, cord reach and safety.",
+  },
+  "electric-can-openers": {
+    title: "Match the cut to your hands.",
+    description: "Electric can openers compared by side cut versus top cut, weak-grip start effort, cordless storage, can height and warranty.",
+  },
+  "waffle-makers": {
+    title: "Match the batch to your table.",
+    description: "Waffle makers compared by batch size, Belgian versus classic style, plate cleaning, browning control and storage.",
+  },
+  "milk-frothers": {
+    title: "Match the jug to your drinks.",
+    description: "Electric milk frothers compared by foam capacity, cold foam, temperature control, cleaning design and warranty.",
+  },
 };
 
 export default function GuidesPage() {

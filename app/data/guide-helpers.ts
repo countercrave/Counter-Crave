@@ -127,6 +127,19 @@ export const categoryNames: Record<Guide["category"], string> = {
   "stand-mixers": "Stand mixers",
   "slow-cookers": "Slow cookers",
   "pressure-cookers": "Pressure cookers",
+  "knife-sharpeners": "Knife sharpeners",
+  "water-filter-pitchers": "Water filter pitchers",
+  "meat-thermometers": "Meat thermometers",
+  "spice-grinders": "Spice grinders",
+  "sous-vide-cookers": "Sous vide cookers",
+  "bread-makers": "Bread makers",
+  "juicers": "Juicers",
+  "countertop-dishwashers": "Countertop dishwashers",
+  "mini-fridges": "Mini fridges",
+  "electric-hot-pots": "Electric hot pots",
+  "electric-can-openers": "Electric can openers",
+  "waffle-makers": "Waffle makers",
+  "milk-frothers": "Milk frothers",
 };
 
 export const categorySubjects: Record<Guide["category"], string> = {
@@ -143,6 +156,19 @@ export const categorySubjects: Record<Guide["category"], string> = {
   "stand-mixers": "stand mixer",
   "slow-cookers": "slow cooker",
   "pressure-cookers": "pressure cooker",
+  "knife-sharpeners": "knife sharpener",
+  "water-filter-pitchers": "water filter pitcher",
+  "meat-thermometers": "meat thermometer",
+  "spice-grinders": "spice grinder",
+  "sous-vide-cookers": "sous vide cooker",
+  "bread-makers": "bread maker",
+  "juicers": "juicer",
+  "countertop-dishwashers": "countertop dishwasher",
+  "mini-fridges": "mini fridge",
+  "electric-hot-pots": "electric hot pot",
+  "electric-can-openers": "electric can opener",
+  "waffle-makers": "waffle maker",
+  "milk-frothers": "electric milk frother",
 };
 
 export function guideLabel(guide: Guide) {
